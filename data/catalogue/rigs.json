@@ -1,0 +1,207 @@
+[
+  {
+    "id": "tripod-fluid-head",
+    "name": "Tripod with fluid head",
+    "category": "rigs",
+    "definition": "A tripod holds the camera still, and a fluid head allows smooth pans and tilts.",
+    "effect": "Rock-steady framing and clean pan/tilt starts and stops.",
+    "when_to_use": "Interviews, dialogue, landscapes, any locked-off or simple pan shot.",
+    "phrasing": "shot on a tripod with a fluid head, perfectly stable",
+    "mistakes": [
+      "Asking for tripod stability and handheld shake in the same shot."
+    ],
+    "example_prompt": "Medium shot on a tripod with a fluid head of a priest at a lectern, perfectly stable framing, soft window light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tripod_(photography)",
+        "title": "Tripod (photography) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dolly-and-track",
+    "name": "Dolly on track",
+    "category": "rigs",
+    "definition": "A wheeled cart on rails (or smooth floor) carries the camera for smooth forward, back and sideways moves.",
+    "effect": "Gliding, repeatable moves with strong parallax.",
+    "when_to_use": "Push-ins, trucks and tracking shots needing a polished look.",
+    "phrasing": "dolly on track, smooth gliding move",
+    "mistakes": [
+      "Imagining curves and speed changes the track cannot do."
+    ],
+    "example_prompt": "Smooth dolly-on-track move along a banquet table, camera at table height, glasses sparkling, warm candlelight.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_dolly",
+        "title": "Camera dolly (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "steadicam-rig",
+    "name": "Steadicam rig",
+    "category": "rigs",
+    "definition": "A vest, arm and sled that isolate the camera from the operator's body motion.",
+    "effect": "Smooth following moves with a floating, human-paced feel.",
+    "when_to_use": "Long take through a building, following actors up stairs and through crowds.",
+    "phrasing": "Steadicam shot gliding through the space",
+    "mistakes": [
+      "Thinking it can hold a perfectly rigid frame; it has a slight organic float."
+    ],
+    "example_prompt": "Steadicam shot gliding down a hotel corridor behind a bellhop, slight organic float, symmetrical walls, warm sconce lights.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Steadicam",
+        "title": "Steadicam (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "shoulder-handheld-rig",
+    "name": "Shoulder / handheld rig",
+    "category": "rigs",
+    "definition": "A camera carried on the operator's shoulder or hands, often with a support to spread weight.",
+    "effect": "Raw, reactive, documentary energy.",
+    "when_to_use": "Chases, tense scenes, verité-style drama.",
+    "phrasing": "handheld shoulder-mounted camera with natural sway",
+    "mistakes": [
+      "Specifying handheld but also requesting a flawless smooth glide."
+    ],
+    "example_prompt": "Handheld shoulder-mounted camera follows a reporter through a protest, natural sway and quick reframes, daylight.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Handheld_camera",
+        "title": "Handheld camera (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gimbal-rig",
+    "name": "Gimbal stabilizer",
+    "category": "rigs",
+    "definition": "A motorized three-axis handle or mount that keeps the camera level while the operator moves or while mounted on a vehicle.",
+    "effect": "Floating, stabilised look; cleaner on vehicles and drones.",
+    "when_to_use": "Moving shots where a smooth look matters but a full Steadicam is not needed.",
+    "phrasing": "gimbal-stabilised camera, smooth floating movement",
+    "mistakes": [
+      "Expecting it to look identical to a Steadicam; the response is more mechanical."
+    ],
+    "example_prompt": "Gimbal-stabilised camera follows a cyclist along a river path, smooth floating movement, dappled sun.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Gimbal",
+        "title": "Gimbal (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "jib-crane-rig",
+    "name": "Jib / crane arm",
+    "category": "rigs",
+    "definition": "A counterweighted arm that lifts or swings the camera through vertical and arcing moves.",
+    "effect": "Sweeping rises, descents and curved reveals.",
+    "when_to_use": "Opening and closing shots, grand reveals, overhead-to-eye-level transitions.",
+    "phrasing": "jib arm swinging up and over the scene",
+    "mistakes": [
+      "Asking for straight vertical lines from a jib; its path arcs unless it is telescopic."
+    ],
+    "example_prompt": "Jib arm swinging up and over a wedding procession, the camera rising from eye level to a high angle, soft afternoon light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Crane_shot",
+        "title": "Crane shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "motion-control-rig",
+    "name": "Motion control rig",
+    "category": "rigs",
+    "definition": "A computer-programmed dolly or arm that repeats an exact camera move on every take.",
+    "effect": "Perfectly repeatable moves that let multiple passes be composited together.",
+    "when_to_use": "Visual effects plates, duplicating an actor, miniatures, product macro work.",
+    "phrasing": "motion-controlled camera repeating the exact same move",
+    "mistakes": [
+      "Expecting it to be handheld looking; it is mechanical and precise."
+    ],
+    "example_prompt": "Motion-controlled macro move across a watch face, perfectly repeatable and smooth, hard raking light, high detail.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Motion_control_photography",
+        "title": "Motion control photography (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fpv-drone-rig",
+    "name": "FPV drone rig",
+    "category": "rigs",
+    "definition": "A small drone flown by a pilot wearing video goggles, carrying a camera.",
+    "effect": "Fast, agile moves through tight spaces and impossible paths.",
+    "when_to_use": "High-energy flight shots, stunts, fly-throughs.",
+    "phrasing": "FPV drone-mounted camera diving through the space",
+    "mistakes": [
+      "Asking for perfect stabilization with aggressive acrobatics."
+    ],
+    "example_prompt": "FPV drone-mounted camera diving through a derelict warehouse, banking around columns, fast movement, dusty shafts of light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/First-person_view_(radio_control)",
+        "title": "First-person view (radio control) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "body-mount-rig",
+    "name": "Body-mount rig (Snorricam)",
+    "category": "rigs",
+    "definition": "A camera strapped to the performer and aimed at them, so they stay fixed in frame while the world moves.",
+    "effect": "Subjective, disorienting view.",
+    "when_to_use": "Panic, drunkenness, alienation.",
+    "phrasing": "body-mounted camera pointing at the actor, face fixed in the centre",
+    "mistakes": [
+      "Too complex an action; keep the performer's movement simple."
+    ],
+    "example_prompt": "Body-mounted camera pointed at a man's face as he walks through a night street, background swaying, neon colors.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Snorricam",
+        "title": "Snorricam (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "telescopic-crane-rig",
+    "name": "Telescopic crane",
+    "category": "rigs",
+    "definition": "A crane whose arm extends and retracts, so the camera can follow almost any path.",
+    "effect": "Complex flowing moves without a fixed arc.",
+    "when_to_use": "Elaborate reveals and long continuous moves in studio or on location.",
+    "phrasing": "telescopic crane moving through a long flowing path",
+    "mistakes": [
+      "Overstuffing a short clip with too many moves."
+    ],
+    "example_prompt": "Telescopic crane move gliding forward through a party then rising over the crowd, a long flowing path, warm club light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Crane_shot",
+        "title": "Crane shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,852 @@
+[
+  {
+    "id": "dolly-in",
+    "name": "Dolly in",
+    "category": "movements",
+    "definition": "The whole camera physically travels forward toward the subject on a dolly or similar rig.",
+    "effect": "Builds attention and intimacy; perspective shifts as the camera gets closer.",
+    "when_to_use": "A realisation, decision or emotional beat that deserves emphasis.",
+    "phrasing": "slow dolly in toward the subject",
+    "mistakes": [
+      "Calling it a zoom; a dolly changes parallax, a zoom does not.",
+      "No speed given; say slow, steady or gradual."
+    ],
+    "example_prompt": "Slow dolly in on a woman reading a letter at a kitchen table, medium shot becoming close-up, warm window light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_dolly",
+        "title": "Camera dolly (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dolly-out",
+    "name": "Dolly out",
+    "category": "movements",
+    "definition": "The camera physically travels backward away from the subject.",
+    "effect": "Creates distance, shows context or leaves a character alone.",
+    "when_to_use": "Scene endings, isolation, revealing what surrounds the subject.",
+    "phrasing": "slow dolly out, camera drawing back from the subject",
+    "mistakes": [
+      "Using it to simulate a zoom out; the foreground parallax is different."
+    ],
+    "example_prompt": "Slow dolly out from a man sitting alone on a bench, the empty plaza widening around him, overcast light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_dolly",
+        "title": "Camera dolly (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "push-in",
+    "name": "Push-in",
+    "category": "movements",
+    "definition": "A gradual forward move toward the subject, tied to emotion or story emphasis.",
+    "effect": "Draws the viewer into the subject's thought or decision.",
+    "when_to_use": "Timing the tightest framing to a key line or look.",
+    "phrasing": "gentle push-in toward her face",
+    "mistakes": [
+      "Pushing in so fast it feels like a crash zoom.",
+      "Pushing in on a scene with no emotional pay-off."
+    ],
+    "example_prompt": "Gentle push-in on a chess player as he realises his mistake, medium close-up tightening, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pull-out",
+    "name": "Pull-out",
+    "category": "movements",
+    "definition": "A backward move away from the subject, usually ending wider.",
+    "effect": "Provides context, sense of loss or an ending beat.",
+    "when_to_use": "Closing a scene, revealing the context after a close detail.",
+    "phrasing": "steady pull-out revealing the room around her",
+    "mistakes": [
+      "Forgetting to say what is revealed at the end."
+    ],
+    "example_prompt": "Steady pull-out from a close-up of a wedding ring to a wide shot of an empty church, soft diffused light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pull-back-reveal",
+    "name": "Pull-back reveal",
+    "category": "movements",
+    "definition": "A continuous move backward from a close detail to a wide view that shows the true scale or context.",
+    "effect": "Surprise and perspective; the viewer re-reads what they just saw.",
+    "when_to_use": "Reveals of scale, aftermath, or a hidden situation.",
+    "phrasing": "camera pulls straight back from a close-up to a very wide shot, revealing the surroundings",
+    "tool_notes": {
+      "flow": "Technique id \"pull-back-reveal\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Revealing something the model has not been told to place in the wide."
+    ],
+    "example_prompt": "The camera pulls straight back from a close-up of a boy's hand holding a toy to a very wide shot of a ruined city street, hazy dust light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crane_shot",
+        "title": "Crane shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "truck",
+    "name": "Truck (lateral move)",
+    "category": "movements",
+    "definition": "The camera moves sideways, parallel to the subject, without turning.",
+    "effect": "Smooth side-on travel; parallax between foreground and background.",
+    "when_to_use": "Walking alongside a character, moving along a row of people or shopfronts.",
+    "phrasing": "camera trucks left, sliding sideways parallel to the subject",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"horizontal\" (range -10 to 10, others left null) moves the camera sideways, negative left and positive right. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Confusing it with a pan; a truck moves the camera, a pan only turns it."
+    ],
+    "example_prompt": "Camera trucks right along a line of commuters waiting at a platform, shallow focus, cool morning light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+        "title": "Tracking shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "lateral-tracking",
+    "name": "Lateral tracking shot",
+    "category": "movements",
+    "definition": "A tracking shot where the camera moves sideways at the same pace as a moving subject.",
+    "effect": "Keeps the subject in frame while the world slides by, adding energy and depth.",
+    "when_to_use": "Walk-and-talk, chases seen from the side, tour of a location.",
+    "phrasing": "camera tracks sideways alongside the subject, parallel to their path",
+    "tool_notes": {
+      "flow": "Technique id \"lateral-track\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Not matching speed; the subject drifts out of frame."
+    ],
+    "example_prompt": "The camera tracks sideways alongside a runner on a coastal road, foreground railings sliding past for parallax, golden hour.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+        "title": "Tracking shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tracking-shot",
+    "name": "Tracking shot",
+    "category": "movements",
+    "definition": "Any shot where the camera travels with its subject, behind, ahead or beside it.",
+    "effect": "Immersion; keeps the viewer beside the action.",
+    "when_to_use": "Following characters through spaces and delivering plot while moving.",
+    "phrasing": "tracking shot following the character from behind",
+    "mistakes": [
+      "Not saying direction: follow, lead or alongside."
+    ],
+    "example_prompt": "Tracking shot following a waiter from behind as he weaves through a busy restaurant kitchen, steady movement, warm tungsten light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+        "title": "Tracking shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pan",
+    "name": "Pan",
+    "category": "movements",
+    "definition": "The camera turns horizontally on a fixed spot, like turning your head.",
+    "effect": "Follows action, links two subjects or reveals a space.",
+    "when_to_use": "Following a mover, connecting two points, a slow reveal of a space.",
+    "phrasing": "slow pan right following the figure",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"pan\" (range -10 to 10, others left null) rotates around the Y axis, negative turns left and positive turns right. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Calling a sideways translation a pan; that is a truck.",
+      "Panning fast on a wide scene, which causes judder."
+    ],
+    "example_prompt": "Slow pan left across a harbor at dawn, fishing boats gliding into view, soft pink light, tripod-steady.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tilt",
+    "name": "Tilt",
+    "category": "movements",
+    "definition": "The camera pivots vertically from a fixed point.",
+    "effect": "Reveals height or leads the eye down to a subject; a tilt up can make a figure look large.",
+    "when_to_use": "Introducing a character from feet to face, revealing a tall structure.",
+    "phrasing": "slow tilt up from the boots to her face",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"tilt\" (range -10 to 10, others left null) rotates around the X axis, negative tilts down and positive tilts up. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Confusing it with a pedestal move; a tilt only points the lens."
+    ],
+    "example_prompt": "Slow tilt up the steel frame of a skyscraper to a crane against the sunset, hard rim light, static base.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pedestal",
+    "name": "Pedestal",
+    "category": "movements",
+    "definition": "The whole camera rises or lowers straight up or down while staying level.",
+    "effect": "Follows vertical action while keeping the angle constant; can show status.",
+    "when_to_use": "A character sitting or standing, rising up a stairwell, a gradual reveal.",
+    "phrasing": "pedestal up, the camera rising straight up while staying level",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"vertical\" (range -10 to 10, others left null) moves the camera vertically, negative down and positive up. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Confusing it with a tilt or crane; the angle stays fixed and the position changes."
+    ],
+    "example_prompt": "Pedestal down as a boy crouches to meet a dog, camera lowering straight to eye height, level horizon, soft afternoon light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/camera-shots/camera-movements/pedestal-shot/",
+        "title": "StudioBinder: Pedestal shot",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "crane-shot",
+    "name": "Crane shot",
+    "category": "movements",
+    "definition": "The camera rises or descends on a crane or jib arm, usually counterweighted for smooth motion.",
+    "effect": "Opens or closes a scene; reveals location or leaves a character small.",
+    "when_to_use": "Opening or ending scenes, emotional isolation, grand reveals.",
+    "phrasing": "crane up from eye level to a high angle",
+    "tool_notes": {
+      "flow": "Technique id \"crane-up\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Mixing it with a drone shot; the sweep path of a crane is arcing, a drone path is free-form."
+    ],
+    "example_prompt": "The camera cranes smoothly upward from a mourner at a graveside to a high angle that shows rows of headstones, overcast soft light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Crane_shot",
+        "title": "Crane shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "orbit-arc",
+    "name": "Orbit / arc",
+    "category": "movements",
+    "definition": "The camera circles the subject, partly (arc) or fully (orbit).",
+    "effect": "Adds drama and a three-dimensional view of the subject; slow feels romantic, fast feels frantic.",
+    "when_to_use": "Hero reveals, intense emotional beats, product shots.",
+    "phrasing": "camera arcs slowly 90 degrees around the subject",
+    "mistakes": [
+      "Not giving a degree of rotation, which leaves the model guessing between a tilt and a full circle.",
+      "Letting the background change style as the camera moves."
+    ],
+    "example_prompt": "The camera arcs slowly 90 degrees around a violinist on a rooftop at sunset, constant distance, warm backlight, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+        "title": "Tracking shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "orbit-360",
+    "name": "Orbit 360",
+    "category": "movements",
+    "definition": "The camera completes a full circle around a subject at constant height and distance.",
+    "effect": "Spectacle and emphasis; used for hero moments and for frozen-time looks.",
+    "when_to_use": "Transformation moments, product turntables, showpiece beats.",
+    "phrasing": "the camera orbits a full 360 degrees around the subject at constant height",
+    "tool_notes": {
+      "flow": "Technique id \"orbit-360\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Expecting the model to keep the back of the subject consistent; the unseen side gets invented."
+    ],
+    "example_prompt": "The camera orbits a full 360 degrees around a dancer holding a pose in an empty hall, constant height, dust in the light shafts.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bullet_time",
+        "title": "Bullet time (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "handheld",
+    "name": "Handheld",
+    "category": "movements",
+    "definition": "The operator holds the camera, so natural body movement shakes the frame.",
+    "effect": "Urgency, rawness and documentary realism.",
+    "when_to_use": "Chases, tense dialogue, observational scenes.",
+    "phrasing": "handheld camera with subtle natural shake",
+    "tool_notes": {
+      "flow": "Technique id \"handheld\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Asking for heavy shake on a calm scene.",
+      "Vague \"shaky\"; say subtle, moderate or intense."
+    ],
+    "example_prompt": "Handheld camera follows a nurse down a hospital corridor, subtle natural shake, small reframings, fluorescent overhead light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Handheld_camera",
+        "title": "Handheld camera (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "steadicam-follow",
+    "name": "Steadicam follow",
+    "category": "movements",
+    "definition": "A body-worn stabilizer lets the operator walk with the camera and still get smooth, floating movement.",
+    "effect": "Smooth, continuous following; the viewer glides with the subject.",
+    "when_to_use": "Long walk-and-talk takes, entering a building, moving through a crowd.",
+    "phrasing": "smooth Steadicam follow behind the character",
+    "mistakes": [
+      "Mixing it with handheld; a Steadicam should look almost shake-free."
+    ],
+    "example_prompt": "Smooth Steadicam follow behind a chef through a loud restaurant kitchen into a dining room, continuous take, warm practical lights.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Steadicam",
+        "title": "Steadicam (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gimbal-glide",
+    "name": "Gimbal glide",
+    "category": "movements",
+    "definition": "A motorized stabilizer keeps the camera level on three axes while the operator moves.",
+    "effect": "A floating, stabilised look similar to a Steadicam with lighter gear.",
+    "when_to_use": "Run-and-gun tracking, walking reveals, small-crew productions.",
+    "phrasing": "gimbal-stabilised glide moving through the space",
+    "mistakes": [
+      "Over-smoothness can look weightless; add a footstep rhythm if you want realism."
+    ],
+    "example_prompt": "Gimbal-stabilised glide through a crowded street market, camera floating at chest height, afternoon sun, vibrant colors.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Gimbal",
+        "title": "Gimbal (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fpv-drone",
+    "name": "FPV drone flight",
+    "category": "movements",
+    "definition": "A first-person-view drone flown fast, banking and diving through tight spaces.",
+    "effect": "Dizzying, kinetic and immersive; impossible camera paths.",
+    "when_to_use": "Fly-throughs, chases, action establishing shots.",
+    "phrasing": "FPV drone shot flying fast and low through the space",
+    "tool_notes": {
+      "flow": "Technique id \"fpv-flythrough\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Asking for a perfectly steady frame; FPV is dynamic by nature.",
+      "Too many obstacles in a short clip."
+    ],
+    "example_prompt": "FPV drone shot diving down a forest ravine and skimming over a river, fast and low, banking around tree trunks, morning mist.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/First-person_view_(radio_control)",
+        "title": "First-person view (radio control) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "aerial-drone",
+    "name": "Aerial drone shot",
+    "category": "movements",
+    "definition": "A drone-carried camera moving smoothly at height, rising, descending or flying forward.",
+    "effect": "Scale, grandeur and a sense of place.",
+    "when_to_use": "Establishing locations, landscapes, reveals of terrain.",
+    "phrasing": "aerial drone shot flying forward over the landscape",
+    "mistakes": [
+      "Mixing it up with a crane shot; a drone move is free-form.",
+      "Not saying altitude; low, mid or high."
+    ],
+    "example_prompt": "Aerial drone shot slowly flying forward over a turquoise coastline at sunrise, cliffs below, gentle forward motion.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dolly-zoom",
+    "name": "Dolly zoom",
+    "category": "movements",
+    "definition": "The camera dollies one way while the lens zooms the opposite way, so the subject stays the same size while the background stretches or squeezes.",
+    "effect": "Disorientation, vertigo and sudden realisation.",
+    "when_to_use": "A shocking realisation, fear, or the world changing around a character.",
+    "phrasing": "dolly zoom, the camera pulls back while zooming in so the background stretches",
+    "tool_notes": {
+      "flow": "Technique id \"dolly-zoom\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Naming the move but not the direction.",
+      "Using it on a subject too far away; the effect depends on distance."
+    ],
+    "example_prompt": "Dolly zoom on a man in a long hotel corridor, the camera pulls back while zooming in, the hallway stretching behind him, cold green light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dolly_zoom",
+        "title": "Dolly zoom (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "whip-pan",
+    "name": "Whip pan",
+    "category": "movements",
+    "definition": "A pan so fast the image smears into a blur.",
+    "effect": "Energy; can hide a cut or jump time and place.",
+    "when_to_use": "Transitions, comedic beats, fast action.",
+    "phrasing": "fast whip pan to the right ending on the new subject",
+    "mistakes": [
+      "Not saying where it ends, so the model has no target."
+    ],
+    "example_prompt": "Fast whip pan from a ringing phone to a woman at the door, motion blur between, bright living room light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Whip_pan",
+        "title": "Whip pan (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "locked-off-static",
+    "name": "Locked-off static",
+    "category": "movements",
+    "definition": "The camera is fixed on a tripod and does not move, with a single framing.",
+    "effect": "Calm, observational, or tension through stillness; lets motion within the frame matter.",
+    "when_to_use": "Dialogue, tableaus, comedy, scenes where subject movement is the point.",
+    "phrasing": "locked-off static camera on a tripod, frame held still",
+    "tool_notes": {
+      "flow": "Technique id \"static\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Saying \"no camera movement\" in negative form on tools that ignore negatives; phrase it positively as \"the camera remains still\"."
+    ],
+    "example_prompt": "Locked-off static camera on a man waiting at a bus stop in the rain, a single framing for the whole shot, cool blue dusk light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tripod_(photography)",
+        "title": "Tripod (photography) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "rack-focus-pull",
+    "name": "Rack focus pull",
+    "category": "movements",
+    "definition": "Focus is changed during the shot, shifting sharpness from one subject to another.",
+    "effect": "Moves attention and links two things; reveals meaning without cutting.",
+    "when_to_use": "Showing a hidden detail behind the subject, shifting between characters.",
+    "phrasing": "rack focus from the foreground object to the face behind it",
+    "mistakes": [
+      "Expecting both sharp at the same time; one must go soft."
+    ],
+    "example_prompt": "Rack focus from a revolver on the table in the foreground to the man's eyes behind it, shallow depth of field, tungsten lamp light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Follow_focus",
+        "title": "Follow focus (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "movements",
+    "definition": "The focal length changes during the shot while the camera stays in place, so subject size changes without a perspective shift.",
+    "effect": "Feels like the camera noticing something; can look documentary or retro.",
+    "when_to_use": "Documentary observation, retro 1970s looks, focusing attention.",
+    "phrasing": "slow zoom in on the subject",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"zoom\" (range -10 to 10, others left null) changes field of view; one source says negative narrows and positive widens it, others invert it. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Using it when a physical push-in is meant; the parallax stays flat."
+    ],
+    "example_prompt": "Slow zoom in on a lone figure at the end of a pier, the harbor flat behind, soft overcast light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zoom_lens",
+        "title": "Zoom lens (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "crash-zoom",
+    "name": "Crash zoom",
+    "category": "movements",
+    "definition": "An aggressive, fast zoom toward the subject that stops abruptly.",
+    "effect": "Shock, comedy or punchy emphasis; reads retro.",
+    "when_to_use": "A sudden reveal or a horror/comedy beat. Also works as a snap zoom from a medium shot straight into an extreme close-up of the eyes.",
+    "phrasing": "aggressive crash zoom toward the subject that stops abruptly",
+    "tool_notes": {
+      "flow": "Technique id \"crash-zoom\" from flow_techniques; pass it as the scene technique in flow_generate. Related id \"snap-zoom-eyes\": sudden snap zoom from a medium shot into an extreme close-up of the eyes, ending sharp."
+    },
+    "mistakes": [
+      "Using it more than once in a clip.",
+      "For an eye-focused snap zoom, say it ends perfectly sharp on the eyes."
+    ],
+    "example_prompt": "Aggressive crash zoom toward a man opening a suitcase, stopping hard on his face, a slight impact shake, hard top light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dutch-roll",
+    "name": "Dutch roll",
+    "category": "movements",
+    "definition": "The camera rolls around the lens axis during the shot, tilting the horizon.",
+    "effect": "Disorientation, a world tipping over.",
+    "when_to_use": "Intoxication, nightmares, the moment things go wrong.",
+    "phrasing": "the camera slowly rolls clockwise, tilting the horizon",
+    "tool_notes": {
+      "kling": "Kling cameraControl config field \"roll\" (range -10 to 10, others left null) rotates around the Z axis, negative counter-clockwise and positive clockwise. Source is a third-party API doc; sign conventions for some axes differ across sources, so test direction on a cheap generation first."
+    },
+    "mistakes": [
+      "Mixing it with a static Dutch angle; here the roll is animated."
+    ],
+    "example_prompt": "The camera slowly rolls clockwise around a woman standing in a mirrored corridor, the horizon tilting, flickering neon light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dutch_angle",
+        "title": "Dutch angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling cameraControl",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "bullet-time",
+    "name": "Bullet time",
+    "category": "movements",
+    "definition": "The camera appears to move around a subject while the action is frozen or nearly frozen.",
+    "effect": "Impossible, spectacular view of a frozen moment.",
+    "when_to_use": "Action climaxes, impact moments, stylised hero beats.",
+    "phrasing": "bullet time, the camera orbits a subject frozen mid-air",
+    "tool_notes": {
+      "flow": "Technique id \"frozen-time\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Expecting realistic camera arrays; the model approximates the look."
+    ],
+    "example_prompt": "Bullet time, the camera orbits a martial artist frozen mid-kick, debris hanging in the air, cool studio rim lights.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bullet_time",
+        "title": "Bullet time (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "snorricam",
+    "name": "Snorricam / body mount",
+    "category": "movements",
+    "definition": "A camera rigged to the performer's body and facing them, so they stay fixed in frame while the world moves.",
+    "effect": "Disorienting, subjective; conveys panic, drunkenness or alienation.",
+    "when_to_use": "Breakdowns, panic, a character losing control.",
+    "phrasing": "body-mounted camera on the actor, face centred while the background lurches",
+    "mistakes": [
+      "Letting the actor's face change between frames; keep it simple."
+    ],
+    "example_prompt": "Body-mounted camera locked on a man's face as he stumbles through a crowded nightclub, the world swirling behind him, neon strobes.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Snorricam",
+        "title": "Snorricam (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pov-walk",
+    "name": "POV walk",
+    "category": "movements",
+    "definition": "A first-person view that walks forward with the character's eyes.",
+    "effect": "Immersion; the viewer is the character.",
+    "when_to_use": "Suspense, exploration, horror.",
+    "phrasing": "first-person POV walking forward, slight head bob",
+    "mistakes": [
+      "No cue for whose POV it is, or showing the character's body in a contradicting way."
+    ],
+    "example_prompt": "First-person POV walking down a candlelit stone staircase, a hand reaching out to trace the wall, slight head bob, dim light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
+        "title": "Point-of-view shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "reveal-move",
+    "name": "Reveal shot",
+    "category": "movements",
+    "definition": "A move that starts on one thing, then shifts to uncover the real subject or context.",
+    "effect": "Surprise or a changed understanding.",
+    "when_to_use": "A hidden threat, a big payoff, a joke.",
+    "phrasing": "the camera slides sideways from the wall to reveal a figure behind it",
+    "mistakes": [
+      "Not naming what is revealed."
+    ],
+    "example_prompt": "The camera slides sideways past a curtain to reveal a child sitting alone in an empty theatre, soft spotlight, slow reveal.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-movement/",
+        "title": "Creative Hut: Camera movement in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/camera-shots/camera-movements/pedestal-shot/",
+        "title": "StudioBinder: Pedestal shot",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "speed-ramp",
+    "name": "Speed ramp",
+    "category": "movements",
+    "definition": "A single shot that shifts between slow motion and fast motion.",
+    "effect": "Kinetic emphasis on a peak beat.",
+    "when_to_use": "Action highlights and stylised transitions.",
+    "phrasing": "speed ramp, slow motion into a burst of fast motion and slow again",
+    "tool_notes": {
+      "flow": "Technique id \"speed-ramp\" from flow_techniques; pass it as the scene technique in flow_generate."
+    },
+    "mistakes": [
+      "Describing it as a cut; it is one continuous shot."
+    ],
+    "example_prompt": "A speed ramp on a skateboarder's jump in one continuous take: slow motion, a burst of fast motion at the ledge, then slow motion again on landing, golden hour.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Speed_ramping",
+        "title": "Speed ramping (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

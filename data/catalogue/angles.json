@@ -1,0 +1,309 @@
+[
+  {
+    "id": "eye-level-angle",
+    "name": "Eye level",
+    "category": "angles",
+    "definition": "The camera sits at the subject's eye height and looks straight at them.",
+    "effect": "Neutral and honest; the viewer meets the subject as an equal.",
+    "when_to_use": "Default coverage, documentary feel, scenes that should not editorialise.",
+    "phrasing": "eye-level angle, camera at the subject's eye height",
+    "mistakes": [
+      "Defaulting to it everywhere; without any variation, a sequence can feel flat."
+    ],
+    "example_prompt": "Eye-level angle, a market vendor arranging oranges, natural morning light, medium shot, static camera.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "high-angle",
+    "name": "High angle",
+    "category": "angles",
+    "definition": "The camera is above the subject and looks down at them.",
+    "effect": "Makes the subject seem smaller, weaker or vulnerable and gives the viewer an overview.",
+    "when_to_use": "Showing helplessness, a character being observed, mapping a space.",
+    "phrasing": "high angle looking down on the character",
+    "mistakes": [
+      "Combining with an extreme tilt and calling it overhead; say how steep the downward view is."
+    ],
+    "example_prompt": "High angle looking down on a boy sitting alone on the school steps, long shadows, medium wide shot, slow drift downward.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "low-angle",
+    "name": "Low angle",
+    "category": "angles",
+    "definition": "The camera is below the subject and aims upward.",
+    "effect": "Makes the subject look powerful, imposing or threatening.",
+    "when_to_use": "Hero or villain introductions, authority, architecture.",
+    "phrasing": "low angle looking up at the figure",
+    "mistakes": [
+      "Pairing with a wide lens at close range and getting extreme distortion unrequested.",
+      "Using it on a vulnerable character when you want sympathy."
+    ],
+    "example_prompt": "Low angle looking up at a general in a dark greatcoat against a storm sky, hard backlight, medium shot, static camera.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "birds-eye-view",
+    "name": "Bird's-eye view",
+    "category": "angles",
+    "definition": "The camera looks down on the scene from high above, like a bird would.",
+    "effect": "Shows layout and how people relate to the space; can make them look small or trapped.",
+    "when_to_use": "Establishing a place, choreography seen from above, patterns of movement.",
+    "phrasing": "bird's-eye view of the courtyard from high above",
+    "mistakes": [
+      "Using it interchangeably with strict top-down; bird's-eye can be diagonal, top-down is 90 degrees."
+    ],
+    "example_prompt": "Bird's-eye view of a crowded night market, lantern strings glowing, people flowing between stalls, slow forward drift.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "overhead-top-down",
+    "name": "Overhead / top-down",
+    "category": "angles",
+    "definition": "The camera points straight down, perpendicular to the ground or surface, at about 90 degrees.",
+    "effect": "Flat, graphic and observational; reveals patterns, makes subjects feel tiny or confined.",
+    "when_to_use": "Food and product flat-lays, chessboard layouts, a character lying on the ground, ritual and pattern.",
+    "phrasing": "strict top-down overhead shot, camera pointing straight down",
+    "tool_notes": {
+      "flow": "Technique id \"top-down\": strict top-down overhead, camera pointing straight down, perpendicular to the surface (from flow_techniques)."
+    },
+    "mistakes": [
+      "Letting the camera tilt away from vertical; ask for perpendicular to the surface.",
+      "Gravity cues: lying figures and falling items read oddly if not planned."
+    ],
+    "example_prompt": "Strict top-down overhead shot of a round table set for dinner, hands entering the frame to pass dishes, soft even light, static camera.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://flow.google.com/",
+        "title": "Google Flow (technique ids read from flow_techniques MCP tool on 2026-12-13)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "worms-eye-view",
+    "name": "Worm's-eye view",
+    "category": "angles",
+    "definition": "An extreme low angle from near or at the ground, looking up.",
+    "effect": "Exaggerates height and scale; the viewer feels small, like a child or pet.",
+    "when_to_use": "Towering buildings or creatures, a giant's entrance, playful child perspective.",
+    "phrasing": "worm's-eye view from ground level looking up",
+    "mistakes": [
+      "Skipping a subject; an empty sky from the floor is not an interesting shot."
+    ],
+    "example_prompt": "Worm's-eye view from the pavement as a line of riot police march past the lens, boots large in the foreground, towers rising into smog.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Camera angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dutch-angle",
+    "name": "Dutch angle",
+    "category": "angles",
+    "definition": "The camera is rolled to one side so the horizon and verticals run diagonally.",
+    "effect": "Creates unease, tension and a sense of a world out of balance.",
+    "when_to_use": "Paranoia, possession, madness, a scene tipping toward danger.",
+    "phrasing": "Dutch angle with the horizon tilted about 15 degrees",
+    "mistakes": [
+      "Overusing it; a tilt needs a story reason.",
+      "Not giving an angle; add a degree so it is clearly tilted, not accidentally crooked."
+    ],
+    "example_prompt": "Dutch angle tilted 20 degrees on a man standing in a flickering corridor, medium close-up, cold green fluorescent light, slow push-in.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dutch_angle",
+        "title": "Dutch angle (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "shoulder-level",
+    "name": "Shoulder level",
+    "category": "angles",
+    "definition": "The camera sits slightly below eye height, at the subject's shoulders.",
+    "effect": "Gives the subject a touch of strength without an obvious low-angle look.",
+    "when_to_use": "Standard close and medium coverage where a slightly heroic presence is wanted.",
+    "phrasing": "camera at shoulder height, slightly below the eyes",
+    "mistakes": [
+      "Treating it as a strong low angle; the effect is subtle."
+    ],
+    "example_prompt": "Medium shot from shoulder height of a pilot adjusting her gloves, cockpit light on her face, static camera.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "hip-level",
+    "name": "Hip level",
+    "category": "angles",
+    "definition": "The camera is held at about waist height, aimed at the action there.",
+    "effect": "Draws attention to hands and hip-level action and adds a mild low-angle presence.",
+    "when_to_use": "A hand reaching for a weapon or tool, a standoff, a child's-eye approach.",
+    "phrasing": "camera at hip height, framing the hand moving toward the holster",
+    "mistakes": [
+      "Expecting the face to be well framed; it often sits at the top edge."
+    ],
+    "example_prompt": "Hip-level medium shot of a gunslinger's hand hovering at his holster, dust blowing at his boots, hard noon sun, static camera.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "knee-level",
+    "name": "Knee level",
+    "category": "angles",
+    "definition": "The camera is placed about knee height, looking at the subject from below.",
+    "effect": "Grounded and slightly empowering; shows how someone moves through a space.",
+    "when_to_use": "Walking shots, a child's-height view, objects at floor level.",
+    "phrasing": "low camera at knee height, tracking alongside the walking figure",
+    "mistakes": [
+      "Mixing it up with a worm's-eye view; the camera is only slightly low."
+    ],
+    "example_prompt": "Knee-level tracking shot alongside a bride walking down a stone corridor, hem of the dress sweeping the floor, soft side light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "ground-level",
+    "name": "Ground level",
+    "category": "angles",
+    "definition": "The camera rests directly on the floor or ground.",
+    "effect": "Dramatic and unusual; shows feet, dust and the world from below.",
+    "when_to_use": "Feet in motion, a body on the ground, sprint starts and impacts.",
+    "phrasing": "camera resting on the ground, low and close to the floor",
+    "mistakes": [
+      "Forgetting depth; ground-level shots look flat unless foreground objects are included."
+    ],
+    "example_prompt": "Ground-level shot of sprinters' feet exploding off the blocks, dust clouds, ground-level camera, fast action, bright stadium light.",
+    "sources": [
+      {
+        "url": "https://creativehut.org/library/camera-angles/",
+        "title": "Creative Hut: Camera angles in film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pov-shot",
+    "name": "Point-of-view shot",
+    "category": "angles",
+    "definition": "The camera shows what a character sees from their position.",
+    "effect": "Puts the audience inside the character's experience; strong subjective feel.",
+    "when_to_use": "Suspense, horror, discovery, action seen through someone's eyes.",
+    "phrasing": "first-person point-of-view shot, seeing through the character's eyes",
+    "mistakes": [
+      "Showing the character's own face in the frame, which breaks first person unless a mirror is intended.",
+      "No cue for whose POV it is; pair with the reaction shot."
+    ],
+    "example_prompt": "First-person point-of-view shot walking toward a dim cabin, hands lifting a flashlight into view, handheld sway, night fog.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
+        "title": "Point-of-view shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "over-the-hip-shot",
+    "name": "Over-the-hip",
+    "category": "angles",
+    "definition": "Like an over-the-shoulder shot, but the foreground element is the hip of another character.",
+    "effect": "Can suggest a height or power imbalance between characters.",
+    "when_to_use": "A standing adult talking to a child or seated person, a looming figure.",
+    "phrasing": "over-the-hip shot from behind the standing figure to the seated one",
+    "mistakes": [
+      "Using it where an OTS reads more clearly."
+    ],
+    "example_prompt": "Over-the-hip shot from behind a tall guard to a prisoner on a bench, hip soft in the foreground, cold corridor light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

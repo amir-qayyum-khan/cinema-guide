@@ -1,0 +1,134 @@
+[
+  {
+    "a": "tod-golden-hour",
+    "b": "atm-rain",
+    "reason": "Golden hour needs low direct sun, but heavy rain brings thick cloud, so the light cannot match.",
+    "fix": "Pick one: golden hour with a light shower in the sunlight, or a downpour under overcast light."
+  },
+  {
+    "a": "light-high-key",
+    "b": "light-low-key",
+    "reason": "High-key lighting is bright and nearly free of shadow, while low-key lighting is mostly shadow.",
+    "fix": "Choose one lighting key for the shot."
+  },
+  {
+    "a": "locked-off-static",
+    "b": "handheld",
+    "reason": "A locked-off camera stays motionless, while a handheld camera always moves.",
+    "fix": "Choose a static frame or a handheld frame, not both in one shot."
+  },
+  {
+    "a": "locked-off-static",
+    "b": "dolly-in",
+    "reason": "A static camera cannot also dolly in.",
+    "fix": "Use the dolly-in, or lock the camera and let the subject move."
+  },
+  {
+    "a": "locked-off-static",
+    "b": "whip-pan",
+    "reason": "A whip pan is a fast camera move, while a static camera does not move.",
+    "fix": "Pick one camera behaviour per clip, and generate the second beat as its own clip."
+  },
+  {
+    "a": "locked-off-static",
+    "b": "orbit-360",
+    "reason": "A static camera does not move, while an orbit circles the subject.",
+    "fix": "Keep one camera instruction per clip."
+  },
+  {
+    "a": "lens-fisheye",
+    "b": "lens-telephoto",
+    "reason": "A fisheye lens gives an extreme wide field, while a telephoto lens gives a narrow, compressed field.",
+    "fix": "Choose one focal length family for the shot."
+  },
+  {
+    "a": "dof-shallow",
+    "b": "dof-deep",
+    "reason": "Shallow depth of field blurs the background, while deep depth of field keeps everything sharp.",
+    "fix": "Pick one, or describe a sharp subject against a blurred background."
+  },
+  {
+    "a": "light-hard",
+    "b": "light-soft",
+    "reason": "Hard light gives crisp shadow edges, while soft light gives gentle ones.",
+    "fix": "Choose one main light quality. A soft fill under a hard key is fine when you describe it that way."
+  },
+  {
+    "a": "grade-desaturated",
+    "b": "grade-saturated-technicolor",
+    "reason": "One grade drains colour and the other pushes it.",
+    "fix": "Choose one colour grade for the clip."
+  },
+  {
+    "a": "light-silhouette",
+    "b": "light-rembrandt",
+    "reason": "A silhouette hides facial detail, while Rembrandt lighting models facial detail.",
+    "fix": "Use a silhouette for shape, or Rembrandt lighting for the face."
+  },
+  {
+    "a": "tod-night",
+    "b": "light-daylight",
+    "reason": "Night has no daylight source.",
+    "fix": "Use a motivated artificial light at night, or move the scene to daytime."
+  },
+  {
+    "a": "tod-blue-hour",
+    "b": "grade-warm-golden",
+    "reason": "Blue hour light is cool, so a warm golden grade fights it.",
+    "fix": "Use a cool grade with warm practical lights for contrast."
+  },
+  {
+    "a": "extreme-wide-shot",
+    "b": "extreme-close-up",
+    "reason": "They are opposite framings, so they cannot describe one shot.",
+    "fix": "Make two clips, or move from one framing to the other with a push-in or pull-out."
+  },
+  {
+    "a": "dutch-angle",
+    "b": "symmetrical-center",
+    "reason": "A tilted horizon breaks the stable balance that symmetry needs.",
+    "fix": "Choose balance or unease for the shot."
+  },
+  {
+    "a": "atm-god-rays",
+    "b": "tod-overcast",
+    "reason": "Visible light shafts need a strong direct light source, while an overcast sky gives flat, diffuse light.",
+    "fix": "Use a break in the clouds, or drop the god rays."
+  },
+  {
+    "a": "rack-focus-pull",
+    "b": "dof-deep",
+    "reason": "When everything is in focus, there is nothing to shift between.",
+    "fix": "Use shallow depth of field for a rack focus."
+  },
+  {
+    "a": "light-moonlight",
+    "b": "tod-midday",
+    "reason": "Moonlight belongs to the night, while midday has a high sun.",
+    "fix": "Choose the time of day first, then the light that fits it."
+  },
+  {
+    "a": "atm-fog",
+    "b": "dof-deep",
+    "reason": "Thick fog hides distance, so a deep, sharp background has nothing to show.",
+    "fix": "Pick fog with a clear foreground, or a clear day with deep focus."
+  },
+  {
+    "a": "atm-snow",
+    "b": "atm-heat-shimmer",
+    "reason": "Snow and heat haze describe opposite temperatures.",
+    "fix": "Choose one climate for the scene."
+  },
+  {
+    "a": "grade-noir-bw",
+    "b": "light-neon",
+    "reason": "Black-and-white grading removes the colour that makes neon read as neon.",
+    "fix": "Use colour for neon, or keep black-and-white with hard shadow light."
+  },
+  {
+    "a": "atm-sandstorm",
+    "b": "light-high-key",
+    "reason": "A sandstorm blocks and dims the light, while high-key lighting needs clean, bright light.",
+    "fix": "Describe a dim, dusty look instead of high-key light."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "skill_package_name": "cinema-skill",
+  "catalogue_version": "0.1.0",
+  "synced_at": "2026-12-14T06:14:13.635Z",
+  "source_hint": "../cenima-skill",
+  "file_count": 15,
+  "entry_count": 211,
+  "files": {
+    "angles.json": "d8919545035adb344c8079f949c70d37b08a22ab7b2518f6634b84a08053478a",
+    "atmosphere.json": "a9ac4c6c3cf098716304057c00110521e4f3744f2a28e546a9f59833688944a2",
+    "composition.json": "0afc41d286e5fb3e9512a7c1ea07898b631f803595bbe58f964ff1b51f94534b",
+    "conflicts.json": "cd06e06b3cd5085854efbc71dfc9dceb880b4fc847aa24f739f93a6f8201ff59",
+    "emotions.json": "b0272a6f97c53f247a225f8ee8fa4c7d57dc8090d9e4d0a7ec286a4b584193ad",
+    "failures.json": "1e2f75bf5e6a951f1e6224dd5869eccac3313941e11b0a5649e085f166c9c157",
+    "gear-looks.json": "58e0c996c92042435dc55f514e31e67b0dcc14719d4a190b54608c4442204523",
+    "grades.json": "ec7a9ee421f9c32c0e7dcf6caaf2059d97352229c2956c553f73c2ca5ea28753",
+    "lenses.json": "6d1d5a699bd332c970a64ed96bdb793805ad7326c017d56b87c889702d513403",
+    "lighting.json": "118570a1f3c33491478eea96a07b705dc928cad3380f8ece9780b69ddb6e388f",
+    "movements.json": "ff0e9fcd2062fbcb79f29de7d149ad34622c39ce0e0057fd332a0bdc2ad90a64",
+    "rigs.json": "a6b02d0048884319d0fc48f8e0c0610e430ec9f4772409fb88bd070443ebd8fb",
+    "shot-sizes.json": "2c1ee5d08609cc55a56e49b27219f8cb0caded9005a276ac69c0878adf450152",
+    "time-of-day.json": "d18a4e3aeec19e291f62e128795d167bcca52bd6d84fcdc9f9ec0082401a1bdd",
+    "tools.json": "8c3b9d2192a518736af25ac5bb1c21ba62cb75fa721dd6ce4836eb89a2f9ab4f"
+  }
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "extreme-wide-shot",
+    "name": "Extreme wide shot",
+    "category": "shot-sizes",
+    "definition": "The subject is tiny or barely visible inside a vast location, and the environment dominates the frame.",
+    "effect": "Conveys scale, isolation or awe; the place matters more than the person.",
+    "when_to_use": "Opening a scene, showing a character dwarfed by landscape, or a journey across terrain.",
+    "phrasing": "extreme wide shot, a tiny figure lost in a vast landscape",
+    "mistakes": [
+      "Asking for a readable face at this size; faces become a few pixels and models invent detail.",
+      "Stacking several story actions into one tiny-figure frame."
+    ],
+    "example_prompt": "Extreme wide shot of a lone hiker crossing a salt flat at dawn, the figure a tiny dark mark under an enormous pale sky, static camera, soft cool light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "wide-shot",
+    "name": "Wide shot",
+    "category": "shot-sizes",
+    "definition": "Shows the whole body of the subject with generous space above and below, so the character sits inside their surroundings.",
+    "effect": "Explains where a character is and how they relate to the space.",
+    "when_to_use": "Entering a location, blocking movement, action that needs the full body visible.",
+    "phrasing": "wide shot showing the full figure within the room",
+    "mistakes": [
+      "Calling for facial emotion in a wide; the face is too small to carry it."
+    ],
+    "example_prompt": "Wide shot of a baker walking between long steel tables in an empty pre-dawn bakery, full figure visible, warm tungsten pools against blue window light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "full-shot",
+    "name": "Full shot",
+    "category": "shot-sizes",
+    "definition": "The subject fills the frame head to toe with little spare space, while some scenery is still visible.",
+    "effect": "Shows posture, costume and body language without losing the surroundings.",
+    "when_to_use": "Introducing a character, dance or fight choreography, fashion and costume reveals.",
+    "phrasing": "full shot, head to toe in frame",
+    "mistakes": [
+      "Cropping feet or head when a clean full figure is wanted; say head to toe explicitly."
+    ],
+    "example_prompt": "Full shot of a woman in a red coat standing on a rainy crosswalk, head to toe in frame, neon reflections on wet asphalt, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "medium-wide-shot",
+    "name": "Medium wide shot",
+    "category": "shot-sizes",
+    "definition": "Frames the subject from roughly the knees up, between a full shot and a medium shot.",
+    "effect": "A comfortable, natural distance that shows gesture and some environment.",
+    "when_to_use": "Walking dialogue, small groups, scenes needing body language and context together.",
+    "phrasing": "medium wide shot, framed from the knees up",
+    "mistakes": [
+      "Confusing it with cowboy shot; this one reaches the knees, not the mid-thigh."
+    ],
+    "example_prompt": "Medium wide shot of two detectives walking down a dim hallway, framed from the knees up, camera tracking backward at walking pace.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "cowboy-shot",
+    "name": "Cowboy shot",
+    "category": "shot-sizes",
+    "definition": "Frames the subject from about mid-thigh upward; it began in Westerns to include a holstered gun.",
+    "effect": "Gives presence and a slightly confrontational stance while keeping hands and hips in view.",
+    "when_to_use": "Standoffs, confident or armed characters, hero introductions.",
+    "phrasing": "cowboy shot, framed from mid-thigh up",
+    "mistakes": [
+      "Using the term for an actual cowboy scene only; the framing name works for any subject."
+    ],
+    "example_prompt": "Cowboy shot of a gunslinger squaring up in a dusty street at noon, framed from mid-thigh up, hand hovering near the holster, hard overhead sun.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "medium-shot",
+    "name": "Medium shot",
+    "category": "shot-sizes",
+    "definition": "Frames the subject from the waist up and is the workhorse of dialogue coverage.",
+    "effect": "Neutral and conversational; shows expression and gesture together.",
+    "when_to_use": "Standard conversation, interviews, any scene that needs balanced detail.",
+    "phrasing": "medium shot, framed from the waist up",
+    "mistakes": [
+      "Using it for every shot; a sequence of only mediums feels flat."
+    ],
+    "example_prompt": "Medium shot of a chef tasting soup, framed from the waist up, steam rising, warm kitchen light, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "medium-close-up",
+    "name": "Medium close-up",
+    "category": "shot-sizes",
+    "definition": "Frames from the chest up, favoring the face while keeping a little distance.",
+    "effect": "Intimate but not intrusive; the face leads and the shoulders ground it.",
+    "when_to_use": "Emotional dialogue, interviews, reactions that need room to breathe.",
+    "phrasing": "medium close-up, framed from the chest up",
+    "mistakes": [],
+    "example_prompt": "Medium close-up of an old fisherman looking out to sea, framed from the chest up, side window light, quiet and still.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "close-up",
+    "name": "Close-up",
+    "category": "shot-sizes",
+    "definition": "A portion of the subject, usually the face, fills the screen.",
+    "effect": "Reveals emotion and reaction; creates intimacy and focus.",
+    "when_to_use": "Key emotional beats, reactions, decisions.",
+    "phrasing": "close-up on her face",
+    "mistakes": [
+      "Requesting a close-up of a full action; a tight frame cannot also show wide action.",
+      "Hands and faces at close range expose generation artifacts, so keep motion small."
+    ],
+    "example_prompt": "Close-up on a young soldier's face as he reads a letter, eyes glistening, soft window light from the left, shallow depth of field, locked-off camera.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "extreme-close-up",
+    "name": "Extreme close-up",
+    "category": "shot-sizes",
+    "definition": "The most the frame can be filled with a subject, often just the eyes, mouth or a small object like a trigger.",
+    "effect": "Heightens tension and draws total attention to a single detail.",
+    "when_to_use": "A moment of dread, a decisive detail, macro texture.",
+    "phrasing": "extreme close-up on the eyes",
+    "mistakes": [
+      "Adding camera motion that leaves the detail; keep it nearly still."
+    ],
+    "example_prompt": "Extreme close-up on a green eye with a faint reflection of a window, pupil slowly contracting, macro detail, static camera.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "establishing-shot",
+    "name": "Establishing shot",
+    "category": "shot-sizes",
+    "definition": "A usually wide or extreme wide shot that opens a scene to set location, time or context.",
+    "effect": "Orients the viewer before the story moves in close.",
+    "when_to_use": "Start of a sequence or a new location; hinting time of day or mood.",
+    "phrasing": "establishing shot of the town at dusk",
+    "mistakes": [
+      "Treating it as a size; it is a function that is usually, not always, wide."
+    ],
+    "example_prompt": "Establishing shot of a fishing village at blue hour, rooftops and harbor lights below a heavy cloud bank, slow push-in, quiet ambient mood.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Establishing_shot",
+        "title": "Establishing shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "two-shot",
+    "name": "Two-shot",
+    "category": "shot-sizes",
+    "definition": "Two characters share the frame.",
+    "effect": "Shows relationship, chemistry and power balance in one image.",
+    "when_to_use": "Dialogue where both reactions matter, intimate or tense pairings.",
+    "phrasing": "two-shot of the pair sitting side by side",
+    "mistakes": [
+      "Blocking them identically; vary distance or height to show dynamics."
+    ],
+    "example_prompt": "Two-shot of an estranged father and daughter on a porch step, a small gap between them, evening light, medium framing, static camera.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "three-shot",
+    "name": "Three-shot",
+    "category": "shot-sizes",
+    "definition": "Three characters appear in one frame.",
+    "effect": "Efficient group coverage; shows alliances through who stands near whom.",
+    "when_to_use": "Group scenes you do not want to cut into singles.",
+    "phrasing": "three-shot of the group around the table",
+    "mistakes": [
+      "Crowding more people than the model can keep distinct; keep faces separated."
+    ],
+    "example_prompt": "Three-shot of three mechanics leaning over an open engine, each in a distinct posture, workshop light, medium wide framing.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+        "title": "Shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "over-the-shoulder-shot",
+    "name": "Over-the-shoulder shot",
+    "category": "shot-sizes",
+    "definition": "The subject is seen from behind another character's shoulder and head, which partially frames the view.",
+    "effect": "Adds depth and orientation; ties viewers to one character's side of the conversation.",
+    "when_to_use": "Conversations in shot/reverse-shot, confrontations, interrogations.",
+    "phrasing": "over-the-shoulder shot from behind her, facing him",
+    "mistakes": [
+      "Putting the foreground shoulder too big or sharp, hiding the subject.",
+      "Flipping sides between shots (breaks the 180-degree rule)."
+    ],
+    "example_prompt": "Over-the-shoulder shot from behind a detective's left shoulder, a suspect across the table in sharp focus, foreground shoulder soft and out of focus, harsh overhead lamp.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Over-the-shoulder_shot",
+        "title": "Over-the-shoulder shot (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "insert-shot",
+    "name": "Insert shot",
+    "category": "shot-sizes",
+    "definition": "A tight shot of an object or body part that shows a detail of action already in the scene, such as a clock, letter or hand.",
+    "effect": "Points the viewer to a story-relevant detail they might otherwise miss.",
+    "when_to_use": "Showing a clue, a prop, a hand action or a text message.",
+    "phrasing": "insert shot of the letter in her hands",
+    "mistakes": [
+      "Letting text be generated in the frame; AI video often garbles written words."
+    ],
+    "example_prompt": "Insert shot of a hand sliding a brass key into a lock, macro detail, shallow focus, warm side light, slight slow push-in.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Insert_(filmmaking)",
+        "title": "Insert (filmmaking) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: Camera shots guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

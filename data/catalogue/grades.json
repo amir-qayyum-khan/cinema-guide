@@ -1,0 +1,302 @@
+[
+  {
+    "id": "grade-teal-orange",
+    "name": "Teal and orange",
+    "category": "grades",
+    "definition": "A complementary grade pushing skin and warm light toward orange and shadows and backgrounds toward teal.",
+    "effect": "Punchy blockbuster look with strong separation between people and surroundings.",
+    "when_to_use": "Action, sci-fi, high-energy commercial looks.",
+    "phrasing": "teal and orange colour grade, warm skin against teal shadows",
+    "mistakes": [
+      "Overusing it on every scene; critics call it a cliche."
+    ],
+    "example_prompt": "Wide shot of a heist crew walking across a rooftop at dusk, teal and orange colour grade, warm skin tones against teal shadows and skyline.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Orange_and_teal",
+        "title": "Wikipedia: Orange and teal",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-bleach-bypass",
+    "name": "Bleach bypass",
+    "category": "grades",
+    "definition": "A film process that skips the bleach step so silver stays in the image; it can also be imitated digitally.",
+    "effect": "Muted colours, rich blacks, high contrast and visible grain; gritty and harsh.",
+    "when_to_use": "War, thrillers, dystopian or bleak drama.",
+    "phrasing": "bleach bypass look, desaturated colour, deep blacks, gritty contrast",
+    "mistakes": [
+      "Asking for it on a cheerful bright scene."
+    ],
+    "example_prompt": "Medium shot of soldiers crouching in a ruined building, bleach bypass look, desaturated colour, deep blacks, gritty contrast and grain.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bleach_bypass",
+        "title": "Wikipedia: Bleach bypass",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-sepia",
+    "name": "Sepia",
+    "category": "grades",
+    "definition": "A reddish-brown monochrome tone from sepia toning of black-and-white photographs.",
+    "effect": "Antique, nostalgic, historical.",
+    "when_to_use": "Memories, old photographs, period flashbacks.",
+    "phrasing": "sepia-toned, warm brown monochrome like an antique photograph",
+    "mistakes": [
+      "Mixing with full colour in the same prompt."
+    ],
+    "example_prompt": "Wide shot of a family standing stiffly in front of a farmhouse, sepia-toned, warm brown monochrome like an antique photograph.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sepia_(color)",
+        "title": "Wikipedia: Sepia (color)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-cross-processed",
+    "name": "Cross-processed",
+    "category": "grades",
+    "definition": "Developing film in the wrong chemistry, giving unnatural colours and high contrast; digital edits imitate it.",
+    "effect": "Shifted, sometimes green-yellow or magenta colours with punchy contrast; edgy and 90s fashion-like.",
+    "when_to_use": "Fashion, music video, experimental looks.",
+    "phrasing": "cross-processed colour, shifted greens and magentas, punchy contrast",
+    "mistakes": [
+      "Expecting predictable colours; the real process varies."
+    ],
+    "example_prompt": "Medium shot of a model on a rooftop at noon, cross-processed colour, shifted greens and magentas, punchy contrast, fashion editorial.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cross_processing",
+        "title": "Wikipedia: Cross processing",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-noir-bw",
+    "name": "Black-and-white noir",
+    "category": "grades",
+    "definition": "High-contrast monochrome with low-key shadowed lighting.",
+    "effect": "Timeless, dramatic, graphic; dark shadows and bright highlights.",
+    "when_to_use": "Crime, drama, art-house, flashbacks.",
+    "phrasing": "high-contrast black and white, film noir shadows",
+    "mistakes": [
+      "Asking for black and white and colour details together."
+    ],
+    "example_prompt": "Close-up of a detective lighting a cigarette in a dark office, high-contrast black and white, film noir shadows, a stripe of light across his eyes.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Film_noir",
+        "title": "Wikipedia: Film noir",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-saturated-technicolor",
+    "name": "Vivid saturated colour",
+    "category": "grades",
+    "definition": "Boldly saturated, bright primary colours in the manner of three-strip Technicolor.",
+    "effect": "Theatrical, joyful, storybook.",
+    "when_to_use": "Musicals, fantasy, pastiche, children.",
+    "phrasing": "vivid highly saturated colours, bold reds and blues, classic Technicolor feel",
+    "mistakes": [
+      "Using it on a gritty realistic scene."
+    ],
+    "example_prompt": "Wide shot of a town square musical number, vivid highly saturated colours, bold reds and blues, classic Technicolor feel.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Technicolor",
+        "title": "Wikipedia: Technicolor",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-desaturated",
+    "name": "Desaturated muted palette",
+    "category": "grades",
+    "definition": "A grade that lowers colour saturation so the image is mostly greys with faint colour.",
+    "effect": "Sombre, realistic, cold, bleak.",
+    "when_to_use": "Drama, war, grief, dystopia.",
+    "phrasing": "muted desaturated palette, grey and faded colours",
+    "mistakes": [
+      "Fully removing colour when you wanted muted; ask for \"faint colour\"."
+    ],
+    "example_prompt": "Medium shot of a woman waiting at a train platform, muted desaturated palette, grey and faded colours, overcast sky.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bleach_bypass",
+        "title": "Wikipedia: Bleach bypass",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-warm-golden",
+    "name": "Warm golden grade",
+    "category": "grades",
+    "definition": "A grade biased toward amber and gold in highlights and midtones.",
+    "effect": "Nostalgic, comforting, sunny, intimate.",
+    "when_to_use": "Memories, summer, family, romance.",
+    "phrasing": "warm golden colour grade, amber highlights, nostalgic glow",
+    "mistakes": [
+      "Pushing so far that skin looks orange."
+    ],
+    "example_prompt": "Wide shot of kids chasing fireflies in a backyard, warm golden colour grade, amber highlights, nostalgic glow.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kodachrome",
+        "title": "Wikipedia: Kodachrome",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-cool-blue",
+    "name": "Cool blue grade",
+    "category": "grades",
+    "definition": "A grade biased toward blue-cyan tones in shadows and midtones.",
+    "effect": "Cold, lonely, clinical, night-like.",
+    "when_to_use": "Thrillers, sci-fi, winter, isolation.",
+    "phrasing": "cool blue colour grade, cold steel tones",
+    "mistakes": [
+      "Applying it to scenes with warm firelight without wanting contrast."
+    ],
+    "example_prompt": "Wide shot of an astronaut alone in a corridor, cool blue colour grade, cold steel tones, one amber warning light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-film-grain",
+    "name": "Film grain texture",
+    "category": "grades",
+    "definition": "A random speckle texture from film crystals or digital noise; faster film is grainier.",
+    "effect": "Organic, tactile, imperfect, filmic.",
+    "when_to_use": "Adding a filmic texture to digital looking images, period and indie looks.",
+    "phrasing": "visible 16mm film grain, organic texture",
+    "mistakes": [
+      "Asking for heavy grain and pristine sharpness."
+    ],
+    "example_prompt": "Medium shot of a teenage couple on a bridge at night, visible 16mm film grain, organic texture, soft contrast.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Film_grain",
+        "title": "Wikipedia: Film grain",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Super_16_mm_film",
+        "title": "Wikipedia: Super 16 mm film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-halation",
+    "name": "Halation glow",
+    "category": "grades",
+    "definition": "A halo of red-orange glow around bright lights, caused by light bouncing within film.",
+    "effect": "Dreamy, filmic glow on lights and edges.",
+    "when_to_use": "Night neon, candles, romantic or nostalgic images.",
+    "phrasing": "red halation glow around the bright lights",
+    "mistakes": [
+      "Using it on a scene with no bright lights."
+    ],
+    "example_prompt": "Close-up of fairy lights in a dark garden with a red halation glow around each bulb, soft and dreamy.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Halation",
+        "title": "Wikipedia: Halation",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/CineStill",
+        "title": "Wikipedia: CineStill",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-faded-vintage",
+    "name": "Faded vintage",
+    "category": "grades",
+    "definition": "A raised-black, lowered-contrast look with slightly shifted colours, like old prints.",
+    "effect": "Nostalgic, washed, soft.",
+    "when_to_use": "Memories, retro, indie.",
+    "phrasing": "faded vintage colour, lifted blacks, soft low contrast",
+    "mistakes": [
+      "Asking for deep blacks and faded at once."
+    ],
+    "example_prompt": "Wide shot of a road trip in a battered station wagon, faded vintage colour, lifted blacks, soft low contrast, sun-bleached.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kodachrome",
+        "title": "Wikipedia: Kodachrome",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "grade-high-contrast",
+    "name": "High-contrast punchy",
+    "category": "grades",
+    "definition": "A grade with strong separation between darks and lights and crisp midtones.",
+    "effect": "Bold, graphic, dramatic.",
+    "when_to_use": "Action, thrillers, fashion.",
+    "phrasing": "punchy high-contrast grade, deep blacks and bright highlights",
+    "mistakes": [
+      "Clipping highlights so skin loses detail."
+    ],
+    "example_prompt": "Wide shot of a boxer entering the ring under bright arena lights, punchy high-contrast grade, deep blacks and bright highlights.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_grading",
+        "title": "Wikipedia: Color grading",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
+        "title": "Wikipedia: Chiaroscuro",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "rule-of-thirds",
+    "name": "Rule of thirds",
+    "category": "composition",
+    "definition": "Imagine the frame split into a 3 by 3 grid and place key elements on the lines or crossings.",
+    "effect": "Off-centre placement feels balanced and adds energy.",
+    "when_to_use": "Most portraits and landscapes; horizons on the upper or lower line.",
+    "phrasing": "subject placed on the left third of the frame",
+    "mistakes": [
+      "Treating it as a law; it is a guide that tight or symmetrical shots can ignore."
+    ],
+    "example_prompt": "Medium shot of a woman on a beach placed on the left third of the frame, the horizon on the lower third line, soft evening light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+        "title": "Rule of thirds (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "leading-lines",
+    "name": "Leading lines",
+    "category": "composition",
+    "definition": "Lines in the scene such as roads, rails or architecture guide the eye toward the subject.",
+    "effect": "Directs attention and adds depth.",
+    "when_to_use": "Corridors, roads, bridges, any scene with strong linear features.",
+    "phrasing": "leading lines of the railway tracks pulling toward the subject",
+    "mistakes": [
+      "Lines that lead the eye out of the frame instead of to the subject."
+    ],
+    "example_prompt": "Wide shot of a lone traveler on a railway line, converging tracks as leading lines pulling toward the figure, hazy dawn light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "symmetrical-center",
+    "name": "Symmetrical centre framing",
+    "category": "composition",
+    "definition": "The subject sits in the exact centre of a mirrored, balanced frame.",
+    "effect": "Formal, calm, sometimes eerie; strong graphic order.",
+    "when_to_use": "Architecture, portraits with a deadpan or unsettling tone.",
+    "phrasing": "perfectly symmetrical composition with the subject centred",
+    "mistakes": [
+      "Slightly off symmetry looks like a mistake; request exact symmetry."
+    ],
+    "example_prompt": "Perfectly symmetrical composition of a hotel lobby with a receptionist centred behind the desk, pastel colors, static camera.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "negative-space",
+    "name": "Negative space",
+    "category": "composition",
+    "definition": "Empty area around or beside the subject.",
+    "effect": "Isolation, calm or loneliness; gives the subject breathing room.",
+    "when_to_use": "Loneliness, minimalist product shots, quiet moments.",
+    "phrasing": "small subject in the lower corner with generous negative space",
+    "mistakes": [
+      "Leaving the empty area undefined; say what it is (sky, fog, wall)."
+    ],
+    "example_prompt": "A tiny figure in the lower right corner of the frame with vast empty negative space of pale grey fog above, static wide shot.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "lead-room",
+    "name": "Lead room",
+    "category": "composition",
+    "definition": "Open space in front of a moving or facing subject.",
+    "effect": "Makes motion feel natural and unforced; gives the subject somewhere to go.",
+    "when_to_use": "Profiles and moving characters.",
+    "phrasing": "extra space in front of the subject in the direction she is walking",
+    "mistakes": [
+      "Putting the space behind the subject, making them look cornered."
+    ],
+    "example_prompt": "Side tracking shot of a runner with extra lead room in front of her, open road ahead, early morning light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+        "title": "Rule of thirds (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "frame-within-frame",
+    "name": "Frame within a frame",
+    "category": "composition",
+    "definition": "Doors, windows or arches surround the subject, creating a second frame.",
+    "effect": "Focus, depth and a voyeuristic feel.",
+    "when_to_use": "Observation, confinement, directing the eye.",
+    "phrasing": "subject seen through a doorway, framed by the door",
+    "mistakes": [
+      "Frame so thick it blocks the subject."
+    ],
+    "example_prompt": "Medium shot of a man at a kitchen table seen through a doorway, the door frame forming a second frame, warm interior light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "depth-layers",
+    "name": "Foreground, midground, background",
+    "category": "composition",
+    "definition": "Layering objects at different distances to build depth.",
+    "effect": "Strong three-dimensional feel and parallax in moves.",
+    "when_to_use": "Establishing shots, tracking shots, landscapes.",
+    "phrasing": "foreground branches, a figure in the midground, mountains behind",
+    "mistakes": [
+      "Not naming each layer."
+    ],
+    "example_prompt": "Wide shot with out-of-focus reeds in the foreground, a fisherman in a boat in the midground, and misty mountains in the background, soft dawn light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "diagonal-composition",
+    "name": "Diagonal composition",
+    "category": "composition",
+    "definition": "Strong diagonal lines run across the frame.",
+    "effect": "Tension and dynamism; horizontal lines feel calm, diagonals feel active.",
+    "when_to_use": "Action, unrest, dynamic architecture.",
+    "phrasing": "strong diagonal composition running from lower left to upper right",
+    "mistakes": [
+      "Confusing diagonals with a Dutch tilt."
+    ],
+    "example_prompt": "A staircase forming a strong diagonal from lower left to upper right, a runner climbing it, hard sunlight, static shot.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "triangular-composition",
+    "name": "Triangle composition / rule of odds",
+    "category": "composition",
+    "definition": "Arrange subjects so they form a triangle or in odd numbers.",
+    "effect": "Stability and strength; odd groups feel natural.",
+    "when_to_use": "Group portraits, still life, hero poses.",
+    "phrasing": "three people arranged in a triangle with the leader at the apex",
+    "mistakes": [
+      "Even groups in rows can feel stiff."
+    ],
+    "example_prompt": "Three friends arranged in a triangle on a rooftop at dusk, the tallest at the apex, warm backlight, medium wide shot.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "balance-satellite",
+    "name": "Balance with satellite elements",
+    "category": "composition",
+    "definition": "Place the main subject off-centre and offset it with smaller elements.",
+    "effect": "Visual harmony without symmetry.",
+    "when_to_use": "Portraits and scenes that need a gentle imbalance.",
+    "phrasing": "main subject off-centre balanced by a small lamp on the opposite side",
+    "mistakes": [
+      "Letting the satellite element overpower the subject."
+    ],
+    "example_prompt": "A woman reading at the left of the frame, balanced by a small lit lamp on the right, warm interior light, medium shot.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "golden-ratio",
+    "name": "Golden ratio framing",
+    "category": "composition",
+    "definition": "Place elements along proportions near 1 to 1.618, a spiral-based refinement of the thirds.",
+    "effect": "A subtle sense of natural order.",
+    "when_to_use": "Fine-art style compositions; use thirds if the model does not understand it.",
+    "phrasing": "composition following the golden ratio spiral toward the subject",
+    "mistakes": [
+      "Relying on it as a model instruction; image models respond more reliably to thirds."
+    ],
+    "example_prompt": "Landscape composition following the golden ratio, a lone tree at the spiral's centre, soft golden light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+        "title": "Composition (visual arts) (Wikipedia)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

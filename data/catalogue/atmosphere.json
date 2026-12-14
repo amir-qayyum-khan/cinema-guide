@@ -1,0 +1,652 @@
+[
+  {
+    "id": "atm-rain",
+    "name": "Falling rain",
+    "category": "atmosphere",
+    "definition": "Water drops visibly falling through the shot right now. Meteorologists grade it from drizzle through light, moderate and heavy to violent (over 50 mm per hour).",
+    "effect": "Adds streaks, sound, a grey mood and wet highlights. Heavier rain shrinks visibility and hides the background.",
+    "when_to_use": "Melancholy, tension, release, noir, or dramatic arrivals and farewells. For rain that has already stopped use wet surfaces instead.",
+    "phrasing": "steady rain falling through the frame, fine streaks catching the light",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "drizzle: barely visible fine mist of drops, a few dots on the lens, the street only slightly darkened"
+      },
+      {
+        "level": "medium",
+        "phrasing": "steady rain: clear thin streaks falling, ripples in puddles, clothes dark and wet, background still readable"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "downpour: dense sheets of rain, bouncing splashes off the ground, soaked figures, distant buildings fading"
+      }
+    ],
+    "ask": {
+      "question": "How hard is the rain falling?",
+      "options": [
+        "Drizzle",
+        "Steady rain",
+        "Downpour"
+      ]
+    },
+    "mistakes": [
+      "Asking for rain and also dry, sharp, bright sunshine at the same time.",
+      "Using \"rainy\" when you mean wet ground after the rain has stopped."
+    ],
+    "example_prompt": "Wide shot of a man with a black umbrella crossing a neon-lit street in steady rain, thin streaks falling through the light, ripples in puddles, cool blue night.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "title": "Wikipedia: Rain",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-wet-surfaces",
+    "name": "Wet surfaces and puddles (after rain)",
+    "category": "atmosphere",
+    "definition": "Ground and objects left wet after the rain has stopped. Smooth wet pavement acts as a mirror-like specular reflector.",
+    "effect": "Reflections of lights, glossy darkened streets, and puddles, with no rain falling.",
+    "when_to_use": "Calm aftermath, neon noir, quiet mornings after a storm.",
+    "phrasing": "dry sky with clouds parting, wet asphalt and puddles reflecting the lights",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "damp: darker patches on the ground, a faint sheen on surfaces, dry-looking sky overhead"
+      },
+      {
+        "level": "medium",
+        "phrasing": "glossy wet: continuous mirror-like sheen reflecting lights and signs, a few small puddles"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "flooded puddles: wide pools with clear mirror reflections, splashes when anyone steps in"
+      }
+    ],
+    "ask": {
+      "question": "How wet is the ground?",
+      "options": [
+        "Slightly damp",
+        "Glossy wet street",
+        "Deep standing puddles"
+      ]
+    },
+    "mistakes": [
+      "Writing \"rainy street\" and getting falling rain. Describe the aftermath instead: dry sky, clouds parting, puddles and wet asphalt reflecting light."
+    ],
+    "example_prompt": "Wide shot of an empty street under a dry sky with clouds parting, glossy wet asphalt reflecting the red and green neon, small puddles, a lone cyclist passing.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Specular_reflection",
+        "title": "Wikipedia: Specular reflection",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Petrichor",
+        "title": "Wikipedia: Petrichor",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-wind",
+    "name": "Wind",
+    "category": "atmosphere",
+    "definition": "Moving air made visible by what it moves. Beaufort grades it from light breeze (leaves rustle) to strong breeze (large branches move) to gale (twigs break).",
+    "effect": "Adds life and motion to hair, clothing, grass and trees; strong wind makes the scene feel urgent.",
+    "when_to_use": "Open landscapes, coats and hair in motion, approaching storms.",
+    "phrasing": "wind moving through the grass and her hair and coat",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "light breeze: leaves rustle, a few strands of hair move, grass sways slightly"
+      },
+      {
+        "level": "medium",
+        "phrasing": "strong wind: large branches move, coats flap, grass bends in waves, hair streams sideways"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "gale: trees thrashing, debris flying, figures leaning into the wind, hard to walk"
+      }
+    ],
+    "ask": {
+      "question": "How strong is the wind?",
+      "options": [
+        "Light breeze",
+        "Strong wind",
+        "Gale"
+      ]
+    },
+    "mistakes": [
+      "Asking for wind but describing perfectly still hair and fabric."
+    ],
+    "example_prompt": "Medium shot of a woman on a cliff edge in strong wind, her coat flapping and hair streaming sideways, tall grass bending in waves.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
+        "title": "Wikipedia: Beaufort scale",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wind",
+        "title": "Wikipedia: Wind",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-fog",
+    "name": "Fog",
+    "category": "atmosphere",
+    "definition": "Water droplets in the air thick enough to cut visibility below about 1 km.",
+    "effect": "Hides distance, softens contrast and creates mystery and depth layers.",
+    "when_to_use": "Mystery, horror, loneliness, mornings, silhouettes.",
+    "phrasing": "thick fog swallowing the distance",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "light fog: distant trees fade to soft grey but shapes are still visible 200 metres away"
+      },
+      {
+        "level": "medium",
+        "phrasing": "medium fog: figures disappear beyond about 50 metres, lights glow with soft halos"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "dense fog: only a few metres visible, lamps become glowing blobs, everything else white-grey"
+      }
+    ],
+    "ask": {
+      "question": "How thick is the fog?",
+      "options": [
+        "Light fog",
+        "Medium fog",
+        "Dense fog"
+      ]
+    },
+    "mistakes": [
+      "Asking for fog and a crisp distant mountain at the same time."
+    ],
+    "example_prompt": "Wide shot of a lone lantern-carrying figure on a country road in medium fog, trees fading to soft grey shapes, the lamp glowing in a soft halo.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fog",
+        "title": "Wikipedia: Fog",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mist",
+        "title": "Wikipedia: Mist",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-haze",
+    "name": "Haze",
+    "category": "atmosphere",
+    "definition": "Dry particles (dust, smoke, pollution) suspended in the air that reduce contrast and clarity.",
+    "effect": "Distant objects look brownish or bluish and low in contrast; adds depth and a heat-and-dust mood.",
+    "when_to_use": "Hot summer days, smoggy cities, atmospheric landscapes, dreamy backlight.",
+    "phrasing": "soft golden haze in the air, distant hills fading in contrast",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "slight haze: distant hills slightly lower in contrast, sky a bit milky"
+      },
+      {
+        "level": "medium",
+        "phrasing": "visible haze: far buildings washed out and bluish-brown, sun is a soft disc"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "heavy smog: sun a dim orange disc, buildings beyond a few blocks barely visible"
+      }
+    ],
+    "ask": {
+      "question": "How strong is the haze?",
+      "options": [
+        "Slight haze",
+        "Visible haze",
+        "Heavy smog"
+      ]
+    },
+    "mistakes": [
+      "Mixing haze with a request for razor-sharp contrasty distant detail."
+    ],
+    "example_prompt": "Wide shot of a city skyline in visible haze, distant towers washed out and bluish, low sun a soft pale disc.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Haze",
+        "title": "Wikipedia: Haze",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-mist",
+    "name": "Mist",
+    "category": "atmosphere",
+    "definition": "A thin veil of tiny water droplets, more transparent than fog (visibility above 1 km).",
+    "effect": "Soft, delicate, dewy; hints at depth without hiding the scene.",
+    "when_to_use": "Dawn, lakes and forests, romance, gentle mystery.",
+    "phrasing": "thin morning mist drifting low over the water",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "faint veil: a soft whiteness in the distance, close detail fully clear"
+      },
+      {
+        "level": "medium",
+        "phrasing": "low drifting mist: ribbons hanging at knee height over water or grass, tree tops clear"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "thick mist: whole valley filled with a pale layer, only nearest trees sharp"
+      }
+    ],
+    "ask": {
+      "question": "How much mist?",
+      "options": [
+        "A faint veil",
+        "Low drifting mist",
+        "Thick mist"
+      ]
+    },
+    "mistakes": [
+      "Using mist and fog as the same thing; mist leaves the scene readable."
+    ],
+    "example_prompt": "Wide shot of a lake at dawn with low drifting mist hanging over the still water, a rowing boat in the middle, pine silhouettes behind.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mist",
+        "title": "Wikipedia: Mist",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fog",
+        "title": "Wikipedia: Fog",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-snow",
+    "name": "Snow",
+    "category": "atmosphere",
+    "definition": "Falling or settled ice crystals that look white by scattering light. Light snowfall keeps visibility above 1 km, heavy snowfall drops it below 0.5 km.",
+    "effect": "Quiet, bright, cold; muffles the world and reflects light upward.",
+    "when_to_use": "Winter, silence, loneliness, holidays, harsh survival.",
+    "phrasing": "snow falling gently, soft white flakes drifting past",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "light flurries: a few slow flakes visible against dark backgrounds, ground barely dusted"
+      },
+      {
+        "level": "medium",
+        "phrasing": "steady snowfall: soft thick flakes, ground and rooftops white, distance softened"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "blizzard: wind-driven white streaks, near zero visibility, figures hunched and half buried"
+      }
+    ],
+    "ask": {
+      "question": "How heavy is the snow?",
+      "options": [
+        "Light flurries",
+        "Steady snowfall",
+        "Blizzard"
+      ]
+    },
+    "mistakes": [
+      "Asking for snow in a scene with visible green summer leaves."
+    ],
+    "example_prompt": "Wide shot of a fox crossing a quiet village lane in steady snowfall, soft thick flakes drifting through the glow of windows, rooftops white.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Snow",
+        "title": "Wikipedia: Snow",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Blizzard",
+        "title": "Wikipedia: Blizzard",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-dust",
+    "name": "Dust in the air",
+    "category": "atmosphere",
+    "definition": "Fine particles floating or kicked up that catch light.",
+    "effect": "Gives light beams texture, a sense of age, heat and abandonment.",
+    "when_to_use": "Old attics, barns, deserts, battlefields, sunlit rooms.",
+    "phrasing": "dust motes floating in the sunlight",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "floating motes: individual specks drifting slowly through a single sunbeam"
+      },
+      {
+        "level": "medium",
+        "phrasing": "kicked-up cloud: dust rising behind boots and hooves and hanging in the light"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "thick choking dust: dense brown cloud, sun a dim disc, characters covering their faces"
+      }
+    ],
+    "ask": {
+      "question": "How dusty is it?",
+      "options": [
+        "Floating motes",
+        "Kicked-up cloud",
+        "Thick choking dust"
+      ]
+    },
+    "mistakes": [
+      "Asking for dust in a scene described as freshly rained on."
+    ],
+    "example_prompt": "Wide shot of an abandoned workshop, dust motes drifting slowly through a single sunbeam from a broken window, old tools in shadow.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dust_storm",
+        "title": "Wikipedia: Dust storm",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Volumetric_lighting",
+        "title": "Wikipedia: Volumetric lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-smoke",
+    "name": "Smoke",
+    "category": "atmosphere",
+    "definition": "Airborne particles from burning that can look dark, yellow-brown or white and scatter light strongly.",
+    "effect": "Adds mood, depth and visible light beams; dark smoke signals danger.",
+    "when_to_use": "Fires, bars, noir, battlefields, cigarettes, stage haze.",
+    "phrasing": "smoke curling through the beam of light",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "thin curl: a single thread rising from a cigarette or candle"
+      },
+      {
+        "level": "medium",
+        "phrasing": "drifting layers: grey smoke hanging in horizontal bands, light beams visible in it"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "dense billowing smoke: black rolling clouds, orange glow behind, figures half hidden"
+      }
+    ],
+    "ask": {
+      "question": "How much smoke?",
+      "options": [
+        "A thin curl",
+        "Drifting layers",
+        "Dense billowing smoke"
+      ]
+    },
+    "mistakes": [
+      "Mixing smoke with a request for a perfectly clear background."
+    ],
+    "example_prompt": "Wide shot of a jazz club in drifting layers of smoke, a single spotlight beam visible through it, saxophonist in silhouette.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Smoke",
+        "title": "Wikipedia: Smoke",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-heat-shimmer",
+    "name": "Heat shimmer",
+    "category": "atmosphere",
+    "definition": "Air over hot surfaces bends light, so distant objects waver and a road can look like it has a pool of water.",
+    "effect": "Blurry, wobbling distance; feels hot, dry and uneasy.",
+    "when_to_use": "Deserts, summer roads, fires, jet exhaust, long telephoto shots.",
+    "phrasing": "heat shimmer rising off the hot asphalt, distant figures wavering",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "faint ripple: far objects slightly wobble at the horizon"
+      },
+      {
+        "level": "medium",
+        "phrasing": "clear wavering: the road surface and distant cars ripple and soften"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "mirage-like pools: far road looks like silver water, vehicles float and stretch"
+      }
+    ],
+    "ask": {
+      "question": "How strong is the shimmer?",
+      "options": [
+        "Faint ripple",
+        "Clear wavering",
+        "Mirage-like pools"
+      ]
+    },
+    "mistakes": [
+      "Using it in cold overcast scenes."
+    ],
+    "example_prompt": "Telephoto shot of a pickup truck far down a desert highway, heat shimmer rising off the asphalt, the distant road like a silver pool, long telephoto compression.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Heat_haze",
+        "title": "Wikipedia: Heat haze",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Long-focus_lens",
+        "title": "Wikipedia: Long-focus lens",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-storm-lightning",
+    "name": "Storm and lightning",
+    "category": "atmosphere",
+    "definition": "Thunderstorm conditions with branching lightning that flashes in rapid strokes and lights the whole scene.",
+    "effect": "Sudden bright flashes, dark heavy sky, high tension.",
+    "when_to_use": "Horror, climaxes, dramatic reveals, supernatural moments.",
+    "phrasing": "a flash of branching lightning lighting the dark storm sky",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "distant flickers: faint flashes behind clouds, sheet lightning softly lighting the cloud edges"
+      },
+      {
+        "level": "medium",
+        "phrasing": "close lightning: bright branching bolts, hard white flashes freezing the scene for a moment"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "violent storm: repeated strobing bolts, torn clouds, rain sheeting sideways, ground lit white"
+      }
+    ],
+    "ask": {
+      "question": "How intense is the storm?",
+      "options": [
+        "Distant flickers",
+        "Close lightning",
+        "Violent storm"
+      ]
+    },
+    "mistakes": [
+      "Asking for sunny blue sky and lightning together.",
+      "Steady glow instead of a short flash."
+    ],
+    "example_prompt": "Wide shot of a farmhouse on a hill under a violent storm, branching lightning lighting the clouds in a hard white flash, rain driving sideways.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "title": "Wikipedia: Lightning",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "title": "Wikipedia: Rain",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-god-rays",
+    "name": "God rays / volumetric light",
+    "category": "atmosphere",
+    "definition": "Visible shafts of light made by sun or lamps passing through haze, smoke, dust or gaps in clouds.",
+    "effect": "Beams that give depth, awe and a spiritual or dramatic feel.",
+    "when_to_use": "Forests, cathedrals, windows, dusk, any scene where light should be seen.",
+    "phrasing": "visible god rays slanting through the haze",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "faint glow: soft widening light through a hazy sky, beams barely visible"
+      },
+      {
+        "level": "medium",
+        "phrasing": "clear shafts: distinct slanted beams across the room or trees, floating particles inside"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "dramatic dense beams: bold bright columns of light cutting through thick smoke or fog"
+      }
+    ],
+    "ask": {
+      "question": "How strong are the beams?",
+      "options": [
+        "Faint glow",
+        "Clear shafts",
+        "Dramatic dense beams"
+      ]
+    },
+    "mistakes": [
+      "Asking for beams without anything in the air (haze, dust, mist) to show them."
+    ],
+    "example_prompt": "Wide shot of a forest clearing at dawn with clear shafts of sunlight slanting through the mist between the trees, floating particles glowing in the beams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Volumetric_lighting",
+        "title": "Wikipedia: Volumetric lighting",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crepuscular_rays",
+        "title": "Wikipedia: Crepuscular rays",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-sandstorm",
+    "name": "Sandstorm",
+    "category": "atmosphere",
+    "definition": "Wind-driven sand and dust that can form a towering wall and cut visibility sharply (a haboob can be 1.6 km high).",
+    "effect": "Orange-brown choking atmosphere, dark and menacing, with flying grit.",
+    "when_to_use": "Desert survival, apocalyptic scenes, chases.",
+    "phrasing": "a towering wall of sand rolling across the desert",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "blowing sand: grains skimming along the ground, horizon hazy orange, people squinting"
+      },
+      {
+        "level": "medium",
+        "phrasing": "thick storm: air filled with brown dust, shapes visible only up to a few metres, cloth over faces"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "wall of sand: huge rolling brown cliff swallowing the horizon, daylight turning dark orange"
+      }
+    ],
+    "ask": {
+      "question": "How severe is the sandstorm?",
+      "options": [
+        "Blowing sand at ground level",
+        "Thick storm",
+        "Wall of sand approaching"
+      ]
+    },
+    "mistakes": [
+      "Asking for a clean blue sky behind a sandstorm."
+    ],
+    "example_prompt": "Wide shot of a caravan on a dune crest as a towering wall of sand rolls across the desert behind them, the sky turning dark orange, cloth wrapped over faces.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dust_storm",
+        "title": "Wikipedia: Dust storm",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wind",
+        "title": "Wikipedia: Wind",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "atm-falling-leaves",
+    "name": "Falling leaves and petals",
+    "category": "atmosphere",
+    "definition": "Leaves (autumn leaves turn yellow, orange, red, purple and brown before they drop) or blossom petals scattering from branches, often carried by a light breeze.",
+    "effect": "Gentle passing motion and seasonal mood; blossoms last only a week or two, so falling petals read as fleeting.",
+    "when_to_use": "Autumn scenes, spring blossoms, farewells, romance, memory.",
+    "phrasing": "autumn leaves drifting slowly down through the frame",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "a few drifting: three or four leaves spiralling down slowly in the foreground"
+      },
+      {
+        "level": "medium",
+        "phrasing": "steady flutter: many leaves falling continuously, some caught in the light, ground carpeted"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "swirling shower: wind lifts a dense cloud of leaves or petals around the characters"
+      }
+    ],
+    "ask": {
+      "question": "How many leaves or petals?",
+      "options": [
+        "A few drifting",
+        "A steady flutter",
+        "A swirling shower"
+      ]
+    },
+    "mistakes": [
+      "Asking for falling leaves with bare winter trees or without naming the tree."
+    ],
+    "example_prompt": "Wide shot of a couple walking under a cherry tree, a steady flutter of pink petals drifting down through the afternoon light, soft focus background.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Autumn_leaf_color",
+        "title": "Wikipedia: Autumn leaf color",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hanami",
+        "title": "Wikipedia: Hanami",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wind",
+        "title": "Wikipedia: Wind",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

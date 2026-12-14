@@ -1,0 +1,680 @@
+[
+  {
+    "id": "light-three-point",
+    "name": "Three-point lighting",
+    "category": "lighting",
+    "definition": "A classic setup of a key light, a fill light on the opposite side, and a backlight behind the subject.",
+    "effect": "Shaped, dimensional subject that separates cleanly from the background; polished and conventional.",
+    "when_to_use": "Interviews, clean dialogue, commercials, any scene that must look professional and readable.",
+    "phrasing": "classic three-point lighting with a soft key, gentle fill and a rim of backlight separating her from the background",
+    "mistakes": [
+      "Too much fill, which flattens the face.",
+      "Leaving out the backlight and losing separation from the background."
+    ],
+    "example_prompt": "Medium shot of a scientist at a lab bench, classic three-point lighting, soft key from camera left, gentle fill, a thin backlight edge separating her from the dark wall.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-key",
+    "name": "Key light",
+    "category": "lighting",
+    "definition": "The main light on a subject, which sets the overall lighting design. It usually sits 30 to 45 degrees off the camera axis and raised.",
+    "effect": "Defines where light falls and where shadows go, and therefore the mood and direction of the scene.",
+    "when_to_use": "Always; decide the key first and everything else supports it.",
+    "phrasing": "a single soft key light from camera left, raised and angled down",
+    "ask": {
+      "question": "Where should the main light come from?",
+      "options": [
+        "Window or side light",
+        "Overhead or top light",
+        "Low or under-light",
+        "Behind the subject (backlight)"
+      ]
+    },
+    "mistakes": [
+      "Describing several equal lights with no dominant one; the result looks flat and confused."
+    ],
+    "example_prompt": "Close-up of a pianist, a single warm key light from a window on camera left, shadows falling softly to the right, dark room.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-fill",
+    "name": "Fill light",
+    "category": "lighting",
+    "definition": "A softer, weaker light opposite the key that lifts the shadows, usually no more than half as bright.",
+    "effect": "Controls contrast. A strong fill looks gentle and open; little or no fill looks dramatic.",
+    "when_to_use": "To make shadows readable or soften a face. Remove it for low-key drama.",
+    "phrasing": "gentle fill light lifting the shadow side of her face",
+    "mistakes": [
+      "Too much fill makes the image flat."
+    ],
+    "example_prompt": "Medium close-up of a man by a window, a soft key from the left and a gentle fill from the right lifting the shadow side, even and friendly.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-back",
+    "name": "Backlight",
+    "category": "lighting",
+    "definition": "A light from behind and usually above the subject, also called a hair or shoulder light.",
+    "effect": "Draws a bright rim along hair and shoulders that separates the subject from the background and adds depth.",
+    "when_to_use": "Dark backgrounds, hair detail, giving a figure a halo.",
+    "phrasing": "backlight tracing a bright edge along her hair and shoulders",
+    "mistakes": [
+      "Backlight so strong it blows out detail and washes the face."
+    ],
+    "example_prompt": "Medium shot of a woman in a dark studio, a backlight tracing a thin bright edge along her hair and shoulders, face softly lit from the front.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Photographic_lighting",
+        "title": "Wikipedia: Photographic lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-rembrandt",
+    "name": "Rembrandt lighting",
+    "category": "lighting",
+    "definition": "A portrait pattern where a small lit triangle appears under the eye on the shadowed side of the face; the key sits high, in front and to one side, with a weaker fill opposite.",
+    "effect": "Sculpted, painterly drama while keeping the face readable.",
+    "when_to_use": "Serious drama, period work, portraits needing depth without full silhouette.",
+    "phrasing": "Rembrandt lighting with a small triangle of light on the shadowed cheek",
+    "mistakes": [
+      "The triangle should be no longer than the nose and no wider than the eye."
+    ],
+    "example_prompt": "Close-up of an old sea captain, Rembrandt lighting, a small triangle of light under his shadowed eye, dark painterly background.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting",
+        "title": "Wikipedia: Rembrandt lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-butterfly",
+    "name": "Butterfly (Paramount) lighting",
+    "category": "lighting",
+    "definition": "A single key high above and in line with the camera, casting a butterfly-shaped shadow beneath the nose.",
+    "effect": "Glamorous and symmetrical, with defined cheekbones and a soft shadow under the chin.",
+    "when_to_use": "Classic Hollywood glamour, beauty close-ups.",
+    "phrasing": "butterfly lighting, a soft key directly above the lens, small shadow under the nose",
+    "mistakes": [
+      "Making the shadow under the nose harsh; a reflector beneath can soften it."
+    ],
+    "example_prompt": "Close-up of a 1940s film star, butterfly lighting from a soft key high above the camera, small shadow beneath the nose, glossy highlights.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-butterfly-lighting/",
+        "title": "StudioBinder: Butterfly lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-split",
+    "name": "Split lighting",
+    "category": "lighting",
+    "definition": "The key sits about 90 degrees to the side so half the face is lit and half is in shadow.",
+    "effect": "Dramatic, divided, duality, menace or inner conflict.",
+    "when_to_use": "Villains, moral conflict, tense reveals.",
+    "phrasing": "split lighting, one half of the face lit and the other half in shadow",
+    "mistakes": [
+      "Using it for a warm friendly scene."
+    ],
+    "example_prompt": "Close-up of a man staring into the camera, split lighting from the side, one half of his face lit, the other half lost in shadow.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Photographic_lighting",
+        "title": "Wikipedia: Photographic lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-loop",
+    "name": "Loop lighting",
+    "category": "lighting",
+    "definition": "The key sits about 45 degrees to the side and just above eye level so the nose casts a small loop shadow toward the cheek.",
+    "effect": "Flattering and natural with some dimension, less dramatic than Rembrandt.",
+    "when_to_use": "The standard for gentle portraits and everyday drama.",
+    "phrasing": "loop lighting, soft key from 45 degrees raised slightly, small shadow loop by the nose",
+    "mistakes": [
+      "Letting the nose shadow join the cheek shadow; that becomes Rembrandt."
+    ],
+    "example_prompt": "Close-up of a young teacher smiling, loop lighting, soft key from 45 degrees above eye level, small gentle nose shadow.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-loop-lighting/",
+        "title": "StudioBinder: Loop lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-broad",
+    "name": "Broad lighting",
+    "category": "lighting",
+    "definition": "Lighting the side of the face that is turned toward the camera, so the shadow falls on the far side.",
+    "effect": "Widens the face and softens texture; open and friendly.",
+    "when_to_use": "Narrow faces, open and friendly characters.",
+    "phrasing": "broad lighting, the key lighting the side of her face turned toward the camera",
+    "mistakes": [
+      "Using it on a round face when you want slimness."
+    ],
+    "example_prompt": "Close-up of a thin man turning his head slightly away, broad lighting, key on the side of his face toward the camera, soft and open.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-broad-lighting-photography/",
+        "title": "StudioBinder: Broad lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-short",
+    "name": "Short lighting",
+    "category": "lighting",
+    "definition": "Lighting the side of the face turned away from the camera, leaving the camera-facing side in shadow.",
+    "effect": "More shadow, contrast and a sculpted dramatic look that does not emphasise width.",
+    "when_to_use": "Drama, mystery, most faces.",
+    "phrasing": "short lighting, key on the far side of the face, the near side falling into shadow",
+    "mistakes": [
+      "Using it when you need soft, even skin."
+    ],
+    "example_prompt": "Close-up of a woman at a window, short lighting, the key lighting the far side of her face while the near cheek falls into shadow.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-broad-lighting-photography/",
+        "title": "StudioBinder: Broad lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-high-key",
+    "name": "High-key lighting",
+    "category": "lighting",
+    "definition": "Bright, even lighting with a low ratio between key and fill, so there are few deep shadows.",
+    "effect": "Upbeat, open, clean; little drama.",
+    "when_to_use": "Comedy, beauty, commercials, interviews, light-hearted scenes.",
+    "phrasing": "high-key lighting, bright and even with soft minimal shadows",
+    "ask": {
+      "question": "How bright and open should the scene feel?",
+      "options": [
+        "Very bright and airy",
+        "Bright with gentle shadows",
+        "Balanced"
+      ]
+    },
+    "mistakes": [
+      "Using it for thriller or horror."
+    ],
+    "example_prompt": "Wide shot of a bright kitchen at breakfast, high-key lighting, soft even light everywhere, minimal shadows, cheerful.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/High-key_lighting",
+        "title": "Wikipedia: High-key lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-low-key",
+    "name": "Low-key lighting",
+    "category": "lighting",
+    "definition": "Mostly dark frame with strong key-to-fill contrast and deep shadows, usually with little or no fill.",
+    "effect": "Moody, mysterious, tense, with faces emerging from the dark.",
+    "when_to_use": "Thriller, noir, horror, secrets.",
+    "phrasing": "low-key lighting, deep shadows and a single pool of light",
+    "mistakes": [
+      "Writing \"dark\" and getting a muddy underexposed image; specify where the light is."
+    ],
+    "example_prompt": "Medium shot of a detective at a desk in a dark office, low-key lighting, one pool of light on his face, the rest falling into deep shadow.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Film_noir",
+        "title": "Wikipedia: Film noir",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-chiaroscuro",
+    "name": "Chiaroscuro",
+    "category": "lighting",
+    "definition": "Strong contrast of light and dark across the frame, from Renaissance and Baroque painting, used in film for very low-key looks.",
+    "effect": "Volume, drama and painterly mood.",
+    "when_to_use": "Period work, noir, painterly dramas.",
+    "phrasing": "chiaroscuro lighting, strong light-dark contrast like a Baroque painting",
+    "mistakes": [
+      "Applying it to a flat, brightly lit scene."
+    ],
+    "example_prompt": "Wide shot of a monk reading by a single shaft of light in a stone chapel, chiaroscuro, strong light-dark contrast like a Caravaggio painting.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
+        "title": "Wikipedia: Chiaroscuro",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Film_noir",
+        "title": "Wikipedia: Film noir",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-motivated",
+    "name": "Motivated lighting",
+    "category": "lighting",
+    "definition": "Lighting that imitates or accentuates a believable source in the scene, so every light has a reason.",
+    "effect": "Naturalistic: the light feels like it belongs to the place.",
+    "when_to_use": "Realistic drama, any scene where light should feel justified.",
+    "phrasing": "motivated lighting, daylight from the window camera left",
+    "mistakes": [
+      "Light with no visible or implied source, which looks fake."
+    ],
+    "example_prompt": "Medium shot of a woman cooking in a small kitchen, motivated lighting, daylight coming from the window on the right, warm lamp glow on the counter.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-motivated-lighting/",
+        "title": "StudioBinder: Motivated lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-practical",
+    "name": "Practical lights",
+    "category": "lighting",
+    "definition": "Light sources visible in the shot, such as lamps, candles or screens.",
+    "effect": "Shows the viewer where light comes from and adds warmth and realism.",
+    "when_to_use": "Night interiors, intimate scenes, anywhere you want the lamp or screen to be the source.",
+    "phrasing": "lit by a practical table lamp in the frame",
+    "ask": {
+      "question": "What visible light source should be in the shot?",
+      "options": [
+        "Table or floor lamp",
+        "Candle or fire",
+        "Neon sign",
+        "Phone or TV screen"
+      ]
+    },
+    "mistakes": [
+      "Naming a lamp but giving it no glow on the surroundings."
+    ],
+    "example_prompt": "Medium close-up of a teenager gaming in a dark bedroom, lit by the practical glow of the monitor and a small desk lamp, blue-white on her face.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-motivated-lighting/",
+        "title": "StudioBinder: Motivated lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-silhouette",
+    "name": "Silhouette",
+    "category": "lighting",
+    "definition": "The subject is dark against a bright background, with no detail, created by backlight and exposure for the background.",
+    "effect": "Mystery, anonymity, bold shape.",
+    "when_to_use": "Sunsets, doorways, iconic poses, anonymous figures.",
+    "phrasing": "a silhouette against a bright sunset sky, the figure reading as a solid black shape",
+    "mistakes": [
+      "Expecting visible expression or face detail."
+    ],
+    "example_prompt": "Wide shot of a lone hiker silhouetted on a ridge against a blazing orange sunset sky, the figure a solid black shape, long shadow behind.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Silhouette",
+        "title": "Wikipedia: Silhouette",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-rim",
+    "name": "Rim light",
+    "category": "lighting",
+    "definition": "A light behind the subject that outlines the edge of the body, also called an accent or hair light.",
+    "effect": "A glowing outline that creates separation and depth.",
+    "when_to_use": "Dark scenes, smoke, sci-fi, hero reveals.",
+    "phrasing": "rim light outlining her figure in glowing edge light",
+    "mistakes": [
+      "Rim light with no dark background, which gets lost."
+    ],
+    "example_prompt": "Wide shot of a figure standing in a smoky corridor, strong rim light outlining his shoulders and head, face in shadow.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Photographic_lighting",
+        "title": "Wikipedia: Photographic lighting",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-hard",
+    "name": "Hard light",
+    "category": "lighting",
+    "definition": "Light from a small bright source that gives high contrast and crisp-edged shadows.",
+    "effect": "Graphic, sharp, tense or harsh; shows texture and every wrinkle.",
+    "when_to_use": "Midday sun, noir, tough characters, strong shadow patterns.",
+    "phrasing": "hard light with crisp sharp-edged shadows",
+    "mistakes": [
+      "Expecting flattering skin from a small hard source."
+    ],
+    "example_prompt": "Close-up of a boxer in a locker room, hard light from a bare bulb above, crisp black shadows under his brow and jaw.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light",
+        "title": "Wikipedia: Hard and soft light",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-soft",
+    "name": "Soft light",
+    "category": "lighting",
+    "definition": "Light from a large, diffused source that wraps around the subject with feathered shadow edges.",
+    "effect": "Gentle, flattering, calm; low contrast.",
+    "when_to_use": "Beauty, romance, overcast daylight, tender scenes.",
+    "phrasing": "soft diffused light wrapping gently around her face",
+    "mistakes": [
+      "Assuming dim light is soft; softness is about source size and diffusion."
+    ],
+    "example_prompt": "Close-up of a mother holding a baby by a large window, soft diffused daylight wrapping around both faces, gentle feathered shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light",
+        "title": "Wikipedia: Hard and soft light",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-bounce",
+    "name": "Bounce light",
+    "category": "lighting",
+    "definition": "Light redirected from a bounce board, wall or reflector to spread and soften it.",
+    "effect": "Softer, broader fill and gentle shadows.",
+    "when_to_use": "Tight rooms, fill from a white wall, soft room glow.",
+    "phrasing": "soft bounced light off a white wall filling the room",
+    "mistakes": [
+      "Bouncing off a coloured wall without wanting a colour cast."
+    ],
+    "example_prompt": "Wide shot of a quiet living room at dusk, soft bounced light filling the room off a pale ceiling, soft wrapping shadows.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-bounce-light/",
+        "title": "StudioBinder: Bounce light",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-negative-fill",
+    "name": "Negative fill",
+    "category": "lighting",
+    "definition": "Removing light from the shadow side using black flags or fabric, instead of adding a fill light.",
+    "effect": "Deeper shadows and higher contrast, more sculpted faces.",
+    "when_to_use": "Soft daylight or bright rooms where you want drama without extra lamps.",
+    "phrasing": "deep shadow side of her face, black flags absorbing the light, strong contrast",
+    "mistakes": [
+      "Asking for contrast in a white room with no mention of shadow side."
+    ],
+    "example_prompt": "Close-up of a woman by a large window in a pale room, strong shadow side on her face from negative fill, high-contrast sculpted look.",
+    "sources": [
+      {
+        "url": "https://filmfarm.de/en/negative-fill",
+        "title": "Filmfarm Lexikon: Negative fill",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-tungsten",
+    "name": "Tungsten light",
+    "category": "lighting",
+    "definition": "Warm incandescent light, with studio lamps around 3200 K and household bulbs around 2400 K.",
+    "effect": "Warm orange-amber glow that feels intimate and homely.",
+    "when_to_use": "Cosy interiors, evening rooms, nostalgia.",
+    "phrasing": "warm tungsten lamp light, amber glow",
+    "ask": {
+      "question": "How warm should the indoor light be?",
+      "options": [
+        "Soft candle-warm",
+        "Warm household amber",
+        "Neutral studio tungsten"
+      ]
+    },
+    "mistakes": [
+      "Mixing warm tungsten with cool daylight unintentionally."
+    ],
+    "example_prompt": "Medium two-shot of an old couple at a table in the evening, warm tungsten lamp light, amber glow on their faces, dark window behind.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-daylight",
+    "name": "Daylight",
+    "category": "lighting",
+    "definition": "Natural sunlight and skylight, about 5500 to 6500 K depending on conditions, with overcast near 6500 K.",
+    "effect": "Neutral to cool white light; direct sun is hard, overcast is soft.",
+    "when_to_use": "Natural exteriors and window-lit interiors.",
+    "phrasing": "neutral natural daylight",
+    "ask": {
+      "question": "What kind of daylight?",
+      "options": [
+        "Direct hard sun",
+        "Soft overcast",
+        "Window light indoors"
+      ]
+    },
+    "mistakes": [
+      "Saying \"daylight\" with no sun direction or weather."
+    ],
+    "example_prompt": "Wide shot of a farmer walking a dirt road under soft overcast daylight, neutral colours, gentle shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light",
+        "title": "Wikipedia: Hard and soft light",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-neon",
+    "name": "Neon light",
+    "category": "lighting",
+    "definition": "Glowing tube light where each gas gives its own colour (neon is orange-red).",
+    "effect": "Saturated coloured pools of light, urban night mood, coloured reflections on wet streets.",
+    "when_to_use": "Night cities, bars, cyberpunk, noir.",
+    "phrasing": "saturated neon glow reflecting on wet pavement",
+    "ask": {
+      "question": "What neon colours?",
+      "options": [
+        "Pink and blue",
+        "Red and orange",
+        "Green and teal",
+        "You choose"
+      ]
+    },
+    "mistakes": [
+      "Using many clashing neon colours with no dominant one."
+    ],
+    "example_prompt": "Medium shot of a man in a rain jacket under a buzzing pink and blue neon sign in a back alley, coloured light spilling on wet pavement.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Neon_lighting",
+        "title": "Wikipedia: Neon lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-firelight",
+    "name": "Firelight",
+    "category": "lighting",
+    "definition": "Flickering warm light from fire, about 1850 K (candle level).",
+    "effect": "Moving orange-gold light with flickering shadows; primal and intimate.",
+    "when_to_use": "Campfires, fireplaces, candlelit rooms, medieval scenes.",
+    "phrasing": "flickering firelight, warm orange glow dancing on their faces",
+    "ask": {
+      "question": "What kind of fire?",
+      "options": [
+        "Campfire",
+        "Fireplace",
+        "Candles",
+        "Burning building"
+      ]
+    },
+    "mistakes": [
+      "Even steady light without flicker."
+    ],
+    "example_prompt": "Wide shot of three travellers around a campfire in a dark forest, flickering firelight dancing on their faces, warm orange against the cold blue night.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-motivated-lighting/",
+        "title": "StudioBinder: Motivated lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-moonlight",
+    "name": "Moonlight",
+    "category": "lighting",
+    "definition": "Night light read by the eye as cool blue; cinematic night often uses added lights or day-for-night to suggest it.",
+    "effect": "Cool, soft, quiet and mysterious.",
+    "when_to_use": "Night exteriors, romance, horror, stillness.",
+    "phrasing": "cool blue moonlight, soft shadows",
+    "ask": {
+      "question": "How strong is the moon?",
+      "options": [
+        "Full moon bright",
+        "Cloud-covered dim",
+        "Moon behind the subject"
+      ]
+    },
+    "mistakes": [
+      "Making night fully black with no readable detail."
+    ],
+    "example_prompt": "Wide shot of a girl standing in a silent field under cool blue moonlight, long soft shadows, mist low on the ground.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Day_for_night",
+        "title": "Wikipedia: Day for night",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/blog/what-is-motivated-lighting/",
+        "title": "StudioBinder: Motivated lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-sodium",
+    "name": "Sodium streetlamp",
+    "category": "lighting",
+    "definition": "Orange street lamps; low pressure sodium is nearly monochrome yellow-orange, high pressure is broader.",
+    "effect": "Dingy amber night streets with poor colour (red can look black).",
+    "when_to_use": "Gritty urban night, 1970s to 1990s city looks.",
+    "phrasing": "amber sodium streetlamps casting an orange glow on the empty road",
+    "mistakes": [
+      "Using it and expecting accurate colours."
+    ],
+    "example_prompt": "Wide shot of an empty back street at night under amber sodium streetlamps, orange pools of light, colours muted and dingy.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sodium-vapor_lamp",
+        "title": "Wikipedia: Sodium-vapor lamp",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "light-led-rgb",
+    "name": "LED RGB / coloured gel light",
+    "category": "lighting",
+    "definition": "LED sources that mix red, green and blue emitters in varying shares to produce a wide range of colours, alongside coloured gels.",
+    "effect": "Stylised colour washes; warm gel colours suggest passion and cool blues suggest sadness or isolation.",
+    "when_to_use": "Music videos, sci-fi, clubs, emotional colour-coding.",
+    "phrasing": "stylised magenta and cyan colour wash lighting from LED panels",
+    "ask": {
+      "question": "What colour wash?",
+      "options": [
+        "Magenta and cyan",
+        "Red and amber",
+        "Blue and teal",
+        "You choose"
+      ]
+    },
+    "mistakes": [
+      "Mixing three or more saturated colours."
+    ],
+    "example_prompt": "Medium shot of a singer in a dark studio, magenta and cyan LED colour wash from opposite sides, soft haze, stylised.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/LED_lamp",
+        "title": "Wikipedia: LED lamp",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cinematography",
+        "title": "Wikipedia: Cinematography",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

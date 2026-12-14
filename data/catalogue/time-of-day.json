@@ -1,0 +1,265 @@
+[
+  {
+    "id": "tod-dawn",
+    "name": "Dawn",
+    "category": "time-of-day",
+    "definition": "The first light before sunrise, when the sky brightens in cool tones with the sun still below the horizon.",
+    "effect": "Quiet, cool and fresh; low contrast, mist common, pale pink-blue sky.",
+    "when_to_use": "Beginnings, solitude, hunting or hiking, waking scenes.",
+    "phrasing": "pale pre-dawn light, cool blue sky with a faint pink glow on the horizon",
+    "mistakes": [
+      "Asking for hard long shadows; the sun is not up yet."
+    ],
+    "example_prompt": "Wide shot of a fisherman pushing a boat into still water at dawn, pale pre-sunrise light, cool blue with a faint pink glow on the horizon, mist on the water.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Twilight",
+        "title": "Wikipedia: Twilight",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_hour",
+        "title": "Wikipedia: Blue hour",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-sunrise",
+    "name": "Sunrise",
+    "category": "time-of-day",
+    "definition": "The sun just breaking the horizon; light is low, warm and reddish, around 2000 K at the very edge.",
+    "effect": "Warm low-angle light with long shadows and glowing edges.",
+    "when_to_use": "Hope, new starts, hero entrances, landscapes.",
+    "phrasing": "low warm sunrise light, long shadows and glowing edges",
+    "mistakes": [
+      "Mixing sunrise with a high midday sun overhead."
+    ],
+    "example_prompt": "Wide shot of a runner on an empty beach at sunrise, low warm light, long shadows stretching across the sand, sparkling rim light on the waves.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+        "title": "Wikipedia: Golden hour (photography)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-morning",
+    "name": "Morning light",
+    "category": "time-of-day",
+    "definition": "Light from a sun that has climbed up from the horizon; solar elevation rises from the horizon at sunrise toward its peak at solar noon.",
+    "effect": "Clear daylight with a moderate sun angle, gentler than midday overhead sun.",
+    "when_to_use": "Everyday scenes, starts of days, school and work.",
+    "phrasing": "clear morning light, sun climbing in the sky",
+    "mistakes": [],
+    "example_prompt": "Tracking shot of a cyclist riding through a leafy neighbourhood in clear morning light, sun climbing above the rooftops.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sun_path",
+        "title": "Wikipedia: Sun path",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-midday",
+    "name": "Midday sun",
+    "category": "time-of-day",
+    "definition": "The sun overhead, hard direct light at about 5500 K or more with short sharp shadows.",
+    "effect": "Harsh, bright, high contrast with dark eye shadows; feels hot and exposed.",
+    "when_to_use": "Deserts, tension, showdowns, heat, bright summers.",
+    "phrasing": "harsh midday sun overhead, short sharp shadows",
+    "mistakes": [
+      "Expecting flattering portrait light from overhead hard sun."
+    ],
+    "example_prompt": "Wide shot of two gunmen facing each other in a dusty street at midday, harsh overhead sun, short sharp shadows, squinting eyes.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Photographic_lighting",
+        "title": "Wikipedia: Photographic lighting",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-afternoon",
+    "name": "Afternoon light",
+    "category": "time-of-day",
+    "definition": "Light from a sun that has passed its peak at solar noon and is sinking again toward the horizon.",
+    "effect": "Sun angle lowering through the afternoon, with light warming toward golden hour.",
+    "when_to_use": "Casual drama, outdoor dialogue, easy summer scenes.",
+    "phrasing": "warm afternoon sun sinking lower in the sky",
+    "mistakes": [],
+    "example_prompt": "Medium shot of friends chatting on a park bench in warm afternoon sun sinking lower in the sky, dappled light through the leaves.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sun_path",
+        "title": "Wikipedia: Sun path",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+        "title": "Wikipedia: Golden hour (photography)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-golden-hour",
+    "name": "Golden hour",
+    "category": "time-of-day",
+    "definition": "The period after sunrise or before sunset when the sun is low (about 0 to 6 degrees), light is redder and softer, around 3500 K.",
+    "effect": "Soft warm side light, long shadows, glowing skin and haze.",
+    "when_to_use": "Romance, nostalgia, beauty shots, warm landscapes.",
+    "phrasing": "golden hour, warm low sun, long soft shadows, glowing rim light",
+    "ask": {
+      "question": "Morning or evening golden hour?",
+      "options": [
+        "Morning",
+        "Evening"
+      ]
+    },
+    "mistakes": [
+      "Combining golden hour with heavy downpour or a pitch-dark sky."
+    ],
+    "example_prompt": "Wide shot of a couple dancing slowly in a wheat field at golden hour, warm low sun, long soft shadows, glowing rim light on their hair.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+        "title": "Wikipedia: Golden hour (photography)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-sunset",
+    "name": "Sunset",
+    "category": "time-of-day",
+    "definition": "The sun touching or just below the horizon, with deep orange-red light.",
+    "effect": "Rich warm colours, dramatic sky, silhouettes.",
+    "when_to_use": "Endings, farewells, romance, silhouettes.",
+    "phrasing": "deep orange sunset, sun on the horizon, dramatic glowing sky",
+    "mistakes": [],
+    "example_prompt": "Wide shot of a sailboat gliding across a calm bay at sunset, deep orange sky, the sun on the horizon, silhouette of the mast.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+        "title": "Wikipedia: Golden hour (photography)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crepuscular_rays",
+        "title": "Wikipedia: Crepuscular rays",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-blue-hour",
+    "name": "Blue hour",
+    "category": "time-of-day",
+    "definition": "The twilight period roughly 20 to 30 minutes after sunset or before sunrise, with the sun about 4 to 8 degrees below the horizon.",
+    "effect": "Deep blue ambient light, calm and melancholy, with city lights glowing against it.",
+    "when_to_use": "Moody cityscapes, lonely scenes, transitions to night.",
+    "phrasing": "blue hour twilight, deep blue sky and glowing city lights",
+    "mistakes": [
+      "Expecting golden warmth; the sky is blue."
+    ],
+    "example_prompt": "Wide shot from a rooftop overlooking a city in blue hour, deep blue sky, window lights just turning on, a woman leaning on the railing.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_hour",
+        "title": "Wikipedia: Blue hour",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Twilight",
+        "title": "Wikipedia: Twilight",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-dusk",
+    "name": "Dusk / twilight",
+    "category": "time-of-day",
+    "definition": "The period after sunset when the sun is up to 18 degrees below the horizon; civil twilight (0 to 6 degrees) still has enough light outdoors.",
+    "effect": "Fading light, mixed with artificial lamps, cool sky and warm windows.",
+    "when_to_use": "Transitions, tension, evenings.",
+    "phrasing": "fading dusk light, cool sky with warm lit windows",
+    "mistakes": [],
+    "example_prompt": "Wide shot of a quiet village street at dusk, cool darkening sky, warm yellow windows lighting up one by one, a dog crossing the lane.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Twilight",
+        "title": "Wikipedia: Twilight",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-night",
+    "name": "Night",
+    "category": "time-of-day",
+    "definition": "After the sun passes 18 degrees below the horizon, sky illumination is nearly zero; light comes from the moon and artificial sources.",
+    "effect": "Dark, with pools of light; cool moonlight against warm lamps.",
+    "when_to_use": "Thriller, romance, crime, quiet.",
+    "phrasing": "night scene lit by streetlamps and a cool moon",
+    "ask": {
+      "question": "What lights the night?",
+      "options": [
+        "Moonlight",
+        "Streetlamps",
+        "Neon signs",
+        "Fire"
+      ]
+    },
+    "mistakes": [
+      "Writing \"night\" with no light source; results are muddy black."
+    ],
+    "example_prompt": "Wide shot of an empty parking lot at night lit by a single sodium streetlamp and a pale moon, long shadows, wet asphalt.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Twilight",
+        "title": "Wikipedia: Twilight",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Day_for_night",
+        "title": "Wikipedia: Day for night",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "tod-overcast",
+    "name": "Overcast day",
+    "category": "time-of-day",
+    "definition": "A cloudy sky acts as a giant soft light source of about 6500 K.",
+    "effect": "Soft, shadowless, cool and flat; colours muted.",
+    "when_to_use": "Sombre drama, grief, realism, even portraits.",
+    "phrasing": "flat overcast daylight, soft diffused shadows",
+    "mistakes": [
+      "Asking for crisp sun shadows too."
+    ],
+    "example_prompt": "Medium shot of a widow standing at a graveside under a flat overcast sky, soft even diffused light, muted colours, faint barely visible shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Color_temperature",
+        "title": "Wikipedia: Color temperature",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light",
+        "title": "Wikipedia: Hard and soft light",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

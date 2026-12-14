@@ -1,0 +1,449 @@
+[
+  {
+    "id": "emo-tension",
+    "name": "Tension",
+    "category": "emotions",
+    "definition": "A held-breath feeling where something is about to happen.",
+    "effect": "The viewer leans in and watches the edges of the frame.",
+    "when_to_use": "Before a reveal, a chase, a confrontation or a decision.",
+    "phrasing": "slow push-in on a medium close-up, low-key lighting, shallow depth of field, motionless surroundings, cool shadows",
+    "mistakes": [
+      "Adding fast action to a tension shot, which releases it instead of building it.",
+      "Stacking several camera moves at once."
+    ],
+    "example_prompt": "Slow push-in on a medium close-up of a woman gripping a phone at a dark kitchen table, low-key lighting, shallow depth of field, cool shadows, a clock ticking on the wall.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-dread",
+    "name": "Dread",
+    "category": "emotions",
+    "definition": "Slow-growing fear of something unseen.",
+    "effect": "The viewer senses a threat before seeing it and feels trapped.",
+    "when_to_use": "Horror build-ups, empty corridors, the moment before a discovery.",
+    "phrasing": "slow creeping push-in on a medium-wide shot, a dark doorway at the edge of frame, low-key lighting, deep negative space, desaturated cold grade",
+    "mistakes": [
+      "Showing the threat in full light, which ends the dread.",
+      "Using a bright warm grade."
+    ],
+    "example_prompt": "Slow creeping push-in on a medium-wide shot of an empty hotel corridor with a dark doorway at the far edge of frame, low-key lighting, desaturated cold grade, flickering ceiling light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-awe",
+    "name": "Awe",
+    "category": "emotions",
+    "definition": "Sense of being small before something vast.",
+    "effect": "The viewer feels scale, wonder and a little fear.",
+    "when_to_use": "Landscapes, cathedrals, giant machines, first sight of something enormous.",
+    "phrasing": "low angle extreme wide shot with a tiny figure for scale, slow crane up, god rays, deep depth of field",
+    "mistakes": [
+      "Framing the vast subject with a close lens, which removes scale.",
+      "Leaving out a human figure for scale."
+    ],
+    "example_prompt": "Low angle extreme wide shot of a lone hiker below a colossal glacier wall, tiny figure for scale, slow crane up, god rays through the clouds, deep depth of field.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-intimacy",
+    "name": "Intimacy",
+    "category": "emotions",
+    "definition": "Closeness and trust between a viewer and a person, or between two people.",
+    "effect": "The viewer feels invited into a private moment.",
+    "when_to_use": "Love scenes, confessions, quiet conversations.",
+    "phrasing": "close-up with an 85mm lens, shallow depth of field, soft light, warm tones, slow gentle push-in, over-the-shoulder framing",
+    "mistakes": [
+      "Using a wide lens up close, which distorts faces and feels invasive.",
+      "Cutting faster than the pace of the dialogue."
+    ],
+    "example_prompt": "Close-up on an 85mm lens of two people whispering across a candlelit table, shallow depth of field, soft warm light, slow gentle push-in.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-loneliness",
+    "name": "Loneliness",
+    "category": "emotions",
+    "definition": "A person isolated in a space that feels too large.",
+    "effect": "The viewer feels distance and quiet.",
+    "when_to_use": "Departure, grief, urban alienation, the end of a relationship.",
+    "phrasing": "extreme wide shot, small figure placed off-centre in negative space, static locked-off camera, muted cool grade, overcast light",
+    "mistakes": [
+      "Crowding the frame with extra detail.",
+      "Adding camera movement that suggests company or energy."
+    ],
+    "example_prompt": "Extreme wide shot of a small figure sitting on a bench at the edge of a vast empty plaza, off-centre in negative space, locked-off camera, muted cool grade, overcast light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-power",
+    "name": "Power",
+    "category": "emotions",
+    "definition": "A character who dominates the scene.",
+    "effect": "The viewer reads authority, threat or heroism.",
+    "when_to_use": "Villains, leaders, hero entrances, turning points.",
+    "phrasing": "low angle medium shot, subject centred, hard backlight rim, slow dolly-in, wide lens, dark background",
+    "mistakes": [
+      "Using a high angle, which reads as weakness.",
+      "Letting the background compete with the subject."
+    ],
+    "example_prompt": "Low angle medium shot of a general standing centred on a balcony, hard backlight rim, slow dolly-in, wide lens, dark stormy sky behind.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-vulnerability",
+    "name": "Vulnerability",
+    "category": "emotions",
+    "definition": "A character who feels small, exposed or at risk.",
+    "effect": "The viewer feels protective or anxious.",
+    "when_to_use": "Fear, defeat, a child among adults, a character under pressure.",
+    "phrasing": "high angle looking down, subject small in frame, soft flat light, slow pull-out, muted colours",
+    "mistakes": [
+      "Using a low angle, which makes the subject look strong.",
+      "Heavy contrast that adds drama instead of fragility."
+    ],
+    "example_prompt": "High angle looking down on a girl sitting on the floor of a huge empty hall, small in frame, soft flat light, slow pull-out, muted colours.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-joy",
+    "name": "Joy",
+    "category": "emotions",
+    "definition": "Light, free, energetic happiness.",
+    "effect": "The viewer smiles and wants to move.",
+    "when_to_use": "Celebrations, reunions, summer, playful moments.",
+    "phrasing": "bright high-key light, saturated warm colours, handheld tracking shot at eye level, fast energetic movement, wide lens, golden hour",
+    "mistakes": [
+      "Using a cold desaturated grade.",
+      "Locking the camera down on an energetic moment."
+    ],
+    "example_prompt": "Handheld tracking shot at eye level following two kids running through sprinklers, bright high-key light, saturated warm colours, wide lens, golden hour glow.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-nostalgia",
+    "name": "Nostalgia",
+    "category": "emotions",
+    "definition": "A warm, slightly faded memory of the past.",
+    "effect": "The viewer feels bittersweet warmth.",
+    "when_to_use": "Memories, childhood, flashbacks, home movies.",
+    "phrasing": "warm faded grade, film grain, soft halation, golden hour backlight, slow drifting camera, vintage lens, soft focus edges",
+    "mistakes": [
+      "Using a crisp modern digital look.",
+      "Mixing in neon or cold colours."
+    ],
+    "example_prompt": "Slow drifting shot of a family picnic on a lawn, warm faded grade, visible film grain, soft halation, golden hour backlight, vintage lens look.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-melancholy",
+    "name": "Melancholy",
+    "category": "emotions",
+    "definition": "Quiet sadness with a reflective mood.",
+    "effect": "The viewer feels calm sorrow, not alarm.",
+    "when_to_use": "Rainy windows, farewells, endings, reflection.",
+    "phrasing": "overcast soft light, cool blue-grey grade, slow pull-out, medium shot through a rain-streaked window, shallow depth of field",
+    "mistakes": [
+      "Over-dramatising with a hard storm and lightning.",
+      "Using warm cheerful light."
+    ],
+    "example_prompt": "Medium shot through a rain-streaked window of a man watching the street, overcast soft light, cool blue-grey grade, slow pull-out, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-panic",
+    "name": "Panic",
+    "category": "emotions",
+    "definition": "Out-of-control fear and urgency.",
+    "effect": "The viewer feels adrenaline and loss of control.",
+    "when_to_use": "Chases, escapes, disasters, sudden danger.",
+    "phrasing": "handheld close shot following the character, fast jittery movement, wide lens close to the face, harsh uneven light, shallow depth of field",
+    "mistakes": [
+      "Using smooth gimbal movement, which feels calm.",
+      "Showing everything in sharp wide framing."
+    ],
+    "example_prompt": "Handheld close shot following a woman running through a crowded station, fast jittery movement, wide lens close to her face, harsh uneven light.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-wonder",
+    "name": "Wonder",
+    "category": "emotions",
+    "definition": "Curious amazement at something new and beautiful.",
+    "effect": "The viewer wants to explore.",
+    "when_to_use": "Discoveries, fantasy, childhood, first sight of a magical place.",
+    "phrasing": "slow crane up from a glowing child face to a wide establishing shot, soft glowing light, warm rim light, shallow depth of field",
+    "mistakes": [
+      "Cutting away before the reveal lands.",
+      "Over-exposing the glow until detail is lost."
+    ],
+    "example_prompt": "Slow crane up from a child face lit by a soft glow to a wide establishing shot of a glowing forest, warm rim light, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-menace",
+    "name": "Menace",
+    "category": "emotions",
+    "definition": "A calm surface hiding a threat.",
+    "effect": "The viewer distrusts what looks safe.",
+    "when_to_use": "Antagonist intros, quiet villains, stalking.",
+    "phrasing": "low angle shot, slow dolly-in, hard side light, deep shadows across half the face, dark background, still posture",
+    "mistakes": [
+      "Letting the subject move fast.",
+      "Using soft even light, which feels safe."
+    ],
+    "example_prompt": "Low angle slow dolly-in on a man standing still in a doorway, hard side light with deep shadows across half his face, dark background.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-calm",
+    "name": "Calm",
+    "category": "emotions",
+    "definition": "Peace, stillness and release.",
+    "effect": "The viewer relaxes and breathes slower.",
+    "when_to_use": "Mornings, meditation, nature, resolutions.",
+    "phrasing": "locked-off wide shot, soft diffused light, pastel colours, symmetrical composition, dawn light, only the mist moves",
+    "mistakes": [
+      "Adding handheld shake.",
+      "Using harsh contrast."
+    ],
+    "example_prompt": "Locked-off wide shot of a still lake at dawn, soft diffused light, pastel colours, symmetrical composition, mist drifting slowly across the water.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (push-in for emotion, pull-back for context)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-triumph",
+    "name": "Triumph",
+    "category": "emotions",
+    "definition": "Victory and earned success.",
+    "effect": "The viewer feels lift and release.",
+    "when_to_use": "Wins, climbs, finales, comebacks.",
+    "phrasing": "low angle hero shot, rising crane move, warm golden backlight, bright saturated colour, slow motion, wide lens",
+    "mistakes": [
+      "Using a high angle, which shrinks the hero.",
+      "Cold flat light."
+    ],
+    "example_prompt": "Low angle hero shot of a runner crossing a finish line, slow motion, rising crane move, warm golden backlight, bright saturated colour, crowd blurred behind.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-paranoia",
+    "name": "Paranoia",
+    "category": "emotions",
+    "definition": "The sense of being watched.",
+    "effect": "The viewer doubts every corner of the frame.",
+    "when_to_use": "Thrillers, surveillance, a character who suspects.",
+    "phrasing": "long telephoto shot through obstacles in the foreground, slow lateral drift, cold green grade, cluttered frame, over-the-shoulder POV",
+    "mistakes": [
+      "Clean open framing, which feels safe.",
+      "Smooth warm grade."
+    ],
+    "example_prompt": "Long telephoto shot through a bus-stop crowd following a man in a grey coat, foreground obstacles drifting past, cold green grade, over-the-shoulder POV.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "emo-unease",
+    "name": "Unease",
+    "category": "emotions",
+    "definition": "A mild wrongness that is hard to name.",
+    "effect": "The viewer feels something is off.",
+    "when_to_use": "Uncanny scenes, suburban horror, tilted perspectives.",
+    "phrasing": "slightly tilted dutch angle, symmetrical wide shot, flat fluorescent light, pale green tint, very slow push-in, empty space",
+    "mistakes": [
+      "Using a strong tilt that reads as stylised action.",
+      "Adding a loud musical cue instead of image-based unease."
+    ],
+    "example_prompt": "Symmetrical wide shot of a suburban living room with a slightly tilted dutch angle, flat fluorescent light, pale green tint, very slow push-in.",
+    "sources": [
+      {
+        "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+        "title": "StudioBinder: ultimate guide to camera shots (shot and angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camera_angle",
+        "title": "Wikipedia: Camera angle (angle effects)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

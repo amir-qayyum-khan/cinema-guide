@@ -1,0 +1,459 @@
+[
+  {
+    "id": "fail-faces-smear-wide",
+    "name": "Faces smear in wide shots",
+    "category": "failures",
+    "definition": "Faces take few pixels in a wide shot, so the model has little detail to hold and faces blur or change between frames.",
+    "effect": "Characters lose identity and look melted at distance.",
+    "when_to_use": "Fix: move closer (medium or close-up) when a face matters, or keep the wide shot but make the face small and unimportant. Anchor identity with a reference image framed the same way.",
+    "phrasing": "medium close-up of the character, face sharp and clearly lit",
+    "mistakes": [
+      "Asking for a hero face inside an extreme wide shot.",
+      "Matching a portrait reference to a full-body shot."
+    ],
+    "example_prompt": "Medium close-up of a sailor on a deck, face sharp and clearly lit, sea behind softly blurred, overcast light.",
+    "sources": [
+      {
+        "url": "https://kling.ai/blog/fix-ai-video-drift-consistency-guide",
+        "title": "Kling AI blog: fix AI video drift (causes and fixes)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-fine-hands",
+    "name": "Fine hand actions glitch",
+    "category": "failures",
+    "definition": "Detailed finger work such as typing, knitting or playing piano pushes the model past reliable limits.",
+    "effect": "Extra, fused or melting fingers.",
+    "when_to_use": "Fix: pick one simple hand action, frame it large or hide the fingers, use a single clear verb, and keep the action short.",
+    "phrasing": "hands rest around a mug, one slow lift of the cup",
+    "mistakes": [
+      "Describing five finger movements in a single clip.",
+      "Asking for a close-up of piano playing."
+    ],
+    "example_prompt": "Close-up of hands resting around a ceramic mug, one slow lift of the cup, steam rising, soft window light.",
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide (simple words, numbers, complex motion)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-onscreen-text",
+    "name": "On-screen text warps",
+    "category": "failures",
+    "definition": "Models draw letters as shapes, so words wobble, change spelling or get replaced by garbled captions.",
+    "effect": "Signs, titles and labels read as nonsense.",
+    "when_to_use": "Fix: ask for little or no text; if text is needed, quote the exact short words, say where it sits and keep it still, or add text in editing afterwards. Flow adds a subtitle blocker by default unless text is requested.",
+    "phrasing": "a plain shop sign with the single word OPEN in clean capital letters, held steady",
+    "mistakes": [
+      "Long sentences of text in frame.",
+      "Expecting captions to match the spoken line."
+    ],
+    "example_prompt": "Medium shot of a cafe door with a plain sign reading OPEN in clean capital letters held steady, warm interior light, rainy street behind.",
+    "sources": [
+      {
+        "url": "https://flow.google.com/",
+        "title": "Flow tool (flow_generate description) read 2026-12-13: Omni burns garbled captions unless on-screen text is requested",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://deepmind.google/models/gemini-omni/prompt-guide/",
+        "title": "Google DeepMind: Gemini Omni prompt guide (text specification, one change at a time)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-rack-focus-unreliable",
+    "name": "Rack focus is unreliable",
+    "category": "failures",
+    "definition": "Focus shifts between two subjects are a lens effect the models only approximate.",
+    "effect": "Focus pops, goes soft on both subjects, or never shifts.",
+    "when_to_use": "Fix: describe one clear pair (foreground object, then face), keep both within one shot size, or cut as two clips with different focus. Use a first and last frame when the tool offers it.",
+    "phrasing": "focus starts on the glass in the foreground then shifts smoothly to the face behind it",
+    "mistakes": [
+      "Asking for three focus targets.",
+      "Combining a rack focus with a fast camera move."
+    ],
+    "example_prompt": "Medium shot where focus starts on the glass in the foreground, then shifts smoothly to the face behind it, shallow depth of field, warm bar light.",
+    "sources": [
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "title": "Google Cloud: Veo video prompt guide (specificity, negatives, unsupported lenses)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-dutch-fisheye-corrected",
+    "name": "Dutch angle and fisheye get corrected mid-clip",
+    "category": "failures",
+    "definition": "Strong tilts and extreme distortion drift back to a normal horizon or normal lens as the clip runs.",
+    "effect": "The look fades in the second half of the clip.",
+    "when_to_use": "Fix: state the tilt or lens once, early and plainly, keep the clip short, use a tilt of moderate size, and use a first-frame image with the look already applied. Generate longer scenes as separate clips.",
+    "phrasing": "a clearly tilted frame with the horizon at a steep slant held for the full clip",
+    "mistakes": [
+      "Requesting a dutch angle together with a camera orbit.",
+      "Using fisheye and dutch roll in the same clip."
+    ],
+    "example_prompt": "Medium shot of a man in a bar with a clearly tilted frame, horizon at a steep slant held for the whole clip, neon spill, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "title": "Google Cloud: Veo video prompt guide (specificity, negatives, unsupported lenses)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts (stacking, dutch sparingly, static)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-lens-water-as-rain",
+    "name": "Water on lens reads as rain",
+    "category": "failures",
+    "definition": "Droplets on a lens are an optical artifact, but the model usually reads them as weather.",
+    "effect": "Rain appears in the scene instead of drops on glass.",
+    "when_to_use": "Fix: describe the lens or window as the glass between camera and scene, say the scene itself is dry, and keep the drops small and still. If the look matters, add it in post.",
+    "phrasing": "dry scene seen through a rain-spotted window pane with a few still drops on the glass",
+    "mistakes": [
+      "Writing water on the lens and also heavy rain.",
+      "Leaving out the glass the drops sit on."
+    ],
+    "example_prompt": "Medium shot of a dry city street seen through a window pane with a few still drops on the glass, soft focus beyond the drops, grey daylight.",
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://deepmind.google/models/veo/prompt-guide/",
+        "title": "Google DeepMind: Veo prompt guide (character detail)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-unusual-creatures",
+    "name": "Unusual creatures need part-by-part description",
+    "category": "failures",
+    "definition": "The model blends familiar animals when a creature has no clear reference.",
+    "effect": "The creature merges into a dog, bird or person.",
+    "when_to_use": "Fix: list parts in order (body, limbs, head, skin, size) with plain nouns and a comparison to known animals, and add a reference image if possible.",
+    "phrasing": "a creature with a long grey body, six thin legs, a flat wide head and smooth wet skin, the size of a horse",
+    "mistakes": [
+      "Naming a made-up species and nothing else.",
+      "Mixing four animals in one phrase."
+    ],
+    "example_prompt": "Wide shot of a creature with a long grey body, six thin legs, a flat wide head and smooth wet skin, the size of a horse, walking through a misty marsh.",
+    "sources": [
+      {
+        "url": "https://deepmind.google/models/veo/prompt-guide/",
+        "title": "Google DeepMind: Veo prompt guide (character detail)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide (simple words, numbers, complex motion)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-overacting",
+    "name": "Overacting emotions",
+    "category": "failures",
+    "definition": "Strong emotion words push faces into extreme expressions.",
+    "effect": "Cartoonish crying, screaming or grinning.",
+    "when_to_use": "Fix: describe a small physical action (a swallow, a slow breath, eyes lowering) and a quiet emotion level.",
+    "phrasing": "a subtle shift of the eyes, a slow breath, a faint smile",
+    "mistakes": [
+      "Writing devastated, hysterical, ecstatic.",
+      "Stacking three emotions in one line."
+    ],
+    "example_prompt": "Close-up of a woman reading a letter, a subtle shift of the eyes, a slow breath, a faint smile, soft window light.",
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-style-drift",
+    "name": "Style drift over a clip",
+    "category": "failures",
+    "definition": "Across frames the model re-decides the look, so palette, lens feel or texture change.",
+    "effect": "Start and end look like different films.",
+    "when_to_use": "Fix: state the style once at the start with concrete terms (grade, lens, light), keep clips short, repeat the same style words in every clip of a sequence, and use reference frames.",
+    "phrasing": "one consistent warm film look, the same soft light and muted palette throughout",
+    "mistakes": [
+      "Writing vague style words like cinematic.",
+      "Changing the style words between clips."
+    ],
+    "example_prompt": "Medium shot of a woman walking through a market, one consistent warm film look, the same soft light and muted palette throughout, 35mm lens feel.",
+    "sources": [
+      {
+        "url": "https://kling.ai/blog/fix-ai-video-drift-consistency-guide",
+        "title": "Kling AI blog: fix AI video drift (causes and fixes)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/products/flow-video-tips/",
+        "title": "Google blog: Flow tips (repeat essential details across prompts; 8 s speech limit)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-props-morph",
+    "name": "Props morph",
+    "category": "failures",
+    "definition": "Held objects change shape, size or number as the clip runs.",
+    "effect": "A cup becomes a bottle, a sword grows.",
+    "when_to_use": "Fix: use one prop, name it plainly, keep it in a simple action, shorten the clip, and use a reference image of the prop.",
+    "phrasing": "one red ceramic mug held steadily in the right hand",
+    "mistakes": [
+      "Several props moving at the same time.",
+      "Passing an object between hands in one clip."
+    ],
+    "example_prompt": "Medium shot of a barista holding one red ceramic mug steadily in the right hand, warm cafe light, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://kling.ai/blog/fix-ai-video-drift-consistency-guide",
+        "title": "Kling AI blog: fix AI video drift (causes and fixes)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-keyword-overload",
+    "name": "Too many keywords get truncated or diluted",
+    "category": "failures",
+    "definition": "Long keyword lists fight each other, and tools can ignore the tail or follow no part clearly.",
+    "effect": "Details are dropped or the result looks generic.",
+    "when_to_use": "Fix: lead with the shot phrase and write one clear sentence with about 8 technical terms; start short and add only details that change the picture.",
+    "phrasing": "one clear sentence with the shot first and a few key terms",
+    "mistakes": [
+      "Piling on adjectives.",
+      "Pasting a 60-term quality tag list."
+    ],
+    "example_prompt": "Low angle medium shot of a mechanic wiping her hands in a garage, warm tungsten practical light, shallow depth of field, slow push-in.",
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide (simple words, numbers, complex motion)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-conflicting-camera",
+    "name": "Conflicting camera instructions",
+    "category": "failures",
+    "definition": "Two moves that cannot coexist, such as static plus push-in, or orbit plus crane plus push-in.",
+    "effect": "The camera judders, drifts or ignores both.",
+    "when_to_use": "Fix: use one main camera move per clip, tie it to the subject with a connecting verb, name a speed, and make a second move its own clip.",
+    "phrasing": "the camera slowly pushes in as the subject turns toward the window",
+    "mistakes": [
+      "Writing static camera and fast push-in together.",
+      "Listing three moves in one sentence."
+    ],
+    "example_prompt": "The camera slowly pushes in as a woman turns toward the window, soft morning light, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide (stacked and conflicting moves)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts (stacking, dutch sparingly, static)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-negation-backfires",
+    "name": "Negation backfires",
+    "category": "failures",
+    "definition": "Naming an unwanted thing, even with no or without, can put it in the picture.",
+    "effect": "The forbidden object or style shows up.",
+    "when_to_use": "Fix: write what should be there (an empty street, a plain wall); where a negative field exists, list the unwanted nouns there instead.",
+    "phrasing": "an empty street at dawn, a plain wall behind the subject",
+    "mistakes": [
+      "Writing no people, no cars, no text.",
+      "Telling the model what to avoid in the main prompt."
+    ],
+    "example_prompt": "Wide shot of an empty street at dawn, a plain wall behind a lone cyclist, soft grey light.",
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "title": "Google Cloud: Veo video prompt guide (specificity, negatives, unsupported lenses)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-static-camera-drifts",
+    "name": "Static shots still drift",
+    "category": "failures",
+    "definition": "Asking only for a still shot does not always produce a locked frame.",
+    "effect": "Small camera sway appears.",
+    "when_to_use": "Fix: say the camera is on a tripod and fixed, state that only the subject moves, and add a stabilise step in editing.",
+    "phrasing": "locked-off camera on a tripod, only the subject moves",
+    "mistakes": [
+      "Writing only static.",
+      "Adding a move word like slowly."
+    ],
+    "example_prompt": "Locked-off camera on a tripod, only the subject moves, a man pouring tea at a wooden table, soft side light.",
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts (stacking, dutch sparingly, static)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-unwanted-cuts",
+    "name": "Unwanted cuts inside one shot",
+    "category": "failures",
+    "definition": "The model adds cuts, especially in longer clips or when multi-shot is on.",
+    "effect": "A single shot turns into several angles.",
+    "when_to_use": "Fix: say it is one continuous shot with no visible cuts, or switch multi-shot off in the tool. Kling 4.0 has multi-shot on by default, and the Kling 3.0 default differs by model (on for kling-video-v3_0, off for v3_0_omni).",
+    "phrasing": "one continuous master shot from start to finish, a single framing",
+    "mistakes": [
+      "Leaving multi-shot on for a one-take plan.",
+      "Describing several locations in one prompt."
+    ],
+    "example_prompt": "One continuous master shot of a chef plating a dish, a single framing from start to finish, warm kitchen light.",
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (artifacts, conflicts, positive phrasing)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-counting-objects",
+    "name": "Exact counts are unreliable",
+    "category": "failures",
+    "definition": "Models do not track exact numbers of items or people.",
+    "effect": "Ten puppies become seven or thirteen.",
+    "when_to_use": "Fix: use a few (up to three) countable items or use words like a crowd or a small group.",
+    "phrasing": "a small group of puppies playing on the sand",
+    "mistakes": [
+      "Asking for exactly ten of anything.",
+      "Writing a count and expecting a match."
+    ],
+    "example_prompt": "Wide shot of a small group of puppies playing on the sand at the edge of the sea, bright afternoon light.",
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide (simple words, numbers, complex motion)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "fail-speech-outruns-clip",
+    "name": "Dialogue that does not fit the clip",
+    "category": "failures",
+    "definition": "Long lines do not fit short clips, so speech is skipped or cut.",
+    "effect": "Speech is missing or garbled.",
+    "when_to_use": "Fix: write short quoted lines that fit the clip length (a rule of thumb is about 2 spoken words per second) and tag the speaker.",
+    "phrasing": "one short quoted line spoken by a tagged speaker",
+    "mistakes": [
+      "Writing a paragraph of dialogue for an eight-second clip.",
+      "Leaving out who is speaking."
+    ],
+    "example_prompt": "Close-up of a pilot, calm voice, says: \"We are clear for landing.\" Cockpit hum in the background.",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/products/flow-video-tips/",
+        "title": "Google blog: Flow tips (repeat essential details across prompts; 8 s speech limit)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (negatives, prompt length, anatomy examples)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

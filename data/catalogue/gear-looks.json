@@ -1,0 +1,269 @@
+[
+  {
+    "id": "gear-arri-alexa",
+    "name": "ARRI Alexa",
+    "category": "gear-looks",
+    "definition": "ARRI's digital cinema camera line, launched in 2010, with a wide-dynamic-range sensor (14.5 stops on the first Super 35 model).",
+    "effect": "Clean, film-like tonal range with soft highlight roll-off and natural skin. It is the look of most modern big-budget features (Skyfall, 1917, Blade Runner 2049, Dune).",
+    "when_to_use": "Polished, prestige, naturalistic digital cinema.",
+    "phrasing": "shot on an ARRI Alexa, soft highlight roll-off and natural skin tones",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Treating the name as a guarantee of the film grade; the grade is added in post."
+    ],
+    "example_prompt": "Medium close-up of a detective under a flickering streetlamp, shot on an ARRI Alexa, soft highlight roll-off, natural skin tones, deep but detailed shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Arri_Alexa",
+        "title": "Wikipedia: ARRI Alexa",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-vision3-500t",
+    "name": "Kodak Vision3 500T (5219)",
+    "category": "gear-looks",
+    "definition": "A tungsten-balanced colour negative cine stock, rated EI 500 under 3200 K light.",
+    "effect": "Made for tungsten-lit scenes, so warm lamps and practicals render as intended, with the filmic grain of a motion-picture negative.",
+    "when_to_use": "Night exteriors, tungsten-lit interiors, a contemporary filmic look.",
+    "phrasing": "shot on Kodak Vision3 500T film, tungsten-balanced filmic look, warm lamplit interiors",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Expecting a daylight-balanced look without any correction; this stock is balanced for tungsten light."
+    ],
+    "example_prompt": "Wide shot of a city street at night, shot on Kodak Vision3 500T film, tungsten-balanced filmic look, warm shopfront lights and fine grain.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/CineStill",
+        "title": "Wikipedia: CineStill",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Eastman_Color_Negative",
+        "title": "Wikipedia: Eastman Color Negative",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-cinestill-800t",
+    "name": "CineStill 800T",
+    "category": "gear-looks",
+    "definition": "A colour negative stock derived from Kodak Vision3 500T with the remjet backing removed, rated about EI 800.",
+    "effect": "Tungsten balance with a red halation glow around bright lights, popular for neon and night street images.",
+    "when_to_use": "Neon, night street scenes, moody urban looks with glowing red-orange light halos.",
+    "phrasing": "shot on CineStill 800T, red halation glow around the bright lights",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Using it for a daylight scene and expecting neutral colour; the stock is tungsten-balanced."
+    ],
+    "example_prompt": "Medium shot of a woman under a pink neon sign at night, shot on CineStill 800T, red halation glowing around the bulbs, grainy, cool blue shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/CineStill",
+        "title": "Wikipedia: CineStill",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Halation",
+        "title": "Wikipedia: Halation",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-kodachrome",
+    "name": "Kodachrome",
+    "category": "gear-looks",
+    "definition": "A colour reversal film sold from 1935 until 2009, long prized for its rendering.",
+    "effect": "Rich yet restrained colour, slightly contrasty, with a warm, elegant softness that reads as mid-century photography.",
+    "when_to_use": "Nostalgic, 1950s to 1970s travel and family-snapshot looks.",
+    "phrasing": "Kodachrome slide look, rich but restrained colour and gentle contrast",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Asking for hyper-saturation; the look is warm and restrained, not garish."
+    ],
+    "example_prompt": "Wide shot of a family picnic by a lake in 1962, Kodachrome slide look, rich but restrained colours, slight contrast, warm afternoon sun.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kodachrome",
+        "title": "Wikipedia: Kodachrome",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-technicolor",
+    "name": "Three-strip Technicolor",
+    "category": "gear-looks",
+    "definition": "A colour process used from the early 1930s to the mid-1950s that made highly saturated colour images.",
+    "effect": "Vivid, bold reds, blues and greens, theatrical and storybook-like (The Wizard of Oz, Gone with the Wind).",
+    "when_to_use": "Golden-age Hollywood musicals, fantasy, melodrama, heightened artifice.",
+    "phrasing": "three-strip Technicolor look, highly saturated vivid primary colours",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Using it for a gritty or realistic scene."
+    ],
+    "example_prompt": "Wide shot of a dance number on a painted soundstage street, three-strip Technicolor look, vivid saturated reds and blues, bright even theatrical lighting.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Technicolor",
+        "title": "Wikipedia: Technicolor",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-super16",
+    "name": "Super 16 film",
+    "category": "gear-looks",
+    "definition": "A 16mm film format from 1969 with a wider frame (about 1.66:1) than standard 16mm.",
+    "effect": "Visible grain and a softer, raw documentary texture. Used on The Hurt Locker, Moonrise Kingdom and First Man.",
+    "when_to_use": "Gritty, intimate, handheld, indie or documentary-style drama.",
+    "phrasing": "shot on Super 16 film, visible grain, raw handheld texture",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Combining it with razor-sharp digital detail in the same prompt."
+    ],
+    "example_prompt": "Handheld shot of two kids on bikes in a dusty street, shot on Super 16 film, visible grain, soft contrast, natural summer light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Super_16_mm_film",
+        "title": "Wikipedia: Super 16 mm film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-imax-65mm",
+    "name": "IMAX 65mm",
+    "category": "gear-looks",
+    "definition": "A film format using 65mm negative run horizontally, with a very large frame (69.6 x 48.5 mm) and a tall native 1.43:1 shape.",
+    "effect": "Extreme clarity and scale, with a very shallow depth of field when wide open. Scenes feel immersive.",
+    "when_to_use": "Epic landscapes, spectacle, space and large-scale action.",
+    "phrasing": "IMAX 65mm large-format look, immense clarity and scale",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Specifying a 2.39:1 frame and IMAX 1.43:1 together."
+    ],
+    "example_prompt": "Aerial view over a canyon at sunrise, IMAX 65mm large-format look, immense clarity, every rock face crisp, vast scale.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IMAX",
+        "title": "Wikipedia: IMAX",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-cooke-look",
+    "name": "Cooke look",
+    "category": "gear-looks",
+    "definition": "The warm, natural rendering associated with Cooke Optics lenses; the Academy cited it as the 'Cooke look'.",
+    "effect": "Warm, natural rendering of images, the quality the Academy described as the Cooke look.",
+    "when_to_use": "Period drama, intimate character work, flattering portraits.",
+    "phrasing": "Cooke lens look, warm natural images",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Treating it as a precise recipe; it is a general warm, natural character."
+    ],
+    "example_prompt": "Close-up of a woman reading a letter by a window, Cooke lens look, warm natural images and skin tones, soft daylight.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cooke_Optics",
+        "title": "Wikipedia: Cooke Optics",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-panavision-anamorphic",
+    "name": "Panavision anamorphic",
+    "category": "gear-looks",
+    "definition": "Panavision's anamorphic lens line; the 1958 Auto Panatar fixed close-up distortion, and the firm also builds the Primo series.",
+    "effect": "Widescreen frame, oval bokeh, horizontal streak flares, a classic big-screen feel.",
+    "when_to_use": "Epic or classic cinema looks, widescreen Westerns, night city scenes.",
+    "phrasing": "Panavision anamorphic widescreen, oval bokeh and horizontal flares",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Naming it and also asking for a square or vertical frame."
+    ],
+    "example_prompt": "Wide shot of a rider on a ridge at dusk, Panavision anamorphic widescreen, oval bokeh from distant fires, a soft horizontal flare off the sun.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Panavision",
+        "title": "Wikipedia: Panavision",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Anamorphic_format",
+        "title": "Wikipedia: Anamorphic format",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-panavision-primo",
+    "name": "Panavision Primo lenses",
+    "category": "gear-looks",
+    "definition": "Spherical cine lenses introduced in 1989 and designed to match colour from one focal length to the next.",
+    "effect": "Clean, contrasty, low-flare imagery with a consistent look; the Primo zoom was recognised for high contrast and absence of flare.",
+    "when_to_use": "Modern clean cinematic look without heavy flare.",
+    "phrasing": "Panavision Primo lens look, clean contrasty image with minimal flare",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Expecting streak flares and vintage softness."
+    ],
+    "example_prompt": "Wide shot of an office tower lobby at morning, Panavision Primo lens look, clean contrasty image, minimal flare, crisp glass reflections.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Panavision",
+        "title": "Wikipedia: Panavision",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-helios-44",
+    "name": "Helios 44-2",
+    "category": "gear-looks",
+    "definition": "A 58mm f/2 Soviet lens (1967 M42 version) descended from the Zeiss Biotar formula.",
+    "effect": "Swirly bokeh in which blur circles stretch toward the edges, with a cult vintage look.",
+    "when_to_use": "Dreamy portraits, indie nostalgia, backgrounds with swirling highlights.",
+    "phrasing": "swirly bokeh in the style of a vintage Helios 44-2 lens",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Using it in a scene with no foliage or lights behind the subject; the swirl needs a busy background."
+    ],
+    "example_prompt": "Medium shot of a boy on a sunlit hill in front of leafy trees, vintage Helios 44-2 swirly bokeh, soft dreamy contrast, late afternoon light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Helios_(lens)",
+        "title": "Wikipedia: Helios (lens)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "gear-zeiss-f07",
+    "name": "Zeiss f/0.7 candlelight lens",
+    "category": "gear-looks",
+    "definition": "A specially adapted Zeiss f/0.7 lens that Kubrick used so parts of Barry Lyndon could be shot by candlelight alone.",
+    "effect": "Dim, painterly candle-lit interiors with razor-thin focus.",
+    "when_to_use": "Period interiors lit only by candles, painterly low-light scenes.",
+    "phrasing": "lit only by candles, painterly Barry Lyndon style, very shallow focus",
+    "mistakes": [
+      "Whether naming it changes the result in Kling, Flow or Runway is untested; describe the visual traits as well as the name.",
+      "Expecting bright detailed shadows; the look is dim and soft."
+    ],
+    "example_prompt": "Medium shot of two nobles at a card table lit only by candles, painterly Barry Lyndon style, very shallow focus, deep amber shadows.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
+        "title": "Wikipedia: Chiaroscuro",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,299 @@
+{
+  "kling": {
+    "order": [
+      "subject (with description)",
+      "subject movement",
+      "scene",
+      "camera language",
+      "lighting",
+      "atmosphere",
+      "audio and dialogue (3.0 and 4.0)"
+    ],
+    "max_words": 120,
+    "negative_prompt": true,
+    "durations": {
+      "kling-video-v4_0": "3-30 s, whole seconds, default 10",
+      "kling-video-v4_0_flash": "3-20 s, 720p only",
+      "kling-video-v3_0 / v3_0_omni / v3_0_turbo": "3-15 s",
+      "kling-video-v2_6 / v2_5 / o1": "5 or 10 s"
+    },
+    "aspects": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "21:9 (4.0 and 4.0 Flash only)",
+      "Auto (Kling 4.0 guide)"
+    ],
+    "special_controls": [
+      "camera_control (API): type simple with config axes horizontal, vertical, pan, tilt, roll, zoom each -10 to 10 with one axis non-zero, or presets down_back, forward_up, right_turn_forward, left_turn_forward. Not exposed by the Kling MCP text_to_video tool.",
+      "prefer_multi_shots (smart multi-shot splitting): default true on kling-video-v3_0, false on v3_0_omni; Kling 4.0 guide says multi-shot is on by default",
+      "enable_audio (native audio on 2.5, 2.6, 3.0, 3.0 omni); audio_prompt and music_prompt on 2.5",
+      "hdr none or hdr (4.0, 1080p and 4k only; from the Kling MCP spec, not mentioned in the 4.0 guide, which marks only video extension to 2 minutes as coming soon)",
+      "resolution 720p, 1080p, 4k (model dependent)",
+      "omni reference: @Image1 / @Video1 asset roles, up to 15 references on 4.0 (omni_ref_video tool)",
+      "keyframes (first, middle, last frame) on 4.0",
+      "motion control from a reference video or motion library"
+    ],
+    "models": [
+      "kling-video-v4_0 (default in the Kling MCP)",
+      "kling-video-v4_0_flash",
+      "kling-video-v3_0",
+      "kling-video-v3_0_omni",
+      "kling-video-v3_0_turbo",
+      "kling-video-o1",
+      "kling-video-v2_6",
+      "kling-video-v2_5"
+    ],
+    "notes": [
+      "Official text-to-video formula (kling.ai quickstart): Subject (with description) + Subject Movement + Scene (with description) + optional (Camera Language + Lighting + Atmosphere). Movement should be simple and fit a 5 s clip.",
+      "Kling defines camera language as lens choices, shot types and edits (ultra-wide, bokeh, close-up, low angle, aerial, depth of field) and says to separate it from camera motion control.",
+      "Kling 4.0 guide (omni/reference style) uses a different order: [Asset roles], [Overall settings: scene and texture, visual style, camera tone], [Sequence of events with timestamps like 0-3 s], [Audio: dialogue, ambient, music, SFX]. Use this when references are attached.",
+      "DISAGREEMENT on negatives: the Kling 4.0 user guide says to describe wanted things, minimise negative instructions and warns negatives can increase errors, but its own examples put exclusions inside the prompt (no subtitles, no cuts) and suggests only no subtitles and no background music as needed. The Kling drift blog says negative terms like blur, distort, extra limbs act as guardrails. The API has a negative_prompt field, up to 2500 characters (secondary source: Civitai docs, 2500 from Atlas Cloud summary of the API). The Kling MCP text_to_video exposes no negative_prompt argument. Skill default: write positively, and use the field for nouns only when the API offers it.",
+      "DISAGREEMENT on zoom sign: Civitai says negative zoom narrows the field of view and positive widens it; one third-party skill says the reverse. Test with a small value first. Kling camera blog gives no numeric ranges and says to use one main move per shot.",
+      "Prompt limits: 8,000 tokens on Kling 4.0 (official guide); 2500 characters on older API prompt fields (secondary). max_words 120 is the skill recommendation, not a hard limit: Kling says longer is not better, start with one sentence on element, scene, action and emotion.",
+      "Audio and dialogue: write speech in quotes in the target language; for a voice give age, tone, speed and emotion (Kling 4.0 guide). Third-party Kling 3.0 guides use Name (tone): line, which was not confirmed on an official page.",
+      "Kling is not sensitive to numbers, so exact counts are unreliable; complex physics (ball bounces, throws) stay difficult.",
+      "Multi-shot prompts: label each shot with its time range (SHOT 1, 0.0-4.0 s); for one take say one continuous master shot with no visible cuts.",
+      "Official docs on app.klingai.com and kling.ai/document-api returned only a page title to the fetch tool (JavaScript rendered), so API parameter facts came from the Kling MCP who_am_i spec, Civitai developer docs and a search summary, and are marked secondary."
+    ],
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling: How to write effective text-to-video prompts (official formula)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+        "title": "Kling 4.0 model user guide (formula, negatives, durations, audio, limits)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+        "title": "Kling AI camera control guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/blog/fix-ai-video-drift-consistency-guide",
+        "title": "Kling AI blog: fix AI video drift",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/",
+        "title": "Kling MCP who_am_i text_to_video model list, read 2026-12-13 (models, durations, aspect ratios, audio args)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "http://developer.civitai.com/orchestration/recipes/kling",
+        "title": "Civitai developer docs: Kling recipe (camera_control axes, negative prompt, durations) - secondary",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "flow": {
+    "order": [
+      "shot framing and camera motion",
+      "subject and character details",
+      "action",
+      "location and time",
+      "lighting",
+      "style",
+      "audio and dialogue (separate sentences or an Audio: line)"
+    ],
+    "max_words": 100,
+    "negative_prompt": false,
+    "durations": {
+      "Omni 1.2 Flash": "3-15 s whole seconds with Plus, Pro or Ultra; 3-10 s on the free tier",
+      "Veo 3.1 - Lite": "4, 6 or 8 s for text, first frame and first-and-last frames; references 8 s only"
+    },
+    "aspects": [
+      "16:9",
+      "9:16"
+    ],
+    "special_controls": [
+      "Frames to Video (first and last frame)",
+      "Ingredients / References to Video (up to 3 references in the Flow tool)",
+      "Video to Video editing (Omni Flash only), up to 3 conversational edit turns",
+      "Omni Extend 3-10 s (subscribers, web); Veo 3.1 Lite cannot extend",
+      "Voices: preset voice, then type @Voice: name in the prompt (Omni Flash)",
+      "Resolution 360p (one third the credits of 720p) or 720p; upscale to 1080p (4K on Ultra)",
+      "flow_techniques ready-made camera phrases (dolly zoom, crash zoom, orbit 360, frozen time, speed ramp, FPV, pull-back reveal, static, handheld, lateral track, crane up, top-down); id passed as technique",
+      "max_credits cap per scene in flow_generate (default 25)"
+    ],
+    "models": [
+      "Omni 1.2 Flash (Flow default video model since 2026-11-21)",
+      "Veo 3.1 - Lite"
+    ],
+    "notes": [
+      "Credits per video at 720p (Flow tool): Omni 1.2 Flash 3 per second up to 10 s then 6 per second after; Veo 3.1 Lite 10 per clip; 360p a third. Always set max_credits and get user approval.",
+      "Veo prompt guide (DeepMind) names seven parts: shot framing and motion, style, lighting, character, location, action, dialogue. It sets no fixed order: one tip says start by naming the kind of video, but its worked examples open with the camera framing. The skill puts framing first.",
+      "Gemini Omni guide (DeepMind) lists five parts: shot framing and motion, style, lighting, location, action. It says Omni needs less prescriptive prompts than Veo: state the intent and leave detail to the model. Complex actions: name once, do not describe frame by frame. Edit one change at a time.",
+      "Audio line: Veo guide says name the sounds, inline or in a separate section such as Audio: crunchy typing sounds, giggles. Vertex guide says use separate sentences for audio. Omni guide writes dialogue as a speaker tag then quoted line, music cues inline.",
+      "Dialogue: Speaker: \"line\" format (Veo guide examples; Omni example uses replies: \"line\"). Flow blog: speech is less likely if the line does not fit an 8 second clip, or involves minors. That blog dates from the Veo 3 launch.",
+      "Negatives: Vertex Veo guide supports a negative prompt for the API and says to list nouns (wall, frame) rather than write no walls. The Omni guide has no negative guidance, though its examples contain short exclusions such as no jump cuts. The Flow help page does not mention a negative field. Skill default: positive wording only.",
+      "On-screen text: by default the Flow tool adds a subtitle and text blocker to video prompts because Omni may burn in garbled captions; set on_screen_text true when words are wanted.",
+      "Aspect ratios: the Flow help page says both aspect ratios without naming them; the Flow tool states video supports 16:9 and 9:16 only.",
+      "Vertex guide warns some advanced camera angles and lenses are not officially supported, so results vary.",
+      "Gemini API Veo 3.1 preview models were shut down 2026-10-22 (aistudio.google.com/docs/video), with Gemini Omni Flash as the replacement; Flow itself still offers Veo 3.1 - Lite.",
+      "max_words 100 is the skill recommendation: Omni needs shorter prompts; Veo examples run to about 100 words."
+    ],
+    "sources": [
+      {
+        "url": "https://flow.google.com/",
+        "title": "Flow tool descriptions (flow_generate, flow_techniques) read 2026-12-13: default model Omni 1.2 Flash since 2026-11-21, credits and 16:9/9:16 aspect limits come from here, since the Flow help page lacks them",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://support.google.com/flow/answer/16352836",
+        "title": "Google Flow Help: Learn about Flow models and supported features",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://deepmind.google/models/veo/prompt-guide/",
+        "title": "Google DeepMind: How to create effective prompts with Veo",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://deepmind.google/models/gemini-omni/prompt-guide/",
+        "title": "Google DeepMind: How to create effective prompts with Gemini Omni",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "title": "Google Cloud: Veo video generation prompt guide",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/products/flow-video-tips/",
+        "title": "Google blog: 5 tips for using Flow",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://aistudio.google.com/docs/video",
+        "title": "Gemini API video docs (Veo preview shutdown notice)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "runway": {
+    "order": [
+      "camera shot and movement",
+      "subject",
+      "action (one clear verb)",
+      "environment",
+      "lighting and look",
+      "supporting detail"
+    ],
+    "max_words": 60,
+    "negative_prompt": false,
+    "durations": {
+      "Gen-4.5": "2-10 s (Runway help center, from a search excerpt; page returned 403)",
+      "kling_4 via Runway API": "3-30 s",
+      "kling_4_flash": "3-20 s",
+      "seedance2_5": "4-30 s or auto"
+    },
+    "aspects": [],
+    "special_controls": [
+      "Camera and subject motion are both written in the prompt: Image to Video template The camera [motion] as the subject [action]",
+      "Timestamp prompting, for example [00:01] X occurs, then Y",
+      "Animate Frames (same image as first and last input for a still shot)",
+      "Multi-Shot app for stitching separate beats",
+      "Text to Video (Gen-4.5) and Image to Video; Gen-4 Turbo is image to video only"
+    ],
+    "models": [
+      "Gen-4.5 (gen4.5): current Runway text to video and image to video model",
+      "Gen-4 Turbo (gen4_turbo): image to video only",
+      "Also hosted in the Runway API: Kling 4.0 and 3.0, Seedance 2.5, Gemini Omni Flash 1.2, Veo 3.1, Aleph 2.0 (video editing), Act-Two"
+    ],
+    "notes": [
+      "Runway Text to Video template: [Camera] shot of [subject] [action] in [environment]. [Supporting details]. The Runway guide says order matters far less than clarity, and no ideal length exists. Video descriptions need both visual and motion parts.",
+      "Image to Video: focus almost only on motion, because the image fixes the look. Template: The camera [motion] as the subject [action]. Describe action with concrete verbs (pushes in, whip pan, emerges, crash zoom); refer to subjects with general words (the subject, she).",
+      "The action-verb-first rule was not found as an explicit official rule. Official guidance says camera first then subject action in the templates; the verb-led advice comes from the same guide examples and third-party guides. Skill default: camera and subject move in one sentence linked by a verb (the camera trucks left, matching the runner), then one clear action verb.",
+      "Camera and subject motion: Runway article says name how the two motions relate with a connecting verb; stacking verbs (orbit and crane and push in) is unreliable; give speed (models have no default speed); static shots are the hardest, so state that the camera is motionless and only the subject moves.",
+      "Negatives: Runway says describe what to see, not what to avoid, and never mentions a negative prompt field. Positive phrasing even for stillness (the locked-off camera remains perfectly still).",
+      "Camera control: no separate Runway camera control feature for Gen-4.5 was confirmed in any opened page; the Runway article says prompt text carries camera style and some tools offer settings. Treat camera as prompt text.",
+      "Audio: Gen-4.5 does not generate embedded audio (Runway article); audio comes from separate tools or from hosted models such as Kling 3.0 and Seedance 2.5.",
+      "Gen-4.5 camera terms (help center via search): pan, dolly/push in/pull back, truck, tracking, orbit/arc, crane up and down. Use dutch angle sparingly.",
+      "Credits 12 per second and 24 or 25 fps for Gen-4.5 come from a search excerpt of the help center; those pages (help.runwayml.com) and docs.dev.runwayml.com guides returned 403 or 404 to the fetch tool.",
+      "Aspect ratios for Gen-4.5 were not verified (docs.dev example shows 1280:720 for other models). aspects left empty on purpose.",
+      "Over-long prompts: Runway warns over-specification can produce unexpected or unnatural results; start simple and add one detail at a time. max_words 60 is the skill recommendation."
+    ],
+    "sources": [
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy: Gen-4.5 prompting guide (opened)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts (opened)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://runway.com/articles/can-ai-generate-videos-with-sound",
+        "title": "Runway: Can AI generate videos with sound (opened)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://docs.dev.runwayml.com/guides/models/",
+        "title": "Runway API docs: video models (opened)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide",
+        "title": "Runway help: Text to Video prompting guide (403 on fetch; search excerpt only)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5",
+        "title": "Runway help: Creating with Gen-4.5 (403 on fetch; search excerpt only)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "general": {
+    "order": [
+      "shot phrase (size, angle, movement)",
+      "subject and action",
+      "setting",
+      "lighting and time of day",
+      "lens or look",
+      "one grade or mood"
+    ],
+    "max_words": 40,
+    "negative_prompt": false,
+    "durations": "depends on the target tool; plan clips of 4-8 s",
+    "aspects": [
+      "16:9",
+      "9:16"
+    ],
+    "special_controls": [],
+    "notes": [
+      "Controller rule: shot phrase first, one written sentence, about 8 technical keywords at most, positive phrasing.",
+      "Supporting evidence: Runway puts camera first and says over-specification backfires; Kling says use simple words and keep visuals simple; Kling 4.0 says minimise negative instructions; Vertex Veo guide says do not need every element and lists specificity; DeepMind Veo examples open with the camera framing.",
+      "Suggested order within the sentence follows Runway: shot size, angle, movement, subject and action, lens, lighting, what the shot reveals.",
+      "Use one camera move and one main action per clip; name the connecting verb between camera and subject."
+    ],
+    "sources": [
+      {
+        "url": "https://runway.com/articles/ai-camera-prompts",
+        "title": "Runway: AI camera prompts (order, stacking, vague words)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://academy.runwayml.com/guides/prompting-guide",
+        "title": "Runway Academy prompting guide (positive phrasing, over-specification)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide (simple words)",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "title": "Google Cloud Veo prompt guide (specificity, no need for every element)",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+}
