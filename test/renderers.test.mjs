@@ -1,8 +1,11 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TECHNIQUE_CATEGORIES } from '../src/config.mjs';
+import { CATALOGUE_FILES, TECHNIQUE_CATEGORIES } from '../src/config.mjs';
 import { loadSiteData } from '../src/catalogue.mjs';
 import {
   escapeHtml,
@@ -24,6 +27,16 @@ import { renderMultiShotPage } from '../src/pages/multi-shot.mjs';
 import { renderGlossaryPage } from '../src/pages/glossary.mjs';
 import { renderSkillPage } from '../src/pages/skill.mjs';
 import { renderNotFoundPage } from '../src/pages/not-found.mjs';
+import {
+  buildSearchIndex,
+  renderCname,
+  renderNojekyll,
+  renderRobotsTxt,
+  renderSearchIndexJson,
+  renderSitemapXml,
+} from '../src/pages/meta-files.mjs';
+import { buildSite } from '../scripts/build.mjs';
+import { createPreviewServer } from '../scripts/preview.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -647,5 +660,147 @@ describe('renderMultiShotPage, renderGlossaryPage, renderSkillPage, and renderNo
     assert.ok(html.includes('href="/"'));
     assert.ok(html.includes('href="/techniques/"'));
     assert.ok(html.includes('href="/glossary/"'));
+  });
+});
+
+describe('meta-files, buildSite, and preview server', () => {
+  it('renders CNAME, .nojekyll, robots.txt, sitemap.xml, and search-index.json', () => {
+    assert.equal(renderCname(), 'cinema.swiftwf.com\n');
+    assert.equal(renderNojekyll(), '');
+    assert.equal(
+      renderRobotsTxt(),
+      'User-agent: *\nAllow: /\nSitemap: https://cinema.swiftwf.com/sitemap.xml\n'
+    );
+
+    const xml = renderSitemapXml(['/', '/techniques/', '/404.html'], '2026-12-14');
+    assert.ok(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>'));
+    assert.ok(xml.includes('<urlset'));
+    assert.ok(xml.includes('<loc>https://cinema.swiftwf.com/</loc>'));
+    assert.ok(xml.includes('<loc>https://cinema.swiftwf.com/techniques/</loc>'));
+    assert.ok(xml.includes('<lastmod>2026-12-14</lastmod>'));
+    assert.equal(xml.includes('/404.html'), false);
+
+    const index = buildSearchIndex(fixtureSiteData);
+    assert.equal(index.length, fixtureSiteData.allEntries.length);
+    for (const item of index) {
+      assert.ok(item.id && item.name && item.category && item.definition && item.url);
+    }
+    const parsedJson = JSON.parse(renderSearchIndexJson(fixtureSiteData));
+    assert.deepEqual(parsedJson, index);
+  });
+
+  it('aborts buildSite when catalogue drift check fails', async () => {
+    const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'cinema-build-drift-'));
+    try {
+      const distDir = path.join(tmpRoot, 'dist');
+      const fakeSkillDir = path.join(tmpRoot, 'skill');
+      fs.mkdirSync(path.join(fakeSkillDir, 'catalogue'), { recursive: true });
+      fs.writeFileSync(path.join(fakeSkillDir, 'package.json'), JSON.stringify({ name: 'cinema-skill', version: '0.2.0' }));
+
+      await assert.rejects(
+        () =>
+          buildSite({
+            distDir,
+            catalogueDir: FIXTURE_DIR,
+            manifestPath: FIXTURE_MANIFEST,
+            sourceSkillDir: fakeSkillDir,
+            strictSource: true,
+          }),
+        /Catalogue drift check failed/
+      );
+      assert.equal(fs.existsSync(path.join(distDir, 'index.html')), false);
+    } finally {
+      fs.rmSync(tmpRoot, { recursive: true, force: true });
+    }
+  });
+
+  it('builds complete static site from fixture and serves it over local preview HTTP server', async () => {
+    const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'cinema-build-ok-'));
+    let server;
+    try {
+      const distDir = path.join(tmpRoot, 'dist');
+      const manifestPath = path.join(tmpRoot, 'catalogue-manifest.json');
+      const files = {};
+      for (const filename of CATALOGUE_FILES) {
+        files[filename] = crypto
+          .createHash('sha256')
+          .update(fs.readFileSync(path.join(FIXTURE_DIR, filename)))
+          .digest('hex');
+      }
+      fs.writeFileSync(
+        manifestPath,
+        JSON.stringify({
+          skill_package_name: 'cinema-skill',
+          catalogue_version: '0.1.0',
+          synced_at: '2026-12-13T00:00:00.000Z',
+          source_hint: '../cenima-skill',
+          file_count: CATALOGUE_FILES.length,
+          entry_count: 13,
+          files,
+        })
+      );
+
+      const summary = await buildSite({
+        distDir,
+        catalogueDir: FIXTURE_DIR,
+        manifestPath,
+        sourceSkillDir: path.join(tmpRoot, 'absent-skill'),
+        strictSource: false,
+      });
+
+      assert.ok(summary.pageCount >= 28);
+      assert.equal(fs.readFileSync(path.join(distDir, 'CNAME'), 'utf8'), 'cinema.swiftwf.com\n');
+      assert.equal(fs.readFileSync(path.join(distDir, '.nojekyll'), 'utf8'), '');
+      assert.ok(fs.existsSync(path.join(distDir, 'robots.txt')));
+      assert.ok(fs.existsSync(path.join(distDir, 'sitemap.xml')));
+      assert.ok(fs.existsSync(path.join(distDir, 'search-index.json')));
+      assert.ok(fs.existsSync(path.join(distDir, '404.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'techniques/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'techniques/lighting/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'techniques/lighting/light-three-point/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'tools/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'tools/kling/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'tools/flow/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'tools/runway/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'emotions/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'mistakes/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'multi-shot/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'glossary/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'skill/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'css/tokens.css')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/favicon.svg')));
+
+      server = createPreviewServer({ distDir });
+      await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+      const address = server.address();
+      const baseUrl = `http://127.0.0.1:${address.port}`;
+
+      const homeRes = await fetch(`${baseUrl}/`);
+      assert.equal(homeRes.status, 200);
+      assert.match(homeRes.headers.get('content-type') || '', /text\/html/);
+      assert.ok((await homeRes.text()).includes('Stop getting default-camera AI clips'));
+
+      const cssRes = await fetch(`${baseUrl}/css/tokens.css`);
+      assert.equal(cssRes.status, 200);
+      assert.match(cssRes.headers.get('content-type') || '', /text\/css/);
+
+      const jsonRes = await fetch(`${baseUrl}/search-index.json`);
+      assert.equal(jsonRes.status, 200);
+      assert.match(jsonRes.headers.get('content-type') || '', /application\/json/);
+
+      const missingRes = await fetch(`${baseUrl}/does-not-exist/`);
+      assert.equal(missingRes.status, 404);
+      assert.match(missingRes.headers.get('content-type') || '', /text\/html/);
+      assert.ok((await missingRes.text()).includes('Page not found'));
+
+      const traversalRes = await fetch(`${baseUrl}/..%2Fpackage.json`);
+      assert.ok(traversalRes.status === 403 || traversalRes.status === 404);
+    } finally {
+      if (server) {
+        await new Promise((resolve) => server.close(resolve));
+      }
+      fs.rmSync(tmpRoot, { recursive: true, force: true });
+    }
   });
 });
