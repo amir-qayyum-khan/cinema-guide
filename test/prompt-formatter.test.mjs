@@ -181,6 +181,129 @@ describe('buildToolPrompts', () => {
     }
   });
 
+  it('strips multi-word negation phrases and enforces max_words on non-general overrides', () => {
+    const entry = {
+      ...fixtureData.byId.get('shot-close-up'),
+      example_prompt: 'Close-up of a baker kneading dough, no harsh shadows, warm lamp light.',
+    };
+    const [general] = buildToolPrompts(entry, fixtureData.tools, {});
+    assert.equal(general.prompt.toLowerCase().includes('harsh shadows'), false);
+    assert.ok(general.prompt.includes('warm lamp light'));
+
+    const longOverride = Array.from({ length: 80 }, (_, i) => `word${i}`).join(' ');
+    const overrides = {
+      'shot-close-up': {
+        general: longOverride,
+        runway: longOverride,
+      },
+    };
+    const results = buildToolPrompts(entry, realData.tools, overrides);
+    const generalOverride = results.find((r) => r.key === 'general');
+    const runwayOverride = results.find((r) => r.key === 'runway');
+    assert.equal(generalOverride.wordCount, 80);
+    assert.ok(runwayOverride.wordCount <= realData.tools.runway.max_words);
+  });
+
+  it('preserves subjects on camera split and avoids duplicating or contradicting Runway motion', () => {
+    for (const [id, expectedSubject] of [
+      ['dolly-out', 'a man sitting alone'],
+      ['lateral-tracking', 'a runner'],
+      ['crane-shot', 'a mourner at a graveside'],
+    ]) {
+      const entry = realData.byId.get(id);
+      const results = buildToolPrompts(entry, realData.tools, {});
+      const kling = results.find((r) => r.key === 'kling');
+      const runway = results.find((r) => r.key === 'runway');
+      assert.ok(
+        kling.prompt.toLowerCase().includes(expectedSubject),
+        `${id}/kling lost "${expectedSubject}": ${kling.prompt}`
+      );
+      assert.ok(
+        runway.prompt.toLowerCase().includes(expectedSubject),
+        `${id}/runway lost "${expectedSubject}": ${runway.prompt}`
+      );
+    }
+
+    const orbit360 = buildToolPrompts(realData.byId.get('orbit-360'), realData.tools, {}).find((r) => r.key === 'runway');
+    assert.equal(orbit360.prompt.toLowerCase().match(/orbits a full 360 degrees/g)?.length || 0, 1);
+
+    const dollyZoom = buildToolPrompts(realData.byId.get('dolly-zoom'), realData.tools, {}).find((r) => r.key === 'runway');
+    assert.equal(dollyZoom.prompt.toLowerCase().includes('pushes in while zooming wide'), false);
+
+    const pedestal = buildToolPrompts(realData.byId.get('pedestal'), realData.tools, {}).find((r) => r.key === 'runway');
+    assert.equal(pedestal.prompt.toLowerCase().includes('rises smoothly'), false);
+
+    for (const id of ['negative-space', 'triangular-composition', 'balance-satellite']) {
+      const entry = realData.byId.get(id);
+      const kling = buildToolPrompts(entry, realData.tools, {}).find((r) => r.key === 'kling');
+      const firstClause = entry.example_prompt.split(/,\s+/)[0].toLowerCase();
+      assert.ok(
+        kling.prompt.toLowerCase().startsWith(firstClause),
+        `${id}/kling inverted subject: ${kling.prompt}`
+      );
+    }
+
+    for (const [id, subjectStart, trailingTool] of [
+      ['lens-35mm', 'a man waiting', '35mm lens'],
+      ['emo-intimacy', 'two people whispering', '85mm lens'],
+      ['tripod-fluid-head', 'a priest at a lectern', 'tripod'],
+    ]) {
+      const entry = realData.byId.get(id);
+      const kling = buildToolPrompts(entry, realData.tools, {}).find((r) => r.key === 'kling');
+      const lower = kling.prompt.toLowerCase();
+      const subjIdx = lower.indexOf(subjectStart);
+      const toolIdx = lower.indexOf(trailingTool);
+      assert.ok(subjIdx === 0 && toolIdx > subjIdx, `${id}/kling order wrong: ${kling.prompt}`);
+    }
+  });
+
+  it('matches ambient audio keywords on word boundaries with sandstorm/wind before rain/storm', () => {
+    const windowEntry = {
+      ...fixtureData.byId.get('shot-close-up'),
+      id: 'indoor-window-test',
+      category: 'lighting',
+      example_prompt: 'Close-up of a mother holding a baby by a large window in a quiet nursery.',
+    };
+    const windowFlow = buildToolPrompts(windowEntry, realData.tools, {}).find((r) => r.key === 'flow');
+    assert.equal(windowFlow.prompt.includes('wind rushing through open air'), false);
+
+    for (const [id, word] of [
+      ['grade-film-grain', 'grain'],
+      ['grade-desaturated', 'restrained'],
+      ['fail-speech-outruns-clip', 'outruns'],
+    ]) {
+      const entry = realData.byId.get(id);
+      const flow = buildToolPrompts(entry, realData.tools, {}).find((r) => r.key === 'flow');
+      if (word === 'outruns') {
+        assert.equal(flow.prompt.includes('crisp movement sound'), false, `${id} false match: ${flow.prompt}`);
+      } else {
+        assert.equal(flow.prompt.includes('steady rain on pavement'), false, `${id} false match: ${flow.prompt}`);
+      }
+    }
+
+    const caravaggioEntry = {
+      ...fixtureData.byId.get('shot-close-up'),
+      id: 'caravaggio-test',
+      category: 'lighting',
+      example_prompt: 'Medium shot of a monk in Caravaggio chiaroscuro candlelight.',
+    };
+    const caravaggioFlow = buildToolPrompts(caravaggioEntry, realData.tools, {}).find((r) => r.key === 'flow');
+    assert.equal(caravaggioFlow.prompt.includes('crisp movement sound'), false);
+
+    const sandstormFlow = buildToolPrompts(realData.byId.get('atm-sandstorm'), realData.tools, {}).find(
+      (r) => r.key === 'flow'
+    );
+    assert.ok(sandstormFlow.prompt.includes('wind rushing through open air and fabric'));
+
+    for (const rainId of ['atm-rain', 'lens-macro', 'lens-35mm']) {
+      const rainFlow = buildToolPrompts(realData.byId.get(rainId), realData.tools, {}).find((r) => r.key === 'flow');
+      assert.ok(
+        rainFlow.prompt.includes('steady rain on pavement and distant street hum'),
+        `${rainId} should get rain audio: ${rainFlow.prompt}`
+      );
+    }
+  });
+
   it('satisfies negation, tag-soup, and max_words invariants across the full real pinned catalogue (>= 150 entries)', () => {
     assert.ok(realData.allEntries.length >= 150);
     for (const entry of realData.allEntries) {
