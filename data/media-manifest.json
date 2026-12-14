@@ -676,6 +676,90 @@
       "prompt_used": "Medium shot of a widow standing at a graveside under a flat overcast sky, soft even diffused light, muted colours, faint barely visible shadows.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tripod-fluid-head",
+      "entry_id": "tripod-fluid-head",
+      "variant_label": "Tripod with fluid head",
+      "file": "/assets/examples/tripod-fluid-head.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot on a tripod with a fluid head of a priest at a lectern, perfectly stable framing, soft window light.",
+      "prompt_used": "Medium shot on a tripod with a fluid head of a priest at a lectern, perfectly stable framing, soft window light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "dolly-and-track",
+      "entry_id": "dolly-and-track",
+      "variant_label": "Dolly on track",
+      "file": "/assets/examples/dolly-and-track.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Smooth dolly-on-track move along a banquet table, camera at table height, glasses sparkling, warm candlelight.",
+      "prompt_used": "Smooth dolly-on-track move along a banquet table, camera at table height, glasses sparkling, warm candlelight.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "steadicam-rig",
+      "entry_id": "steadicam-rig",
+      "variant_label": "Steadicam rig",
+      "file": "/assets/examples/steadicam-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Steadicam shot gliding down a hotel corridor behind a bellhop, slight organic float, symmetrical walls, warm sconce lights.",
+      "prompt_used": "Steadicam shot gliding down a hotel corridor behind a bellhop, slight organic float, symmetrical walls, warm sconce lights.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "shoulder-handheld-rig",
+      "entry_id": "shoulder-handheld-rig",
+      "variant_label": "Shoulder / handheld rig",
+      "file": "/assets/examples/shoulder-handheld-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Handheld shoulder-mounted camera follows a reporter through a protest, natural sway and quick reframes, daylight.",
+      "prompt_used": "Handheld shoulder-mounted camera follows a reporter through a protest, natural sway and quick reframes, daylight.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gimbal-rig",
+      "entry_id": "gimbal-rig",
+      "variant_label": "Gimbal stabilizer",
+      "file": "/assets/examples/gimbal-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Gimbal-stabilised camera follows a cyclist along a river path, smooth floating movement, dappled sun.",
+      "prompt_used": "Gimbal-stabilised camera follows a cyclist along a river path, smooth floating movement, dappled sun.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "jib-crane-rig",
+      "entry_id": "jib-crane-rig",
+      "variant_label": "Jib / crane arm",
+      "file": "/assets/examples/jib-crane-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Jib arm swinging up and over a wedding procession, the camera rising from eye level to a high angle, soft afternoon light.",
+      "prompt_used": "Jib arm swinging up and over a wedding procession, the camera rising from eye level to a high angle, soft afternoon light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "motion-control-rig",
+      "entry_id": "motion-control-rig",
+      "variant_label": "Motion control rig",
+      "file": "/assets/examples/motion-control-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Motion-controlled macro move across a watch face, perfectly repeatable and smooth, hard raking light, high detail.",
+      "prompt_used": "Motion-controlled macro move across a watch face, perfectly repeatable and smooth, hard raking light, high detail.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
