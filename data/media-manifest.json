@@ -796,6 +796,138 @@
       "prompt_used": "Body-mounted camera pointed at a man's face as he walks through a night street, background swaying, neon colors.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "rule-of-thirds",
+      "entry_id": "rule-of-thirds",
+      "variant_label": "Rule of thirds",
+      "file": "/assets/examples/rule-of-thirds.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a woman on a beach placed on the left third of the frame, the horizon on the lower third line, soft evening light.",
+      "prompt_used": "Medium shot of a woman on a beach placed on the left third of the frame, the horizon on the lower third line, soft evening light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "leading-lines",
+      "entry_id": "leading-lines",
+      "variant_label": "Leading lines",
+      "file": "/assets/examples/leading-lines.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a lone traveler on a railway line, converging tracks as leading lines pulling toward the figure, hazy dawn light.",
+      "prompt_used": "Wide shot of a lone traveler on a railway line, converging tracks as leading lines pulling toward the figure, hazy dawn light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "symmetrical-center",
+      "entry_id": "symmetrical-center",
+      "variant_label": "Symmetrical centre framing",
+      "file": "/assets/examples/symmetrical-center.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Perfectly symmetrical composition of a hotel lobby with a receptionist centred behind the desk, pastel colors, static camera.",
+      "prompt_used": "Perfectly symmetrical composition of a hotel lobby with a receptionist centred behind the desk, pastel colors, static camera.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "negative-space",
+      "entry_id": "negative-space",
+      "variant_label": "Negative space",
+      "file": "/assets/examples/negative-space.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "A tiny figure in the lower right corner of the frame with vast empty negative space of pale grey fog above, static wide shot.",
+      "prompt_used": "A tiny figure in the lower right corner of the frame with vast empty negative space of pale grey fog above, static wide shot.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "lead-room",
+      "entry_id": "lead-room",
+      "variant_label": "Lead room",
+      "file": "/assets/examples/lead-room.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Side tracking shot of a runner with extra lead room in front of her, open road ahead, early morning light.",
+      "prompt_used": "Side tracking shot of a runner with extra lead room in front of her, open road ahead, early morning light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "frame-within-frame",
+      "entry_id": "frame-within-frame",
+      "variant_label": "Frame within a frame",
+      "file": "/assets/examples/frame-within-frame.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a man at a kitchen table seen through a doorway, the door frame forming a second frame, warm interior light.",
+      "prompt_used": "Medium shot of a man at a kitchen table seen through a doorway, the door frame forming a second frame, warm interior light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "depth-layers",
+      "entry_id": "depth-layers",
+      "variant_label": "Foreground, midground, background",
+      "file": "/assets/examples/depth-layers.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot with out-of-focus reeds in the foreground, a fisherman in a boat in the midground, and misty mountains in the background, soft dawn light.",
+      "prompt_used": "Wide shot with out-of-focus reeds in the foreground, a fisherman in a boat in the midground, and misty mountains in the background, soft dawn light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "triangular-composition",
+      "entry_id": "triangular-composition",
+      "variant_label": "Triangle composition / rule of odds",
+      "file": "/assets/examples/triangular-composition.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Three friends arranged in a triangle on a rooftop at dusk, the tallest at the apex, warm backlight, medium wide shot.",
+      "prompt_used": "Three friends arranged in a triangle on a rooftop at dusk, the tallest at the apex, warm backlight, medium wide shot.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "balance-satellite",
+      "entry_id": "balance-satellite",
+      "variant_label": "Balance with satellite elements",
+      "file": "/assets/examples/balance-satellite.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "A woman reading at the left of the frame, balanced by a small lit lamp on the right, warm interior light, medium shot.",
+      "prompt_used": "A woman reading at the left of the frame, balanced by a small lit lamp on the right, warm interior light, medium shot.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "golden-ratio",
+      "entry_id": "golden-ratio",
+      "variant_label": "Golden ratio framing",
+      "file": "/assets/examples/golden-ratio.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Landscape composition following the golden ratio, a lone tree at the spiral's centre, soft golden light.",
+      "prompt_used": "Landscape composition following the golden ratio, a lone tree at the spiral's centre, soft golden light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "diagonal-composition",
+      "entry_id": "diagonal-composition",
+      "variant_label": "Diagonal composition",
+      "file": "/assets/examples/diagonal-composition.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "A staircase forming a strong diagonal from lower left to upper right, a runner climbing it, hard sunlight, static shot.",
+      "prompt_used": "A staircase forming a strong diagonal from lower left to upper right, a runner climbing it, hard sunlight, static shot.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
