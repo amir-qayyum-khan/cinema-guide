@@ -2,6 +2,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { TECHNIQUE_CATEGORIES } from '../src/config.mjs';
 import { loadSiteData } from '../src/catalogue.mjs';
 import {
   escapeHtml,
@@ -14,6 +15,7 @@ import {
 } from '../src/html.mjs';
 import { renderPage } from '../src/layout.mjs';
 import { renderHomePage } from '../src/pages/home.mjs';
+import { renderCategoryPage, renderTechniquesMasterIndex } from '../src/pages/techniques-index.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -240,5 +242,79 @@ describe('renderHomePage', () => {
     assert.match(html, /<span class="stat-value">11<\/span>\s*<span class="stat-label">Categories/);
     assert.match(html, /<span class="stat-value">3<\/span>\s*<span class="stat-label">Tool guides/);
     assert.match(html, /<span class="stat-value">22<\/span>\s*<span class="stat-label">Conflict rules/);
+  });
+});
+
+describe('renderTechniquesMasterIndex and renderCategoryPage', () => {
+  it('renders master index with filter input, category chips, all 11 categories, and every technique link', () => {
+    const html = renderTechniquesMasterIndex(fixtureSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('data-filter-input'));
+    assert.ok(html.includes('data-filter-count'));
+    assert.ok(html.includes('data-filter-empty'));
+    assert.match(html, /<button[^>]*type="button"[^>]*data-filter-chip="all"[^>]*aria-pressed="true"/);
+    assert.match(html, /<button[^>]*type="button"[^>]*data-filter-clear[^>]*>/);
+
+    for (const cat of TECHNIQUE_CATEGORIES) {
+      assert.ok(html.includes(`href="/techniques/${cat.slug}/"`), `Missing category link ${cat.slug}`);
+      assert.match(
+        html,
+        new RegExp(`<button[^>]*type="button"[^>]*data-filter-chip="${cat.slug}"[^>]*aria-pressed="false"`)
+      );
+      const entries = fixtureSiteData.categories.get(cat.slug) || [];
+      for (const entry of entries) {
+        assert.ok(
+          html.includes(`href="/techniques/${cat.slug}/${entry.id}/"`),
+          `Missing technique link ${entry.id}`
+        );
+      }
+    }
+  });
+
+  it('renders category page with breadcrumbs, entry definitions, quick phrasing, and optional thumbnail', () => {
+    const cloned = {
+      ...fixtureSiteData,
+      mediaByEntryId: new Map([
+        [
+          'light-three-point',
+          [
+            {
+              id: 'plate-light-three-point',
+              entry_id: 'light-three-point',
+              variant_label: 'Three-point key fill rim',
+              prompt_used: 'Three-point lighting studio portrait',
+              file: '/assets/examples/light-three-point.webp',
+              width: 1200,
+              height: 675,
+              alt: 'Portrait lit with three-point studio lighting',
+              model: 'Nano Banana Pro',
+              generated_on: '2026-12-14',
+            },
+          ],
+        ],
+      ]),
+    };
+
+    const lightingMeta = TECHNIQUE_CATEGORIES.find((c) => c.slug === 'lighting');
+    const lightingEntries = cloned.categories.get('lighting') || [];
+    const html = renderCategoryPage(lightingMeta, lightingEntries, cloned);
+
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+    assert.ok(h1Matches[0].includes('Lighting'));
+    assert.ok(html.includes('aria-label="Breadcrumb"'));
+    assert.ok(html.includes('href="/techniques/"'));
+
+    const entry = lightingEntries[0];
+    assert.ok(html.includes(entry.name));
+    assert.ok(html.includes(entry.definition));
+    assert.ok(html.includes(entry.phrasing));
+    assert.ok(html.includes(`href="/techniques/lighting/${entry.id}/"`));
+    assert.match(
+      html,
+      /<img class="card-thumb"[^>]*src="\/assets\/examples\/light-three-point\.webp"[^>]*alt="Portrait lit with three-point studio lighting"[^>]*width="1200"[^>]*height="675"/
+    );
   });
 });
