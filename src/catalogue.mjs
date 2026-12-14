@@ -8,6 +8,9 @@ const KEBAB_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const REQUIRED_TEXT_FIELDS = ['name', 'definition', 'effect', 'when_to_use', 'phrasing', 'example_prompt'];
 const TECHNIQUE_SLUGS = new Set(TECHNIQUE_CATEGORIES.map((c) => c.slug));
+const NANO_BANANA_RE = /nano\s*banana/i;
+const FILM_STILL_RE =
+  /\b(film\s+stills?|movie\s+stills?|movie\s+frames?|still\s+from|screenshot\s+from|courtesy\s+of|copyright(?:ed)?\s+(?:film|movie|frame|still))\b|©/i;
 
 /**
  * @typedef {{ url: string, title: string, verified_on: string }} SourceRef
@@ -419,4 +422,102 @@ export function loadSiteData({
     mediaByEntryId,
     promptOverrides,
   };
+}
+
+/**
+ * Validate `data/media-manifest.json` entries against the pinned catalogue and local static assets.
+ * @param {unknown} mediaManifest
+ * @param {Map<string, CatalogueEntry>} byId
+ * @param {string} [staticDir]
+ * @returns {{ ok: boolean, errors: string[] }}
+ */
+export function validateMediaManifest(mediaManifest, byId, staticDir = path.join(REPO_ROOT, 'static')) {
+  const errors = [];
+
+  if (!mediaManifest || typeof mediaManifest !== 'object' || Array.isArray(mediaManifest)) {
+    return { ok: false, errors: ['media-manifest.json: root must be an object'] };
+  }
+
+  const items = /** @type {{ items?: unknown }} */ (mediaManifest).items;
+  if (!Array.isArray(items)) {
+    return { ok: false, errors: ['media-manifest.json: items must be an array'] };
+  }
+
+  const resolvedStaticDir = path.resolve(staticDir);
+  const seenIds = new Set();
+
+  for (let i = 0; i < items.length; i += 1) {
+    const item = items[i];
+    if (!item || typeof item !== 'object' || Array.isArray(item)) {
+      errors.push(`media item[${i}]: must be an object`);
+      continue;
+    }
+
+    const label = isNonEmptyString(item.id) ? item.id : `media item[${i}]`;
+    if (!isNonEmptyString(item.id)) {
+      errors.push(`${label}: id must be a non-empty string`);
+    } else if (seenIds.has(item.id)) {
+      errors.push(`${label}: duplicate id`);
+    } else {
+      seenIds.add(item.id);
+    }
+
+    if (!isNonEmptyString(item.variant_label)) {
+      errors.push(`${label}: variant_label must be a non-empty string`);
+    }
+
+    if (!isNonEmptyString(item.entry_id) || !byId.has(item.entry_id)) {
+      errors.push(`${label}: unknown entry_id "${item.entry_id}"`);
+    }
+
+    if (!isNonEmptyString(item.file)) {
+      errors.push(`${label}: file must be a non-empty string`);
+    } else {
+      const fileStr = item.file.trim();
+      if (/https?:\/\//i.test(fileStr) || fileStr.startsWith('//')) {
+        errors.push(`${label}: external URL not allowed in file "${fileStr}"`);
+      } else if (!fileStr.startsWith('/assets/examples/')) {
+        errors.push(`${label}: file must start with "/assets/examples/" (got "${fileStr}")`);
+      } else if (fileStr.includes('..') || fileStr.includes('\\')) {
+        errors.push(`${label}: path traversal not allowed in file "${fileStr}"`);
+      } else {
+        const relPath = fileStr.replace(/^\/+/, '');
+        const fullPath = path.resolve(resolvedStaticDir, relPath);
+        if (!fullPath.startsWith(resolvedStaticDir + path.sep)) {
+          errors.push(`${label}: file escapes static directory "${fileStr}"`);
+        } else if (!fs.existsSync(fullPath) || !fs.statSync(fullPath).isFile()) {
+          errors.push(`${label}: file missing on disk at ${fullPath}`);
+        }
+      }
+    }
+
+    if (typeof item.width !== 'number' || !Number.isFinite(item.width) || item.width <= 0) {
+      errors.push(`${label}: width must be a positive number`);
+    }
+    if (typeof item.height !== 'number' || !Number.isFinite(item.height) || item.height <= 0) {
+      errors.push(`${label}: height must be a positive number`);
+    }
+
+    if (!isNonEmptyString(item.alt)) {
+      errors.push(`${label}: alt must be a non-empty string`);
+    }
+    if (!isNonEmptyString(item.prompt_used)) {
+      errors.push(`${label}: prompt_used must be a non-empty string`);
+    }
+    if (!isNonEmptyString(item.model) || !NANO_BANANA_RE.test(item.model)) {
+      errors.push(`${label}: model must match Nano Banana (got "${item.model}")`);
+    }
+    if (!isValidIsoDate(item.generated_on)) {
+      errors.push(`${label}: generated_on must be valid YYYY-MM-DD`);
+    }
+
+    for (const fieldName of ['alt', 'prompt_used', 'variant_label', 'model', 'attribution', 'source', 'credit']) {
+      const val = item[fieldName];
+      if (typeof val === 'string' && FILM_STILL_RE.test(val)) {
+        errors.push(`${label}: film-still or copyrighted attribution disallowed in ${fieldName}`);
+      }
+    }
+  }
+
+  return { ok: errors.length === 0, errors };
 }

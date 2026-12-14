@@ -1,0 +1,1731 @@
+{
+  "version": 1,
+  "catalogue_version": "0.1.0",
+  "model_policy": "Google Flow newest Nano Banana image model (0 credits)",
+  "batch1_count": 28,
+  "batch2_count": 153,
+  "total_count": 181,
+  "batch1": [
+    {
+      "id": "extreme-close-up",
+      "entry_id": "extreme-close-up",
+      "category": "shot-sizes",
+      "pair_group": "compare-shot-sizes",
+      "group_title": "Shot size comparison",
+      "variant_label": "Extreme close-up",
+      "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/extreme-close-up.webp",
+      "prompt": "Extreme close-up on a green eye with a faint reflection of a window, pupil slowly contracting, macro detail, static camera."
+    },
+    {
+      "id": "close-up",
+      "entry_id": "close-up",
+      "category": "shot-sizes",
+      "pair_group": "compare-shot-sizes",
+      "group_title": "Shot size comparison",
+      "variant_label": "Close-up",
+      "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/close-up.webp",
+      "prompt": "Close-up on a young soldier's face as he reads a letter, eyes glistening, soft window light from the left, shallow depth of field, locked-off camera."
+    },
+    {
+      "id": "medium-shot",
+      "entry_id": "medium-shot",
+      "category": "shot-sizes",
+      "pair_group": "compare-shot-sizes",
+      "group_title": "Shot size comparison",
+      "variant_label": "Medium shot",
+      "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/medium-shot.webp",
+      "prompt": "Medium shot of a chef tasting soup, framed from the waist up, steam rising, warm kitchen light, shallow depth of field."
+    },
+    {
+      "id": "wide-shot",
+      "entry_id": "wide-shot",
+      "category": "shot-sizes",
+      "pair_group": "compare-shot-sizes",
+      "group_title": "Shot size comparison",
+      "variant_label": "Wide shot",
+      "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/wide-shot.webp",
+      "prompt": "Wide shot of a baker walking between long steel tables in an empty pre-dawn bakery, full figure visible, warm tungsten pools against blue window light."
+    },
+    {
+      "id": "low-angle",
+      "entry_id": "low-angle",
+      "category": "angles",
+      "pair_group": "compare-angles",
+      "group_title": "Camera angle comparison",
+      "variant_label": "Low angle",
+      "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/low-angle.webp",
+      "prompt": "Low angle looking up at a general in a dark greatcoat against a storm sky, hard backlight, medium shot, static camera."
+    },
+    {
+      "id": "eye-level-angle",
+      "entry_id": "eye-level-angle",
+      "category": "angles",
+      "pair_group": "compare-angles",
+      "group_title": "Camera angle comparison",
+      "variant_label": "Eye level",
+      "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/eye-level-angle.webp",
+      "prompt": "Eye-level angle, a market vendor arranging oranges, natural morning light, medium shot, static camera."
+    },
+    {
+      "id": "high-angle",
+      "entry_id": "high-angle",
+      "category": "angles",
+      "pair_group": "compare-angles",
+      "group_title": "Camera angle comparison",
+      "variant_label": "High angle",
+      "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/high-angle.webp",
+      "prompt": "High angle looking down on a boy sitting alone on the school steps, long shadows, medium wide shot, slow drift downward."
+    },
+    {
+      "id": "dutch-angle",
+      "entry_id": "dutch-angle",
+      "category": "angles",
+      "pair_group": "compare-angles",
+      "group_title": "Camera angle comparison",
+      "variant_label": "Dutch angle",
+      "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dutch-angle.webp",
+      "prompt": "Dutch angle tilted 20 degrees on a man standing in a flickering corridor, medium close-up, cold green fluorescent light, slow push-in."
+    },
+    {
+      "id": "lens-24mm",
+      "entry_id": "lens-24mm",
+      "category": "lenses",
+      "pair_group": "compare-lenses",
+      "group_title": "Lens focal length and anamorphic comparison",
+      "variant_label": "24mm lens",
+      "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-24mm.webp",
+      "prompt": "Handheld 24mm shot following a courier through a crowded market, stalls pressing in on both sides, midday sun."
+    },
+    {
+      "id": "lens-50mm",
+      "entry_id": "lens-50mm",
+      "category": "lenses",
+      "pair_group": "compare-lenses",
+      "group_title": "Lens focal length and anamorphic comparison",
+      "variant_label": "50mm lens",
+      "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-50mm.webp",
+      "prompt": "Medium shot on a 50mm lens of a barista pouring latte art, natural proportions, soft morning window light."
+    },
+    {
+      "id": "lens-85mm",
+      "entry_id": "lens-85mm",
+      "category": "lenses",
+      "pair_group": "compare-lenses",
+      "group_title": "Lens focal length and anamorphic comparison",
+      "variant_label": "85mm lens",
+      "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-85mm.webp",
+      "prompt": "Close-up of an elderly woman laughing, 85mm portrait lens, creamy blurred garden behind, golden afternoon light."
+    },
+    {
+      "id": "lens-anamorphic",
+      "entry_id": "lens-anamorphic",
+      "category": "lenses",
+      "pair_group": "compare-lenses",
+      "group_title": "Lens focal length and anamorphic comparison",
+      "variant_label": "Anamorphic lens",
+      "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
+      "aspect_ratio": "21:9",
+      "target_file": "/assets/examples/lens-anamorphic.webp",
+      "prompt": "Anamorphic widescreen shot of a lone car on a rain-soaked night street, oval bokeh from neon signs, a long horizontal blue flare off the headlights."
+    },
+    {
+      "id": "light-hard",
+      "entry_id": "light-hard",
+      "category": "lighting",
+      "pair_group": "compare-lighting-quality",
+      "group_title": "Hard vs soft light comparison",
+      "variant_label": "Hard light",
+      "subject_anchor": "Portrait subject seated beside an interior studio window",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-hard.webp",
+      "prompt": "Close-up of a boxer in a locker room, hard light from a bare bulb above, crisp black shadows under his brow and jaw."
+    },
+    {
+      "id": "light-soft",
+      "entry_id": "light-soft",
+      "category": "lighting",
+      "pair_group": "compare-lighting-quality",
+      "group_title": "Hard vs soft light comparison",
+      "variant_label": "Soft light",
+      "subject_anchor": "Portrait subject seated beside an interior studio window",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-soft.webp",
+      "prompt": "Close-up of a mother holding a baby by a large window, soft diffused daylight wrapping around both faces, gentle feathered shadows."
+    },
+    {
+      "id": "light-high-key",
+      "entry_id": "light-high-key",
+      "category": "lighting",
+      "pair_group": "compare-lighting-key",
+      "group_title": "High-key vs low-key lighting comparison",
+      "variant_label": "High-key lighting",
+      "subject_anchor": "Character seated at a minimalist table in an interior room",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-high-key.webp",
+      "prompt": "Wide shot of a bright kitchen at breakfast, high-key lighting, soft even light everywhere, minimal shadows, cheerful."
+    },
+    {
+      "id": "light-low-key",
+      "entry_id": "light-low-key",
+      "category": "lighting",
+      "pair_group": "compare-lighting-key",
+      "group_title": "High-key vs low-key lighting comparison",
+      "variant_label": "Low-key lighting",
+      "subject_anchor": "Character seated at a minimalist table in an interior room",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-low-key.webp",
+      "prompt": "Medium shot of a detective at a desk in a dark office, low-key lighting, one pool of light on his face, the rest falling into deep shadow."
+    },
+    {
+      "id": "light-rembrandt",
+      "entry_id": "light-rembrandt",
+      "category": "lighting",
+      "pair_group": "compare-lighting-portrait",
+      "group_title": "Rembrandt vs silhouette lighting comparison",
+      "variant_label": "Rembrandt lighting",
+      "subject_anchor": "Side-turned figure framed in a darkened studio room",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-rembrandt.webp",
+      "prompt": "Close-up of an old sea captain, Rembrandt lighting, a small triangle of light under his shadowed eye, dark painterly background."
+    },
+    {
+      "id": "light-silhouette",
+      "entry_id": "light-silhouette",
+      "category": "lighting",
+      "pair_group": "compare-lighting-portrait",
+      "group_title": "Rembrandt vs silhouette lighting comparison",
+      "variant_label": "Silhouette",
+      "subject_anchor": "Side-turned figure framed in a darkened studio room",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-silhouette.webp",
+      "prompt": "Wide shot of a lone hiker silhouetted on a ridge against a blazing orange sunset sky, the figure a solid black shape, long shadow behind."
+    },
+    {
+      "id": "atm-rain-light",
+      "entry_id": "atm-rain",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-rain",
+      "group_title": "Falling rain intensity progression",
+      "variant_label": "Falling rain (light)",
+      "intensity_level": "light",
+      "subject_anchor": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-rain-light.webp",
+      "prompt": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night, drizzle: barely visible fine mist of drops, a few dots on the lens, the street only slightly darkened."
+    },
+    {
+      "id": "atm-rain-medium",
+      "entry_id": "atm-rain",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-rain",
+      "group_title": "Falling rain intensity progression",
+      "variant_label": "Falling rain (medium)",
+      "intensity_level": "medium",
+      "subject_anchor": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-rain-medium.webp",
+      "prompt": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night, steady rain: clear thin streaks falling, ripples in puddles, clothes dark and wet, background still readable."
+    },
+    {
+      "id": "atm-rain-heavy",
+      "entry_id": "atm-rain",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-rain",
+      "group_title": "Falling rain intensity progression",
+      "variant_label": "Falling rain (heavy)",
+      "intensity_level": "heavy",
+      "subject_anchor": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-rain-heavy.webp",
+      "prompt": "Wide shot of a man with a black umbrella crossing a neon-lit street on a cool blue night, downpour: dense sheets of rain, bouncing splashes off the ground, soaked figures, distant buildings fading."
+    },
+    {
+      "id": "atm-fog-light",
+      "entry_id": "atm-fog",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-fog",
+      "group_title": "Fog density intensity progression",
+      "variant_label": "Fog (light)",
+      "intensity_level": "light",
+      "subject_anchor": "Wide shot of a lone lantern-carrying figure on a tree-lined country road",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-fog-light.webp",
+      "prompt": "Wide shot of a lone lantern-carrying figure on a tree-lined country road, light fog: distant trees fade to soft grey but shapes are still visible 200 metres away."
+    },
+    {
+      "id": "atm-fog-medium",
+      "entry_id": "atm-fog",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-fog",
+      "group_title": "Fog density intensity progression",
+      "variant_label": "Fog (medium)",
+      "intensity_level": "medium",
+      "subject_anchor": "Wide shot of a lone lantern-carrying figure on a tree-lined country road",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-fog-medium.webp",
+      "prompt": "Wide shot of a lone lantern-carrying figure on a tree-lined country road, medium fog: figures disappear beyond about 50 metres, lights glow with soft halos."
+    },
+    {
+      "id": "atm-fog-heavy",
+      "entry_id": "atm-fog",
+      "category": "atmosphere",
+      "pair_group": "compare-atmosphere-fog",
+      "group_title": "Fog density intensity progression",
+      "variant_label": "Fog (heavy)",
+      "intensity_level": "heavy",
+      "subject_anchor": "Wide shot of a lone lantern-carrying figure on a tree-lined country road",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-fog-heavy.webp",
+      "prompt": "Wide shot of a lone lantern-carrying figure on a tree-lined country road, dense fog: only a few metres visible, lamps become glowing blobs, everything else white-grey."
+    },
+    {
+      "id": "tod-golden-hour",
+      "entry_id": "tod-golden-hour",
+      "category": "time-of-day",
+      "pair_group": "compare-time-of-day",
+      "group_title": "Time of day natural light comparison",
+      "variant_label": "Golden hour",
+      "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-golden-hour.webp",
+      "prompt": "Wide shot of a couple dancing slowly in a wheat field at golden hour, warm low sun, long soft shadows, glowing rim light on their hair."
+    },
+    {
+      "id": "tod-blue-hour",
+      "entry_id": "tod-blue-hour",
+      "category": "time-of-day",
+      "pair_group": "compare-time-of-day",
+      "group_title": "Time of day natural light comparison",
+      "variant_label": "Blue hour",
+      "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-blue-hour.webp",
+      "prompt": "Wide shot from a rooftop overlooking a city in blue hour, deep blue sky, window lights just turning on, a woman leaning on the railing."
+    },
+    {
+      "id": "tod-midday",
+      "entry_id": "tod-midday",
+      "category": "time-of-day",
+      "pair_group": "compare-time-of-day",
+      "group_title": "Time of day natural light comparison",
+      "variant_label": "Midday sun",
+      "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-midday.webp",
+      "prompt": "Wide shot of two gunmen facing each other in a dusty street at midday, harsh overhead sun, short sharp shadows, squinting eyes."
+    },
+    {
+      "id": "tod-night",
+      "entry_id": "tod-night",
+      "category": "time-of-day",
+      "pair_group": "compare-time-of-day",
+      "group_title": "Time of day natural light comparison",
+      "variant_label": "Night",
+      "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-night.webp",
+      "prompt": "Wide shot of an empty parking lot at night lit by a single sodium streetlamp and a pale moon, long shadows, wet asphalt."
+    }
+  ],
+  "batch2": [
+    {
+      "id": "extreme-wide-shot",
+      "entry_id": "extreme-wide-shot",
+      "category": "shot-sizes",
+      "variant_label": "Extreme wide shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/extreme-wide-shot.webp",
+      "prompt": "Extreme wide shot of a lone hiker crossing a salt flat at dawn, the figure a tiny dark mark under an enormous pale sky, static camera, soft cool light."
+    },
+    {
+      "id": "full-shot",
+      "entry_id": "full-shot",
+      "category": "shot-sizes",
+      "variant_label": "Full shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/full-shot.webp",
+      "prompt": "Full shot of a woman in a red coat standing on a rainy crosswalk, head to toe in frame, neon reflections on wet asphalt, shallow depth of field."
+    },
+    {
+      "id": "medium-wide-shot",
+      "entry_id": "medium-wide-shot",
+      "category": "shot-sizes",
+      "variant_label": "Medium wide shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/medium-wide-shot.webp",
+      "prompt": "Medium wide shot of two detectives walking down a dim hallway, framed from the knees up, camera tracking backward at walking pace."
+    },
+    {
+      "id": "cowboy-shot",
+      "entry_id": "cowboy-shot",
+      "category": "shot-sizes",
+      "variant_label": "Cowboy shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/cowboy-shot.webp",
+      "prompt": "Cowboy shot of a gunslinger squaring up in a dusty street at noon, framed from mid-thigh up, hand hovering near the holster, hard overhead sun."
+    },
+    {
+      "id": "medium-close-up",
+      "entry_id": "medium-close-up",
+      "category": "shot-sizes",
+      "variant_label": "Medium close-up",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/medium-close-up.webp",
+      "prompt": "Medium close-up of an old fisherman looking out to sea, framed from the chest up, side window light, quiet and still."
+    },
+    {
+      "id": "establishing-shot",
+      "entry_id": "establishing-shot",
+      "category": "shot-sizes",
+      "variant_label": "Establishing shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/establishing-shot.webp",
+      "prompt": "Establishing shot of a fishing village at blue hour, rooftops and harbor lights below a heavy cloud bank, slow push-in, quiet ambient mood."
+    },
+    {
+      "id": "two-shot",
+      "entry_id": "two-shot",
+      "category": "shot-sizes",
+      "variant_label": "Two-shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/two-shot.webp",
+      "prompt": "Two-shot of an estranged father and daughter on a porch step, a small gap between them, evening light, medium framing, static camera."
+    },
+    {
+      "id": "three-shot",
+      "entry_id": "three-shot",
+      "category": "shot-sizes",
+      "variant_label": "Three-shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/three-shot.webp",
+      "prompt": "Three-shot of three mechanics leaning over an open engine, each in a distinct posture, workshop light, medium wide framing."
+    },
+    {
+      "id": "over-the-shoulder-shot",
+      "entry_id": "over-the-shoulder-shot",
+      "category": "shot-sizes",
+      "variant_label": "Over-the-shoulder shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/over-the-shoulder-shot.webp",
+      "prompt": "Over-the-shoulder shot from behind a detective's left shoulder, a suspect across the table in sharp focus, foreground shoulder soft and out of focus, harsh overhead lamp."
+    },
+    {
+      "id": "insert-shot",
+      "entry_id": "insert-shot",
+      "category": "shot-sizes",
+      "variant_label": "Insert shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/insert-shot.webp",
+      "prompt": "Insert shot of a hand sliding a brass key into a lock, macro detail, shallow focus, warm side light, slight slow push-in."
+    },
+    {
+      "id": "birds-eye-view",
+      "entry_id": "birds-eye-view",
+      "category": "angles",
+      "variant_label": "Bird's-eye view",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/birds-eye-view.webp",
+      "prompt": "Bird's-eye view of a crowded night market, lantern strings glowing, people flowing between stalls, slow forward drift."
+    },
+    {
+      "id": "overhead-top-down",
+      "entry_id": "overhead-top-down",
+      "category": "angles",
+      "variant_label": "Overhead / top-down",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/overhead-top-down.webp",
+      "prompt": "Strict top-down overhead shot of a round table set for dinner, hands entering the frame to pass dishes, soft even light, static camera."
+    },
+    {
+      "id": "worms-eye-view",
+      "entry_id": "worms-eye-view",
+      "category": "angles",
+      "variant_label": "Worm's-eye view",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/worms-eye-view.webp",
+      "prompt": "Worm's-eye view from the pavement as a line of riot police march past the lens, boots large in the foreground, towers rising into smog."
+    },
+    {
+      "id": "shoulder-level",
+      "entry_id": "shoulder-level",
+      "category": "angles",
+      "variant_label": "Shoulder level",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/shoulder-level.webp",
+      "prompt": "Medium shot from shoulder height of a pilot adjusting her gloves, cockpit light on her face, static camera."
+    },
+    {
+      "id": "hip-level",
+      "entry_id": "hip-level",
+      "category": "angles",
+      "variant_label": "Hip level",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/hip-level.webp",
+      "prompt": "Hip-level medium shot of a gunslinger's hand hovering at his holster, dust blowing at his boots, hard noon sun, static camera."
+    },
+    {
+      "id": "knee-level",
+      "entry_id": "knee-level",
+      "category": "angles",
+      "variant_label": "Knee level",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/knee-level.webp",
+      "prompt": "Knee-level tracking shot alongside a bride walking down a stone corridor, hem of the dress sweeping the floor, soft side light."
+    },
+    {
+      "id": "ground-level",
+      "entry_id": "ground-level",
+      "category": "angles",
+      "variant_label": "Ground level",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/ground-level.webp",
+      "prompt": "Ground-level shot of sprinters' feet exploding off the blocks, dust clouds, ground-level camera, fast action, bright stadium light."
+    },
+    {
+      "id": "pov-shot",
+      "entry_id": "pov-shot",
+      "category": "angles",
+      "variant_label": "Point-of-view shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pov-shot.webp",
+      "prompt": "First-person point-of-view shot walking toward a dim cabin, hands lifting a flashlight into view, handheld sway, night fog."
+    },
+    {
+      "id": "over-the-hip-shot",
+      "entry_id": "over-the-hip-shot",
+      "category": "angles",
+      "variant_label": "Over-the-hip",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/over-the-hip-shot.webp",
+      "prompt": "Over-the-hip shot from behind a tall guard to a prisoner on a bench, hip soft in the foreground, cold corridor light."
+    },
+    {
+      "id": "dolly-in",
+      "entry_id": "dolly-in",
+      "category": "movements",
+      "variant_label": "Dolly in",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dolly-in.webp",
+      "prompt": "Slow dolly in on a woman reading a letter at a kitchen table, medium shot becoming close-up, warm window light."
+    },
+    {
+      "id": "dolly-out",
+      "entry_id": "dolly-out",
+      "category": "movements",
+      "variant_label": "Dolly out",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dolly-out.webp",
+      "prompt": "Slow dolly out from a man sitting alone on a bench, the empty plaza widening around him, overcast light."
+    },
+    {
+      "id": "push-in",
+      "entry_id": "push-in",
+      "category": "movements",
+      "variant_label": "Push-in",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/push-in.webp",
+      "prompt": "Gentle push-in on a chess player as he realises his mistake, medium close-up tightening, shallow depth of field."
+    },
+    {
+      "id": "pull-out",
+      "entry_id": "pull-out",
+      "category": "movements",
+      "variant_label": "Pull-out",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pull-out.webp",
+      "prompt": "Steady pull-out from a close-up of a wedding ring to a wide shot of an empty church, soft diffused light."
+    },
+    {
+      "id": "pull-back-reveal",
+      "entry_id": "pull-back-reveal",
+      "category": "movements",
+      "variant_label": "Pull-back reveal",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pull-back-reveal.webp",
+      "prompt": "The camera pulls straight back from a close-up of a boy's hand holding a toy to a very wide shot of a ruined city street, hazy dust light."
+    },
+    {
+      "id": "truck",
+      "entry_id": "truck",
+      "category": "movements",
+      "variant_label": "Truck (lateral move)",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/truck.webp",
+      "prompt": "Camera trucks right along a line of commuters waiting at a platform, shallow focus, cool morning light."
+    },
+    {
+      "id": "lateral-tracking",
+      "entry_id": "lateral-tracking",
+      "category": "movements",
+      "variant_label": "Lateral tracking shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lateral-tracking.webp",
+      "prompt": "The camera tracks sideways alongside a runner on a coastal road, foreground railings sliding past for parallax, golden hour."
+    },
+    {
+      "id": "tracking-shot",
+      "entry_id": "tracking-shot",
+      "category": "movements",
+      "variant_label": "Tracking shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tracking-shot.webp",
+      "prompt": "Tracking shot following a waiter from behind as he weaves through a busy restaurant kitchen, steady movement, warm tungsten light."
+    },
+    {
+      "id": "pan",
+      "entry_id": "pan",
+      "category": "movements",
+      "variant_label": "Pan",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pan.webp",
+      "prompt": "Slow pan left across a harbor at dawn, fishing boats gliding into view, soft pink light, tripod-steady."
+    },
+    {
+      "id": "tilt",
+      "entry_id": "tilt",
+      "category": "movements",
+      "variant_label": "Tilt",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tilt.webp",
+      "prompt": "Slow tilt up the steel frame of a skyscraper to a crane against the sunset, hard rim light, static base."
+    },
+    {
+      "id": "pedestal",
+      "entry_id": "pedestal",
+      "category": "movements",
+      "variant_label": "Pedestal",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pedestal.webp",
+      "prompt": "Pedestal down as a boy crouches to meet a dog, camera lowering straight to eye height, level horizon, soft afternoon light."
+    },
+    {
+      "id": "crane-shot",
+      "entry_id": "crane-shot",
+      "category": "movements",
+      "variant_label": "Crane shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/crane-shot.webp",
+      "prompt": "The camera cranes smoothly upward from a mourner at a graveside to a high angle that shows rows of headstones, overcast soft light."
+    },
+    {
+      "id": "orbit-arc",
+      "entry_id": "orbit-arc",
+      "category": "movements",
+      "variant_label": "Orbit / arc",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/orbit-arc.webp",
+      "prompt": "The camera arcs slowly 90 degrees around a violinist on a rooftop at sunset, constant distance, warm backlight, shallow depth of field."
+    },
+    {
+      "id": "orbit-360",
+      "entry_id": "orbit-360",
+      "category": "movements",
+      "variant_label": "Orbit 360",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/orbit-360.webp",
+      "prompt": "The camera orbits a full 360 degrees around a dancer holding a pose in an empty hall, constant height, dust in the light shafts."
+    },
+    {
+      "id": "handheld",
+      "entry_id": "handheld",
+      "category": "movements",
+      "variant_label": "Handheld",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/handheld.webp",
+      "prompt": "Handheld camera follows a nurse down a hospital corridor, subtle natural shake, small reframings, fluorescent overhead light."
+    },
+    {
+      "id": "steadicam-follow",
+      "entry_id": "steadicam-follow",
+      "category": "movements",
+      "variant_label": "Steadicam follow",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/steadicam-follow.webp",
+      "prompt": "Smooth Steadicam follow behind a chef through a loud restaurant kitchen into a dining room, continuous take, warm practical lights."
+    },
+    {
+      "id": "gimbal-glide",
+      "entry_id": "gimbal-glide",
+      "category": "movements",
+      "variant_label": "Gimbal glide",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gimbal-glide.webp",
+      "prompt": "Gimbal-stabilised glide through a crowded street market, camera floating at chest height, afternoon sun, vibrant colors."
+    },
+    {
+      "id": "fpv-drone",
+      "entry_id": "fpv-drone",
+      "category": "movements",
+      "variant_label": "FPV drone flight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/fpv-drone.webp",
+      "prompt": "FPV drone shot diving down a forest ravine and skimming over a river, fast and low, banking around tree trunks, morning mist."
+    },
+    {
+      "id": "aerial-drone",
+      "entry_id": "aerial-drone",
+      "category": "movements",
+      "variant_label": "Aerial drone shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/aerial-drone.webp",
+      "prompt": "Aerial drone shot slowly flying forward over a turquoise coastline at sunrise, cliffs below, gentle forward motion."
+    },
+    {
+      "id": "dolly-zoom",
+      "entry_id": "dolly-zoom",
+      "category": "movements",
+      "variant_label": "Dolly zoom",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dolly-zoom.webp",
+      "prompt": "Dolly zoom on a man in a long hotel corridor, the camera pulls back while zooming in, the hallway stretching behind him, cold green light."
+    },
+    {
+      "id": "whip-pan",
+      "entry_id": "whip-pan",
+      "category": "movements",
+      "variant_label": "Whip pan",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/whip-pan.webp",
+      "prompt": "Fast whip pan from a ringing phone to a woman at the door, motion blur between, bright living room light."
+    },
+    {
+      "id": "locked-off-static",
+      "entry_id": "locked-off-static",
+      "category": "movements",
+      "variant_label": "Locked-off static",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/locked-off-static.webp",
+      "prompt": "Locked-off static camera on a man waiting at a bus stop in the rain, a single framing for the whole shot, cool blue dusk light."
+    },
+    {
+      "id": "rack-focus-pull",
+      "entry_id": "rack-focus-pull",
+      "category": "movements",
+      "variant_label": "Rack focus pull",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/rack-focus-pull.webp",
+      "prompt": "Rack focus from a revolver on the table in the foreground to the man's eyes behind it, shallow depth of field, tungsten lamp light."
+    },
+    {
+      "id": "zoom",
+      "entry_id": "zoom",
+      "category": "movements",
+      "variant_label": "Zoom",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/zoom.webp",
+      "prompt": "Slow zoom in on a lone figure at the end of a pier, the harbor flat behind, soft overcast light."
+    },
+    {
+      "id": "crash-zoom",
+      "entry_id": "crash-zoom",
+      "category": "movements",
+      "variant_label": "Crash zoom",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/crash-zoom.webp",
+      "prompt": "Aggressive crash zoom toward a man opening a suitcase, stopping hard on his face, a slight impact shake, hard top light."
+    },
+    {
+      "id": "dutch-roll",
+      "entry_id": "dutch-roll",
+      "category": "movements",
+      "variant_label": "Dutch roll",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dutch-roll.webp",
+      "prompt": "The camera slowly rolls clockwise around a woman standing in a mirrored corridor, the horizon tilting, flickering neon light."
+    },
+    {
+      "id": "bullet-time",
+      "entry_id": "bullet-time",
+      "category": "movements",
+      "variant_label": "Bullet time",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/bullet-time.webp",
+      "prompt": "Bullet time, the camera orbits a martial artist frozen mid-kick, debris hanging in the air, cool studio rim lights."
+    },
+    {
+      "id": "snorricam",
+      "entry_id": "snorricam",
+      "category": "movements",
+      "variant_label": "Snorricam / body mount",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/snorricam.webp",
+      "prompt": "Body-mounted camera locked on a man's face as he stumbles through a crowded nightclub, the world swirling behind him, neon strobes."
+    },
+    {
+      "id": "pov-walk",
+      "entry_id": "pov-walk",
+      "category": "movements",
+      "variant_label": "POV walk",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/pov-walk.webp",
+      "prompt": "First-person POV walking down a candlelit stone staircase, a hand reaching out to trace the wall, slight head bob, dim light."
+    },
+    {
+      "id": "reveal-move",
+      "entry_id": "reveal-move",
+      "category": "movements",
+      "variant_label": "Reveal shot",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/reveal-move.webp",
+      "prompt": "The camera slides sideways past a curtain to reveal a child sitting alone in an empty theatre, soft spotlight, slow reveal."
+    },
+    {
+      "id": "speed-ramp",
+      "entry_id": "speed-ramp",
+      "category": "movements",
+      "variant_label": "Speed ramp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/speed-ramp.webp",
+      "prompt": "A speed ramp on a skateboarder's jump in one continuous take: slow motion, a burst of fast motion at the ledge, then slow motion again on landing, golden hour."
+    },
+    {
+      "id": "tripod-fluid-head",
+      "entry_id": "tripod-fluid-head",
+      "category": "rigs",
+      "variant_label": "Tripod with fluid head",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tripod-fluid-head.webp",
+      "prompt": "Medium shot on a tripod with a fluid head of a priest at a lectern, perfectly stable framing, soft window light."
+    },
+    {
+      "id": "dolly-and-track",
+      "entry_id": "dolly-and-track",
+      "category": "rigs",
+      "variant_label": "Dolly on track",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dolly-and-track.webp",
+      "prompt": "Smooth dolly-on-track move along a banquet table, camera at table height, glasses sparkling, warm candlelight."
+    },
+    {
+      "id": "steadicam-rig",
+      "entry_id": "steadicam-rig",
+      "category": "rigs",
+      "variant_label": "Steadicam rig",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/steadicam-rig.webp",
+      "prompt": "Steadicam shot gliding down a hotel corridor behind a bellhop, slight organic float, symmetrical walls, warm sconce lights."
+    },
+    {
+      "id": "shoulder-handheld-rig",
+      "entry_id": "shoulder-handheld-rig",
+      "category": "rigs",
+      "variant_label": "Shoulder / handheld rig",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/shoulder-handheld-rig.webp",
+      "prompt": "Handheld shoulder-mounted camera follows a reporter through a protest, natural sway and quick reframes, daylight."
+    },
+    {
+      "id": "gimbal-rig",
+      "entry_id": "gimbal-rig",
+      "category": "rigs",
+      "variant_label": "Gimbal stabilizer",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gimbal-rig.webp",
+      "prompt": "Gimbal-stabilised camera follows a cyclist along a river path, smooth floating movement, dappled sun."
+    },
+    {
+      "id": "jib-crane-rig",
+      "entry_id": "jib-crane-rig",
+      "category": "rigs",
+      "variant_label": "Jib / crane arm",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/jib-crane-rig.webp",
+      "prompt": "Jib arm swinging up and over a wedding procession, the camera rising from eye level to a high angle, soft afternoon light."
+    },
+    {
+      "id": "motion-control-rig",
+      "entry_id": "motion-control-rig",
+      "category": "rigs",
+      "variant_label": "Motion control rig",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/motion-control-rig.webp",
+      "prompt": "Motion-controlled macro move across a watch face, perfectly repeatable and smooth, hard raking light, high detail."
+    },
+    {
+      "id": "fpv-drone-rig",
+      "entry_id": "fpv-drone-rig",
+      "category": "rigs",
+      "variant_label": "FPV drone rig",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/fpv-drone-rig.webp",
+      "prompt": "FPV drone-mounted camera diving through a derelict warehouse, banking around columns, fast movement, dusty shafts of light."
+    },
+    {
+      "id": "body-mount-rig",
+      "entry_id": "body-mount-rig",
+      "category": "rigs",
+      "variant_label": "Body-mount rig (Snorricam)",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/body-mount-rig.webp",
+      "prompt": "Body-mounted camera pointed at a man's face as he walks through a night street, background swaying, neon colors."
+    },
+    {
+      "id": "telescopic-crane-rig",
+      "entry_id": "telescopic-crane-rig",
+      "category": "rigs",
+      "variant_label": "Telescopic crane",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/telescopic-crane-rig.webp",
+      "prompt": "Telescopic crane move gliding forward through a party then rising over the crowd, a long flowing path, warm club light."
+    },
+    {
+      "id": "lens-ultra-wide",
+      "entry_id": "lens-ultra-wide",
+      "category": "lenses",
+      "variant_label": "Ultra-wide lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-ultra-wide.webp",
+      "prompt": "Low-angle shot on an ultra-wide 16mm lens of a lone astronaut walking through a vast empty hangar, the floor lines racing toward a tiny door, cold overhead light."
+    },
+    {
+      "id": "lens-wide",
+      "entry_id": "lens-wide",
+      "category": "lenses",
+      "variant_label": "Wide lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-wide.webp",
+      "prompt": "A 28mm wide-angle shot of a chef moving through a busy restaurant kitchen, steam and motion all around, handheld, warm tungsten light."
+    },
+    {
+      "id": "lens-normal",
+      "entry_id": "lens-normal",
+      "category": "lenses",
+      "variant_label": "Normal lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-normal.webp",
+      "prompt": "Medium two-shot of two friends talking across a kitchen table, natural perspective of a 50mm lens, soft window light, quiet and unforced."
+    },
+    {
+      "id": "lens-short-tele",
+      "entry_id": "lens-short-tele",
+      "category": "lenses",
+      "variant_label": "Short telephoto lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-short-tele.webp",
+      "prompt": "Close-up on a woman at a cafe window, 85mm short telephoto look, creamy blurred street behind her, soft overcast light."
+    },
+    {
+      "id": "lens-telephoto",
+      "entry_id": "lens-telephoto",
+      "category": "lenses",
+      "variant_label": "Telephoto lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-telephoto.webp",
+      "prompt": "Telephoto shot of a runner sprinting along a crowded street, compressed layers of pedestrians and traffic, shallow focus, afternoon sun."
+    },
+    {
+      "id": "lens-macro",
+      "entry_id": "lens-macro",
+      "category": "lenses",
+      "variant_label": "Macro lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-macro.webp",
+      "prompt": "Extreme macro close-up of a single raindrop sliding down a green leaf, razor-thin focus on the drop, background melting into soft green."
+    },
+    {
+      "id": "lens-fisheye",
+      "entry_id": "lens-fisheye",
+      "category": "lenses",
+      "variant_label": "Fisheye lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-fisheye.webp",
+      "prompt": "Fisheye shot of a skateboarder grinding a rail, the street curving like a globe around him, bright midday sun."
+    },
+    {
+      "id": "lens-tilt-shift",
+      "entry_id": "lens-tilt-shift",
+      "category": "lenses",
+      "variant_label": "Tilt-shift lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-tilt-shift.webp",
+      "prompt": "High-angle tilt-shift shot of a busy city intersection that looks like a toy model, only a narrow band in focus, bright daylight."
+    },
+    {
+      "id": "lens-vintage",
+      "entry_id": "lens-vintage",
+      "category": "lenses",
+      "variant_label": "Vintage lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-vintage.webp",
+      "prompt": "Medium shot of a girl spinning in a sunlit meadow, filmed with a vintage lens, swirly bokeh in the background, soft glow around the highlights."
+    },
+    {
+      "id": "lens-probe",
+      "entry_id": "lens-probe",
+      "category": "lenses",
+      "variant_label": "Probe lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-probe.webp",
+      "prompt": "Probe lens tracking shot gliding between jars on a pantry shelf at bug-eye height, labels looming large, warm lamp light, background still readable."
+    },
+    {
+      "id": "lens-split-diopter",
+      "entry_id": "lens-split-diopter",
+      "category": "lenses",
+      "variant_label": "Split diopter",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-split-diopter.webp",
+      "prompt": "Split diopter shot: a man in sharp focus holding a phone in the foreground, a woman watching him from across the room also sharp, soft line between, moody indoor light."
+    },
+    {
+      "id": "lens-14mm",
+      "entry_id": "lens-14mm",
+      "category": "lenses",
+      "variant_label": "14mm lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-14mm.webp",
+      "prompt": "Wide low-angle shot on a 14mm lens in a salt flat at dawn, cracked earth stretching to a tiny lone figure, huge sky."
+    },
+    {
+      "id": "lens-35mm",
+      "entry_id": "lens-35mm",
+      "category": "lenses",
+      "variant_label": "35mm lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-35mm.webp",
+      "prompt": "Medium shot on a 35mm lens of a man waiting at a rainy bus stop, the street behind him readable, soft overcast light."
+    },
+    {
+      "id": "lens-135mm",
+      "entry_id": "lens-135mm",
+      "category": "lenses",
+      "variant_label": "135mm lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lens-135mm.webp",
+      "prompt": "135mm close-up of a man smoking by a window, city lights stacked and blurred behind him, shallow depth of field, night."
+    },
+    {
+      "id": "dof-shallow",
+      "entry_id": "dof-shallow",
+      "category": "lenses",
+      "variant_label": "Shallow depth of field",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dof-shallow.webp",
+      "prompt": "Close-up of a violinist, f/1.8 shallow depth of field, her face sharp and the concert hall dissolved into soft golden bokeh."
+    },
+    {
+      "id": "dof-deep",
+      "entry_id": "dof-deep",
+      "category": "lenses",
+      "variant_label": "Deep depth of field",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/dof-deep.webp",
+      "prompt": "Wide establishing shot of a valley village, deep focus, f/11, sharp from the flowers at the bottom of the frame to the mountains on the horizon."
+    },
+    {
+      "id": "gear-arri-alexa",
+      "entry_id": "gear-arri-alexa",
+      "category": "gear-looks",
+      "variant_label": "ARRI Alexa",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-arri-alexa.webp",
+      "prompt": "Medium close-up of a detective under a flickering streetlamp, shot on an ARRI Alexa, soft highlight roll-off, natural skin tones, deep but detailed shadows."
+    },
+    {
+      "id": "gear-vision3-500t",
+      "entry_id": "gear-vision3-500t",
+      "category": "gear-looks",
+      "variant_label": "Kodak Vision3 500T (5219)",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-vision3-500t.webp",
+      "prompt": "Wide shot of a city street at night, shot on Kodak Vision3 500T film, tungsten-balanced filmic look, warm shopfront lights and fine grain."
+    },
+    {
+      "id": "gear-cinestill-800t",
+      "entry_id": "gear-cinestill-800t",
+      "category": "gear-looks",
+      "variant_label": "CineStill 800T",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-cinestill-800t.webp",
+      "prompt": "Medium shot of a woman under a pink neon sign at night, shot on CineStill 800T, red halation glowing around the bulbs, grainy, cool blue shadows."
+    },
+    {
+      "id": "gear-kodachrome",
+      "entry_id": "gear-kodachrome",
+      "category": "gear-looks",
+      "variant_label": "Kodachrome",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-kodachrome.webp",
+      "prompt": "Wide shot of a family picnic by a lake in 1962, Kodachrome slide look, rich but restrained colours, slight contrast, warm afternoon sun."
+    },
+    {
+      "id": "gear-technicolor",
+      "entry_id": "gear-technicolor",
+      "category": "gear-looks",
+      "variant_label": "Three-strip Technicolor",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-technicolor.webp",
+      "prompt": "Wide shot of a dance number on a painted soundstage street, three-strip Technicolor look, vivid saturated reds and blues, bright even theatrical lighting."
+    },
+    {
+      "id": "gear-super16",
+      "entry_id": "gear-super16",
+      "category": "gear-looks",
+      "variant_label": "Super 16 film",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-super16.webp",
+      "prompt": "Handheld shot of two kids on bikes in a dusty street, shot on Super 16 film, visible grain, soft contrast, natural summer light."
+    },
+    {
+      "id": "gear-imax-65mm",
+      "entry_id": "gear-imax-65mm",
+      "category": "gear-looks",
+      "variant_label": "IMAX 65mm",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-imax-65mm.webp",
+      "prompt": "Aerial view over a canyon at sunrise, IMAX 65mm large-format look, immense clarity, every rock face crisp, vast scale."
+    },
+    {
+      "id": "gear-cooke-look",
+      "entry_id": "gear-cooke-look",
+      "category": "gear-looks",
+      "variant_label": "Cooke look",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-cooke-look.webp",
+      "prompt": "Close-up of a woman reading a letter by a window, Cooke lens look, warm natural images and skin tones, soft daylight."
+    },
+    {
+      "id": "gear-panavision-anamorphic",
+      "entry_id": "gear-panavision-anamorphic",
+      "category": "gear-looks",
+      "variant_label": "Panavision anamorphic",
+      "aspect_ratio": "21:9",
+      "target_file": "/assets/examples/gear-panavision-anamorphic.webp",
+      "prompt": "Wide shot of a rider on a ridge at dusk, Panavision anamorphic widescreen, oval bokeh from distant fires, a soft horizontal flare off the sun."
+    },
+    {
+      "id": "gear-panavision-primo",
+      "entry_id": "gear-panavision-primo",
+      "category": "gear-looks",
+      "variant_label": "Panavision Primo lenses",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-panavision-primo.webp",
+      "prompt": "Wide shot of an office tower lobby at morning, Panavision Primo lens look, clean contrasty image, minimal flare, crisp glass reflections."
+    },
+    {
+      "id": "gear-helios-44",
+      "entry_id": "gear-helios-44",
+      "category": "gear-looks",
+      "variant_label": "Helios 44-2",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-helios-44.webp",
+      "prompt": "Medium shot of a boy on a sunlit hill in front of leafy trees, vintage Helios 44-2 swirly bokeh, soft dreamy contrast, late afternoon light."
+    },
+    {
+      "id": "gear-zeiss-f07",
+      "entry_id": "gear-zeiss-f07",
+      "category": "gear-looks",
+      "variant_label": "Zeiss f/0.7 candlelight lens",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/gear-zeiss-f07.webp",
+      "prompt": "Medium shot of two nobles at a card table lit only by candles, painterly Barry Lyndon style, very shallow focus, deep amber shadows."
+    },
+    {
+      "id": "light-three-point",
+      "entry_id": "light-three-point",
+      "category": "lighting",
+      "variant_label": "Three-point lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-three-point.webp",
+      "prompt": "Medium shot of a scientist at a lab bench, classic three-point lighting, soft key from camera left, gentle fill, a thin backlight edge separating her from the dark wall."
+    },
+    {
+      "id": "light-key",
+      "entry_id": "light-key",
+      "category": "lighting",
+      "variant_label": "Key light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-key.webp",
+      "prompt": "Close-up of a pianist, a single warm key light from a window on camera left, shadows falling softly to the right, dark room."
+    },
+    {
+      "id": "light-fill",
+      "entry_id": "light-fill",
+      "category": "lighting",
+      "variant_label": "Fill light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-fill.webp",
+      "prompt": "Medium close-up of a man by a window, a soft key from the left and a gentle fill from the right lifting the shadow side, even and friendly."
+    },
+    {
+      "id": "light-back",
+      "entry_id": "light-back",
+      "category": "lighting",
+      "variant_label": "Backlight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-back.webp",
+      "prompt": "Medium shot of a woman in a dark studio, a backlight tracing a thin bright edge along her hair and shoulders, face softly lit from the front."
+    },
+    {
+      "id": "light-butterfly",
+      "entry_id": "light-butterfly",
+      "category": "lighting",
+      "variant_label": "Butterfly (Paramount) lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-butterfly.webp",
+      "prompt": "Close-up of a 1940s film star, butterfly lighting from a soft key high above the camera, small shadow beneath the nose, glossy highlights."
+    },
+    {
+      "id": "light-split",
+      "entry_id": "light-split",
+      "category": "lighting",
+      "variant_label": "Split lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-split.webp",
+      "prompt": "Close-up of a man staring into the camera, split lighting from the side, one half of his face lit, the other half lost in shadow."
+    },
+    {
+      "id": "light-loop",
+      "entry_id": "light-loop",
+      "category": "lighting",
+      "variant_label": "Loop lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-loop.webp",
+      "prompt": "Close-up of a young teacher smiling, loop lighting, soft key from 45 degrees above eye level, small gentle nose shadow."
+    },
+    {
+      "id": "light-broad",
+      "entry_id": "light-broad",
+      "category": "lighting",
+      "variant_label": "Broad lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-broad.webp",
+      "prompt": "Close-up of a thin man turning his head slightly away, broad lighting, key on the side of his face toward the camera, soft and open."
+    },
+    {
+      "id": "light-short",
+      "entry_id": "light-short",
+      "category": "lighting",
+      "variant_label": "Short lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-short.webp",
+      "prompt": "Close-up of a woman at a window, short lighting, the key lighting the far side of her face while the near cheek falls into shadow."
+    },
+    {
+      "id": "light-chiaroscuro",
+      "entry_id": "light-chiaroscuro",
+      "category": "lighting",
+      "variant_label": "Chiaroscuro",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-chiaroscuro.webp",
+      "prompt": "Wide shot of a monk reading by a single shaft of light in a stone chapel, chiaroscuro, strong light-dark contrast like a Caravaggio painting."
+    },
+    {
+      "id": "light-motivated",
+      "entry_id": "light-motivated",
+      "category": "lighting",
+      "variant_label": "Motivated lighting",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-motivated.webp",
+      "prompt": "Medium shot of a woman cooking in a small kitchen, motivated lighting, daylight coming from the window on the right, warm lamp glow on the counter."
+    },
+    {
+      "id": "light-practical",
+      "entry_id": "light-practical",
+      "category": "lighting",
+      "variant_label": "Practical lights",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-practical.webp",
+      "prompt": "Medium close-up of a teenager gaming in a dark bedroom, lit by the practical glow of the monitor and a small desk lamp, blue-white on her face."
+    },
+    {
+      "id": "light-rim",
+      "entry_id": "light-rim",
+      "category": "lighting",
+      "variant_label": "Rim light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-rim.webp",
+      "prompt": "Wide shot of a figure standing in a smoky corridor, strong rim light outlining his shoulders and head, face in shadow."
+    },
+    {
+      "id": "light-bounce",
+      "entry_id": "light-bounce",
+      "category": "lighting",
+      "variant_label": "Bounce light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-bounce.webp",
+      "prompt": "Wide shot of a quiet living room at dusk, soft bounced light filling the room off a pale ceiling, soft wrapping shadows."
+    },
+    {
+      "id": "light-negative-fill",
+      "entry_id": "light-negative-fill",
+      "category": "lighting",
+      "variant_label": "Negative fill",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-negative-fill.webp",
+      "prompt": "Close-up of a woman by a large window in a pale room, strong shadow side on her face from negative fill, high-contrast sculpted look."
+    },
+    {
+      "id": "light-tungsten",
+      "entry_id": "light-tungsten",
+      "category": "lighting",
+      "variant_label": "Tungsten light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-tungsten.webp",
+      "prompt": "Medium two-shot of an old couple at a table in the evening, warm tungsten lamp light, amber glow on their faces, dark window behind."
+    },
+    {
+      "id": "light-daylight",
+      "entry_id": "light-daylight",
+      "category": "lighting",
+      "variant_label": "Daylight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-daylight.webp",
+      "prompt": "Wide shot of a farmer walking a dirt road under soft overcast daylight, neutral colours, gentle shadows."
+    },
+    {
+      "id": "light-neon",
+      "entry_id": "light-neon",
+      "category": "lighting",
+      "variant_label": "Neon light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-neon.webp",
+      "prompt": "Medium shot of a man in a rain jacket under a buzzing pink and blue neon sign in a back alley, coloured light spilling on wet pavement."
+    },
+    {
+      "id": "light-firelight",
+      "entry_id": "light-firelight",
+      "category": "lighting",
+      "variant_label": "Firelight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-firelight.webp",
+      "prompt": "Wide shot of three travellers around a campfire in a dark forest, flickering firelight dancing on their faces, warm orange against the cold blue night."
+    },
+    {
+      "id": "light-moonlight",
+      "entry_id": "light-moonlight",
+      "category": "lighting",
+      "variant_label": "Moonlight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-moonlight.webp",
+      "prompt": "Wide shot of a girl standing in a silent field under cool blue moonlight, long soft shadows, mist low on the ground."
+    },
+    {
+      "id": "light-sodium",
+      "entry_id": "light-sodium",
+      "category": "lighting",
+      "variant_label": "Sodium streetlamp",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-sodium.webp",
+      "prompt": "Wide shot of an empty back street at night under amber sodium streetlamps, orange pools of light, colours muted and dingy."
+    },
+    {
+      "id": "light-led-rgb",
+      "entry_id": "light-led-rgb",
+      "category": "lighting",
+      "variant_label": "LED RGB / coloured gel light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/light-led-rgb.webp",
+      "prompt": "Medium shot of a singer in a dark studio, magenta and cyan LED colour wash from opposite sides, soft haze, stylised."
+    },
+    {
+      "id": "atm-wet-surfaces",
+      "entry_id": "atm-wet-surfaces",
+      "category": "atmosphere",
+      "variant_label": "Wet surfaces and puddles (after rain)",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-wet-surfaces.webp",
+      "prompt": "Wide shot of an empty street under a dry sky with clouds parting, glossy wet asphalt reflecting the red and green neon, small puddles, a lone cyclist passing."
+    },
+    {
+      "id": "atm-wind",
+      "entry_id": "atm-wind",
+      "category": "atmosphere",
+      "variant_label": "Wind",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-wind.webp",
+      "prompt": "Medium shot of a woman on a cliff edge in strong wind, her coat flapping and hair streaming sideways, tall grass bending in waves."
+    },
+    {
+      "id": "atm-haze",
+      "entry_id": "atm-haze",
+      "category": "atmosphere",
+      "variant_label": "Haze",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-haze.webp",
+      "prompt": "Wide shot of a city skyline in visible haze, distant towers washed out and bluish, low sun a soft pale disc."
+    },
+    {
+      "id": "atm-mist",
+      "entry_id": "atm-mist",
+      "category": "atmosphere",
+      "variant_label": "Mist",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-mist.webp",
+      "prompt": "Wide shot of a lake at dawn with low drifting mist hanging over the still water, a rowing boat in the middle, pine silhouettes behind."
+    },
+    {
+      "id": "atm-snow",
+      "entry_id": "atm-snow",
+      "category": "atmosphere",
+      "variant_label": "Snow",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-snow.webp",
+      "prompt": "Wide shot of a fox crossing a quiet village lane in steady snowfall, soft thick flakes drifting through the glow of windows, rooftops white."
+    },
+    {
+      "id": "atm-dust",
+      "entry_id": "atm-dust",
+      "category": "atmosphere",
+      "variant_label": "Dust in the air",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-dust.webp",
+      "prompt": "Wide shot of an abandoned workshop, dust motes drifting slowly through a single sunbeam from a broken window, old tools in shadow."
+    },
+    {
+      "id": "atm-smoke",
+      "entry_id": "atm-smoke",
+      "category": "atmosphere",
+      "variant_label": "Smoke",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-smoke.webp",
+      "prompt": "Wide shot of a jazz club in drifting layers of smoke, a single spotlight beam visible through it, saxophonist in silhouette."
+    },
+    {
+      "id": "atm-heat-shimmer",
+      "entry_id": "atm-heat-shimmer",
+      "category": "atmosphere",
+      "variant_label": "Heat shimmer",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-heat-shimmer.webp",
+      "prompt": "Telephoto shot of a pickup truck far down a desert highway, heat shimmer rising off the asphalt, the distant road like a silver pool, long telephoto compression."
+    },
+    {
+      "id": "atm-storm-lightning",
+      "entry_id": "atm-storm-lightning",
+      "category": "atmosphere",
+      "variant_label": "Storm and lightning",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-storm-lightning.webp",
+      "prompt": "Wide shot of a farmhouse on a hill under a violent storm, branching lightning lighting the clouds in a hard white flash, rain driving sideways."
+    },
+    {
+      "id": "atm-god-rays",
+      "entry_id": "atm-god-rays",
+      "category": "atmosphere",
+      "variant_label": "God rays / volumetric light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-god-rays.webp",
+      "prompt": "Wide shot of a forest clearing at dawn with clear shafts of sunlight slanting through the mist between the trees, floating particles glowing in the beams."
+    },
+    {
+      "id": "atm-sandstorm",
+      "entry_id": "atm-sandstorm",
+      "category": "atmosphere",
+      "variant_label": "Sandstorm",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-sandstorm.webp",
+      "prompt": "Wide shot of a caravan on a dune crest as a towering wall of sand rolls across the desert behind them, the sky turning dark orange, cloth wrapped over faces."
+    },
+    {
+      "id": "atm-falling-leaves",
+      "entry_id": "atm-falling-leaves",
+      "category": "atmosphere",
+      "variant_label": "Falling leaves and petals",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/atm-falling-leaves.webp",
+      "prompt": "Wide shot of a couple walking under a cherry tree, a steady flutter of pink petals drifting down through the afternoon light, soft focus background."
+    },
+    {
+      "id": "tod-dawn",
+      "entry_id": "tod-dawn",
+      "category": "time-of-day",
+      "variant_label": "Dawn",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-dawn.webp",
+      "prompt": "Wide shot of a fisherman pushing a boat into still water at dawn, pale pre-sunrise light, cool blue with a faint pink glow on the horizon, mist on the water."
+    },
+    {
+      "id": "tod-sunrise",
+      "entry_id": "tod-sunrise",
+      "category": "time-of-day",
+      "variant_label": "Sunrise",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-sunrise.webp",
+      "prompt": "Wide shot of a runner on an empty beach at sunrise, low warm light, long shadows stretching across the sand, sparkling rim light on the waves."
+    },
+    {
+      "id": "tod-morning",
+      "entry_id": "tod-morning",
+      "category": "time-of-day",
+      "variant_label": "Morning light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-morning.webp",
+      "prompt": "Tracking shot of a cyclist riding through a leafy neighbourhood in clear morning light, sun climbing above the rooftops."
+    },
+    {
+      "id": "tod-afternoon",
+      "entry_id": "tod-afternoon",
+      "category": "time-of-day",
+      "variant_label": "Afternoon light",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-afternoon.webp",
+      "prompt": "Medium shot of friends chatting on a park bench in warm afternoon sun sinking lower in the sky, dappled light through the leaves."
+    },
+    {
+      "id": "tod-sunset",
+      "entry_id": "tod-sunset",
+      "category": "time-of-day",
+      "variant_label": "Sunset",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-sunset.webp",
+      "prompt": "Wide shot of a sailboat gliding across a calm bay at sunset, deep orange sky, the sun on the horizon, silhouette of the mast."
+    },
+    {
+      "id": "tod-dusk",
+      "entry_id": "tod-dusk",
+      "category": "time-of-day",
+      "variant_label": "Dusk / twilight",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-dusk.webp",
+      "prompt": "Wide shot of a quiet village street at dusk, cool darkening sky, warm yellow windows lighting up one by one, a dog crossing the lane."
+    },
+    {
+      "id": "tod-overcast",
+      "entry_id": "tod-overcast",
+      "category": "time-of-day",
+      "variant_label": "Overcast day",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/tod-overcast.webp",
+      "prompt": "Medium shot of a widow standing at a graveside under a flat overcast sky, soft even diffused light, muted colours, faint barely visible shadows."
+    },
+    {
+      "id": "grade-teal-orange",
+      "entry_id": "grade-teal-orange",
+      "category": "grades",
+      "variant_label": "Teal and orange",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-teal-orange.webp",
+      "prompt": "Wide shot of a heist crew walking across a rooftop at dusk, teal and orange colour grade, warm skin tones against teal shadows and skyline."
+    },
+    {
+      "id": "grade-bleach-bypass",
+      "entry_id": "grade-bleach-bypass",
+      "category": "grades",
+      "variant_label": "Bleach bypass",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-bleach-bypass.webp",
+      "prompt": "Medium shot of soldiers crouching in a ruined building, bleach bypass look, desaturated colour, deep blacks, gritty contrast and grain."
+    },
+    {
+      "id": "grade-sepia",
+      "entry_id": "grade-sepia",
+      "category": "grades",
+      "variant_label": "Sepia",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-sepia.webp",
+      "prompt": "Wide shot of a family standing stiffly in front of a farmhouse, sepia-toned, warm brown monochrome like an antique photograph."
+    },
+    {
+      "id": "grade-cross-processed",
+      "entry_id": "grade-cross-processed",
+      "category": "grades",
+      "variant_label": "Cross-processed",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-cross-processed.webp",
+      "prompt": "Medium shot of a model on a rooftop at noon, cross-processed colour, shifted greens and magentas, punchy contrast, fashion editorial."
+    },
+    {
+      "id": "grade-noir-bw",
+      "entry_id": "grade-noir-bw",
+      "category": "grades",
+      "variant_label": "Black-and-white noir",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-noir-bw.webp",
+      "prompt": "Close-up of a detective lighting a cigarette in a dark office, high-contrast black and white, film noir shadows, a stripe of light across his eyes."
+    },
+    {
+      "id": "grade-saturated-technicolor",
+      "entry_id": "grade-saturated-technicolor",
+      "category": "grades",
+      "variant_label": "Vivid saturated colour",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-saturated-technicolor.webp",
+      "prompt": "Wide shot of a town square musical number, vivid highly saturated colours, bold reds and blues, classic Technicolor feel."
+    },
+    {
+      "id": "grade-desaturated",
+      "entry_id": "grade-desaturated",
+      "category": "grades",
+      "variant_label": "Desaturated muted palette",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-desaturated.webp",
+      "prompt": "Medium shot of a woman waiting at a train platform, muted desaturated palette, grey and faded colours, overcast sky."
+    },
+    {
+      "id": "grade-warm-golden",
+      "entry_id": "grade-warm-golden",
+      "category": "grades",
+      "variant_label": "Warm golden grade",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-warm-golden.webp",
+      "prompt": "Wide shot of kids chasing fireflies in a backyard, warm golden colour grade, amber highlights, nostalgic glow."
+    },
+    {
+      "id": "grade-cool-blue",
+      "entry_id": "grade-cool-blue",
+      "category": "grades",
+      "variant_label": "Cool blue grade",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-cool-blue.webp",
+      "prompt": "Wide shot of an astronaut alone in a corridor, cool blue colour grade, cold steel tones, one amber warning light."
+    },
+    {
+      "id": "grade-film-grain",
+      "entry_id": "grade-film-grain",
+      "category": "grades",
+      "variant_label": "Film grain texture",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-film-grain.webp",
+      "prompt": "Medium shot of a teenage couple on a bridge at night, visible 16mm film grain, organic texture, soft contrast."
+    },
+    {
+      "id": "grade-halation",
+      "entry_id": "grade-halation",
+      "category": "grades",
+      "variant_label": "Halation glow",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-halation.webp",
+      "prompt": "Close-up of fairy lights in a dark garden with a red halation glow around each bulb, soft and dreamy."
+    },
+    {
+      "id": "grade-faded-vintage",
+      "entry_id": "grade-faded-vintage",
+      "category": "grades",
+      "variant_label": "Faded vintage",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-faded-vintage.webp",
+      "prompt": "Wide shot of a road trip in a battered station wagon, faded vintage colour, lifted blacks, soft low contrast, sun-bleached."
+    },
+    {
+      "id": "grade-high-contrast",
+      "entry_id": "grade-high-contrast",
+      "category": "grades",
+      "variant_label": "High-contrast punchy",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/grade-high-contrast.webp",
+      "prompt": "Wide shot of a boxer entering the ring under bright arena lights, punchy high-contrast grade, deep blacks and bright highlights."
+    },
+    {
+      "id": "rule-of-thirds",
+      "entry_id": "rule-of-thirds",
+      "category": "composition",
+      "variant_label": "Rule of thirds",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/rule-of-thirds.webp",
+      "prompt": "Medium shot of a woman on a beach placed on the left third of the frame, the horizon on the lower third line, soft evening light."
+    },
+    {
+      "id": "leading-lines",
+      "entry_id": "leading-lines",
+      "category": "composition",
+      "variant_label": "Leading lines",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/leading-lines.webp",
+      "prompt": "Wide shot of a lone traveler on a railway line, converging tracks as leading lines pulling toward the figure, hazy dawn light."
+    },
+    {
+      "id": "symmetrical-center",
+      "entry_id": "symmetrical-center",
+      "category": "composition",
+      "variant_label": "Symmetrical centre framing",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/symmetrical-center.webp",
+      "prompt": "Perfectly symmetrical composition of a hotel lobby with a receptionist centred behind the desk, pastel colors, static camera."
+    },
+    {
+      "id": "negative-space",
+      "entry_id": "negative-space",
+      "category": "composition",
+      "variant_label": "Negative space",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/negative-space.webp",
+      "prompt": "A tiny figure in the lower right corner of the frame with vast empty negative space of pale grey fog above, static wide shot."
+    },
+    {
+      "id": "lead-room",
+      "entry_id": "lead-room",
+      "category": "composition",
+      "variant_label": "Lead room",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/lead-room.webp",
+      "prompt": "Side tracking shot of a runner with extra lead room in front of her, open road ahead, early morning light."
+    },
+    {
+      "id": "frame-within-frame",
+      "entry_id": "frame-within-frame",
+      "category": "composition",
+      "variant_label": "Frame within a frame",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/frame-within-frame.webp",
+      "prompt": "Medium shot of a man at a kitchen table seen through a doorway, the door frame forming a second frame, warm interior light."
+    },
+    {
+      "id": "depth-layers",
+      "entry_id": "depth-layers",
+      "category": "composition",
+      "variant_label": "Foreground, midground, background",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/depth-layers.webp",
+      "prompt": "Wide shot with out-of-focus reeds in the foreground, a fisherman in a boat in the midground, and misty mountains in the background, soft dawn light."
+    },
+    {
+      "id": "diagonal-composition",
+      "entry_id": "diagonal-composition",
+      "category": "composition",
+      "variant_label": "Diagonal composition",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/diagonal-composition.webp",
+      "prompt": "A staircase forming a strong diagonal from lower left to upper right, a runner climbing it, hard sunlight, static shot."
+    },
+    {
+      "id": "triangular-composition",
+      "entry_id": "triangular-composition",
+      "category": "composition",
+      "variant_label": "Triangle composition / rule of odds",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/triangular-composition.webp",
+      "prompt": "Three friends arranged in a triangle on a rooftop at dusk, the tallest at the apex, warm backlight, medium wide shot."
+    },
+    {
+      "id": "balance-satellite",
+      "entry_id": "balance-satellite",
+      "category": "composition",
+      "variant_label": "Balance with satellite elements",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/balance-satellite.webp",
+      "prompt": "A woman reading at the left of the frame, balanced by a small lit lamp on the right, warm interior light, medium shot."
+    },
+    {
+      "id": "golden-ratio",
+      "entry_id": "golden-ratio",
+      "category": "composition",
+      "variant_label": "Golden ratio framing",
+      "aspect_ratio": "16:9",
+      "target_file": "/assets/examples/golden-ratio.webp",
+      "prompt": "Landscape composition following the golden ratio, a lone tree at the spiral's centre, soft golden light."
+    }
+  ]
+}

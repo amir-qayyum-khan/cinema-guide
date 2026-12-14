@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { checkCatalogueDrift } from './check-catalogue-drift.mjs';
-import { loadSiteData } from '../src/catalogue.mjs';
+import { loadSiteData, validateMediaManifest } from '../src/catalogue.mjs';
 import { DEFAULT_SKILL_DIR, TECHNIQUE_CATEGORIES } from '../src/config.mjs';
 import { categoryUrl, techniqueUrl } from '../src/html.mjs';
 import { renderEmotionsPage } from '../src/pages/emotions.mjs';
@@ -111,6 +111,19 @@ export async function buildSite({
     overridesPath,
     minEntries,
   });
+
+  if (fs.existsSync(mediaManifestPath)) {
+    let mediaManifest;
+    try {
+      mediaManifest = JSON.parse(fs.readFileSync(mediaManifestPath, 'utf8'));
+    } catch (err) {
+      throw new Error(`Invalid media manifest JSON (${mediaManifestPath}): ${err.message}`);
+    }
+    const mediaValidation = validateMediaManifest(mediaManifest, siteData.byId, staticDir);
+    if (!mediaValidation.ok) {
+      throw new Error(`Invalid media manifest:\n${mediaValidation.errors.join('\n')}`);
+    }
+  }
 
   fs.rmSync(distDir, { recursive: true, force: true });
   fs.mkdirSync(distDir, { recursive: true });
