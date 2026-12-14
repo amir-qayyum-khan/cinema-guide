@@ -1,12 +1,10 @@
-import { describe, it } from 'node:test';
+import { describe, it, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { buildSite } from '../scripts/build.mjs';
 import { checkDistA11y } from '../scripts/check-a11y.mjs';
-
-const REAL_DIST = fileURLToPath(new URL('../dist', import.meta.url));
 
 const VALID_HTML =
   '<!DOCTYPE html><html lang="en">' +
@@ -34,6 +32,23 @@ function createFixtureDist({
 }
 
 describe('checkDistA11y', () => {
+  let builtDistDir;
+
+  before(async () => {
+    builtDistDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cinema-a11y-real-'));
+    await buildSite({
+      distDir: builtDistDir,
+      sourceSkillDir: path.join(builtDistDir, '__absent_skill__'),
+      strictSource: false,
+    });
+  });
+
+  after(() => {
+    if (builtDistDir) {
+      fs.rmSync(builtDistDir, { recursive: true, force: true });
+    }
+  });
+
   it('passes on a valid fixture dist directory', () => {
     const dir = createFixtureDist();
     try {
@@ -160,9 +175,8 @@ describe('checkDistA11y', () => {
     }
   });
 
-  it('passes across every file in the real built dist directory', () => {
-    assert.ok(fs.existsSync(REAL_DIST), 'Expected real dist/ directory to exist (run npm run build)');
-    const res = checkDistA11y(REAL_DIST);
+  it('passes across every file in a freshly built site directory', () => {
+    const res = checkDistA11y(builtDistDir);
     assert.equal(res.ok, true, `Unexpected a11y/security errors:\n${res.errors.join('\n')}`);
     assert.deepEqual(res.errors, []);
     assert.ok(res.stats.htmlFiles > 150);

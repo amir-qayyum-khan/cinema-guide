@@ -37,7 +37,7 @@ npm run build
 # Serve dist/ locally on http://127.0.0.1:4173
 npm run preview
 
-# Run all unit and integration tests (build dist/ first so link and a11y dist checks pass)
+# Run all unit and integration tests
 npm test
 
 # Crawl dist/ for broken internal links, fragment anchors, assets, and Pages root files

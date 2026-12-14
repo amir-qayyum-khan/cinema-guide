@@ -1,12 +1,10 @@
-import { describe, it } from 'node:test';
+import { describe, it, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { buildSite } from '../scripts/build.mjs';
 import { checkDistLinks } from '../scripts/check-links.mjs';
-
-const REAL_DIST = fileURLToPath(new URL('../dist', import.meta.url));
 
 function createFixtureDist({
   indexHtml = '<!DOCTYPE html><html lang="en"><head><link rel="stylesheet" href="/css/base.css"><link rel="icon" href="/assets/favicon.svg"></head><body><a href="/about/#sec-a">About</a><a href="#top">Top</a><main id="top"><img src="/assets/favicon.svg" alt="icon" width="32" height="32"></main><script type="module" src="/js/site.js"></script></body></html>',
@@ -36,6 +34,23 @@ function createFixtureDist({
 }
 
 describe('checkDistLinks', () => {
+  let builtDistDir;
+
+  before(async () => {
+    builtDistDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cinema-links-real-'));
+    await buildSite({
+      distDir: builtDistDir,
+      sourceSkillDir: path.join(builtDistDir, '__absent_skill__'),
+      strictSource: false,
+    });
+  });
+
+  after(() => {
+    if (builtDistDir) {
+      fs.rmSync(builtDistDir, { recursive: true, force: true });
+    }
+  });
+
   it('passes on a valid fixture dist directory', () => {
     const dir = createFixtureDist();
     try {
@@ -119,9 +134,8 @@ describe('checkDistLinks', () => {
     }
   });
 
-  it('passes on the real built dist directory with zero broken links', () => {
-    assert.ok(fs.existsSync(REAL_DIST), 'Expected real dist/ directory to exist (run npm run build)');
-    const res = checkDistLinks(REAL_DIST);
+  it('passes on a freshly built site directory with zero broken links', () => {
+    const res = checkDistLinks(builtDistDir);
     assert.equal(res.ok, true, `Unexpected link errors:\n${res.errors.join('\n')}`);
     assert.deepEqual(res.errors, []);
     assert.ok(res.stats.htmlFiles > 150);
