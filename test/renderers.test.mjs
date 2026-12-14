@@ -321,15 +321,53 @@ describe('renderHomePage', () => {
     assert.ok(html.includes('<title>Cinema for AI Creators — AI Video Cinematography &amp; Prompt Guide</title>'));
     const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
     assert.ok(ldMatches.some((m) => JSON.parse(m[1])['@type'] === 'WebSite'));
+    assert.equal(html.includes('class="badge badge-group"'), false);
+    assert.ok(html.includes('class="category-card category-card--featured"'));
+    assert.ok(html.includes('class="category-count"'));
+    assert.ok(html.includes('class="card-reg"'));
+
+    const noMediaHtml = renderHomePage({ ...fixtureSiteData, mediaByEntryId: new Map() });
+    assert.equal(noMediaHtml.includes('data-hero-plate'), false);
   });
 
-  it('computes live stats dynamically from the real pinned catalogue without hardcoded counts', () => {
+  it('computes live stats dynamically from the real pinned catalogue and renders hero comparison plate', () => {
     const realSiteData = loadSiteData();
     const html = renderHomePage(realSiteData);
     assert.match(html, /<span class="stat-value">177<\/span>\s*<span class="stat-label">Techniques/);
     assert.match(html, /<span class="stat-value">11<\/span>\s*<span class="stat-label">Categories/);
     assert.match(html, /<span class="stat-value">3<\/span>\s*<span class="stat-label">Tool guides/);
     assert.match(html, /<span class="stat-value">22<\/span>\s*<span class="stat-label">Conflict rules/);
+
+    assert.ok(html.includes('hero-inner--split'));
+    assert.ok(html.includes('data-hero-plate'));
+    assert.ok(html.includes('src="/assets/examples/eye-level-angle.webp"'));
+    assert.ok(html.includes('src="/assets/examples/low-angle.webp"'));
+    assert.match(html, /<img[^>]*eye-level-angle\.webp[^>]*width="1200"[^>]*height="676"/);
+    assert.match(html, /<img[^>]*low-angle\.webp[^>]*width="1200"[^>]*height="676"/);
+    assert.match(html, /<button[^>]*type="button"[^>]*data-plate-toggle[^>]*aria-pressed="false"/);
+    assert.ok(html.includes('TC 00:00:01:00'));
+  });
+
+  it('enforces darkroom default, cool neutral light paper, typography wrapping, and motion rules in CSS', () => {
+    const tokensCss = fs.readFileSync(new URL('../static/css/tokens.css', import.meta.url), 'utf8');
+    const baseCss = fs.readFileSync(new URL('../static/css/base.css', import.meta.url), 'utf8');
+    const componentsCss = fs.readFileSync(new URL('../static/css/components.css', import.meta.url), 'utf8');
+
+    assert.ok(tokensCss.includes('--bg-ground: #0e0f12;'));
+    assert.ok(tokensCss.includes('--bg-ground: #f4f5f7;'));
+    assert.equal(tokensCss.includes('#f7f4ee'), false);
+    assert.equal(tokensCss.includes('prefers-color-scheme: light'), false);
+
+    assert.ok(baseCss.includes('@view-transition'));
+    assert.ok(baseCss.includes('text-wrap: balance;'));
+    assert.ok(baseCss.includes('text-wrap: pretty;'));
+    assert.ok(baseCss.includes('scrollbar-width: thin;'));
+    assert.ok(baseCss.includes('accent-color: var(--accent-text);'));
+    assert.equal(baseCss.includes('0.01ms'), false);
+
+    assert.equal(/transition\s*:\s*all\b/i.test(componentsCss), false);
+    assert.equal(componentsCss.includes('prefers-color-scheme: light'), false);
+    assert.ok(componentsCss.includes('hero-plate-wipe'));
   });
 });
 

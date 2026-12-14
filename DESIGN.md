@@ -15,19 +15,19 @@ colors:
   dark-danger-text: "#EE7A70"
   dark-border: "#2B2F39"
   dark-border-strong: "#767B89"
-  light-ground: "#F7F4EE"
+  light-ground: "#F4F5F7"
   light-surface: "#FFFFFF"
-  light-elevated: "#EFECE4"
-  light-code: "#F1EDE4"
-  light-ink: "#171614"
-  light-ink-muted: "#56524B"
+  light-elevated: "#EAEDF1"
+  light-code: "#ECEFF3"
+  light-ink: "#14161A"
+  light-ink-muted: "#4E535E"
   light-accent: "#B46212"
   light-accent-text: "#9A510A"
   light-accent-hover: "#7F4207"
   light-technical: "#0F6B69"
   light-danger: "#B43429"
-  light-border: "#DCD6C9"
-  light-border-strong: "#767168"
+  light-border: "#D4D8E0"
+  light-border-strong: "#6C727F"
 typography:
   display:
     fontFamily: "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif"
@@ -127,7 +127,7 @@ components:
 
 This system treats cinematography instruction like a working production reference manual kept open beside a grading monitor or a video generation workspace. Creators read definitions, inspect 16:9 and 2.39:1 visual plates, and copy tool-specific prompts while keeping attention on optical behaviour, lighting direction, and prompt order.
 
-Darkroom charcoal is the default environment because video creators routinely work in dimmed studios alongside dark editing and generation timelines. A calibrated daylight-script paper theme supports bright-room reading and outdoor use via `[data-theme="light"]` and `prefers-color-scheme: light`. The aesthetic refuses generic SaaS card grids, decorative purple or neon gradients, glassmorphism blur cards, and tag-soup hype badges.
+Darkroom charcoal is the default environment because video creators routinely work in dimmed studios alongside dark editing and generation timelines. A calibrated cool-neutral Studio Paper theme is opt-in via the Theme toggle (`[data-theme="light"]`) rather than cream/beige or automatic `prefers-color-scheme` flipping. The aesthetic refuses generic SaaS card grids, decorative purple or neon gradients, glassmorphism blur cards, and tag-soup hype badges.
 
 **Key Characteristics:**
 - **Editorial typography contrast:** Measured serif display headings paired with neutral system-UI reading sans and tabular monospace for focal lengths, timecodes, word counts, and copyable prompts.
@@ -152,8 +152,8 @@ A restrained darkroom-and-paper palette led by tungsten amber, backed by monitor
 ### Neutral
 - **Darkroom Surfaces:** Deep Darkroom Charcoal (`#0E0F12`) page ground, Matte Box Slate (`#16181D`) primary cards and prompt panels, Viewfinder Panel (`#1F2229`) elevated controls and callouts, Dark Code (`#121419`) `<pre>` prompt blocks.
 - **Darkroom Ink & Rules:** Archival Script Paper (`#F2EFE9`) primary text, Warm Silver Gray (`#A6A29A`) captions and metadata, Hairline Frame Rule (`#2B2F39`) structural dividers, Control Border (`#767B89`) interactive input/button outlines.
-- **Daylight Surfaces:** Daylight Script Paper (`#F7F4EE`) page ground, Call Sheet White (`#FFFFFF`) cards and panels, Script Margin (`#EFECE4`) elevated controls, Light Code (`#F1EDE4`) `<pre>` prompt blocks.
-- **Daylight Ink & Rules:** Carbon Ink (`#171614`) primary text, Graphite Secondary (`#56524B`) captions and metadata, Paper Rule (`#DCD6C9`) structural dividers, Control Border (`#767168`) interactive input/button outlines.
+- **Daylight Surfaces (Cool Studio Paper):** Studio Paper (`#F4F5F7`) page ground, Call Sheet White (`#FFFFFF`) cards and panels, Slate Margin (`#EAEDF1`) elevated controls, Light Code (`#ECEFF3`) `<pre>` prompt blocks.
+- **Daylight Ink & Rules:** Carbon Ink (`#14161A`) primary text, Cool Slate (`#4E535E`) captions and metadata, Paper Rule (`#D4D8E0`) structural dividers, Control Border (`#6C727F`) interactive input/button outlines.
 
 ### Named Rules
 **The Tungsten Restraint Rule.** Tungsten amber marks active intent—primary actions, active tool tabs, focus outlines, and registration corners. Never wash whole backgrounds in amber or mix decorative multi-hue gradients.
@@ -185,25 +185,25 @@ A restrained darkroom-and-paper palette led by tungsten amber, backed by monitor
 | `#E8A44C` | `#332C24` | 6.45:1 | AA | Dark amber text on 14% amber tint |
 | `#5BC0BE` | `#203034` | 6.34:1 | AA | Dark cyan text on 14% cyan tint |
 | `#EE7A70` | `#322124` | 5.55:1 | AA | Dark danger text on 14% crimson tint |
-| `#171614` | `#F7F4EE` | 16.47:1 | AAA | Light primary text on ground |
-| `#171614` | `#FFFFFF` | 18.08:1 | AAA | Light primary text on surface |
-| `#171614` | `#EFECE4` | 15.32:1 | AAA | Light primary text on elevated |
-| `#56524B` | `#F7F4EE` | 7.07:1 | AAA | Light muted text on ground |
-| `#56524B` | `#FFFFFF` | 7.77:1 | AAA | Light muted text on surface |
-| `#56524B` | `#EFECE4` | 6.58:1 | AA | Light muted text on elevated |
+| `#14161A` | `#F4F5F7` | 16.60:1 | AAA | Light primary text on ground |
+| `#14161A` | `#FFFFFF` | 18.11:1 | AAA | Light primary text on surface |
+| `#14161A` | `#EAEDF1` | 15.42:1 | AAA | Light primary text on elevated |
+| `#4E535E` | `#F4F5F7` | 7.07:1 | AAA | Light muted text on ground |
+| `#4E535E` | `#FFFFFF` | 7.71:1 | AAA | Light muted text on surface |
+| `#4E535E` | `#EAEDF1` | 6.57:1 | AA | Light muted text on elevated |
 | `#B46212` | `#FFFFFF` | 4.47:1 | AA Large / UI | Light amber borders & large display |
-| `#B46212` | `#F7F4EE` | 4.07:1 | AA Large / UI | Light amber focus ring & borders |
+| `#B46212` | `#F4F5F7` | 4.10:1 | AA Large / UI | Light amber focus ring & borders |
 | `#9A510A` | `#FFFFFF` | 5.91:1 | AA | Light amber links & small labels |
-| `#9A510A` | `#F7F4EE` | 5.38:1 | AA | Light amber text on ground |
-| `#9A510A` | `#EFECE4` | 5.00:1 | AA | Light amber text on elevated |
+| `#9A510A` | `#F4F5F7` | 5.41:1 | AA | Light amber text on ground |
+| `#9A510A` | `#EAEDF1` | 5.03:1 | AA | Light amber text on elevated |
 | `#FFFFFF` | `#9A510A` | 5.91:1 | AA | Light button ink on deep amber |
 | `#0F6B69` | `#FFFFFF` | 6.31:1 | AA | Light cyan text on surface |
-| `#0F6B69` | `#F7F4EE` | 5.75:1 | AA | Light cyan text on ground |
-| `#0F6B69` | `#EFECE4` | 5.35:1 | AA | Light cyan text on elevated |
+| `#0F6B69` | `#F4F5F7` | 5.79:1 | AA | Light cyan text on ground |
+| `#0F6B69` | `#EAEDF1` | 5.37:1 | AA | Light cyan text on elevated |
 | `#B43429` | `#FFFFFF` | 6.06:1 | AA | Light crimson text on surface |
-| `#B43429` | `#F7F4EE` | 5.52:1 | AA | Light crimson text on ground |
-| `#B43429` | `#EFECE4` | 5.14:1 | AA | Light crimson text on elevated |
-| `#767168` | `#EFECE4` | 4.11:1 | AA UI | Light control border on elevated |
+| `#B43429` | `#F4F5F7` | 5.56:1 | AA | Light crimson text on ground |
+| `#B43429` | `#EAEDF1` | 5.16:1 | AA | Light crimson text on elevated |
+| `#6C727F` | `#EAEDF1` | 4.11:1 | AA UI | Light control border on elevated |
 | `#9A510A` | `#F8EFE7` | 5.20:1 | AA | Light amber text on 10% amber tint |
 | `#0F6B69` | `#E7F0F0` | 5.45:1 | AA | Light cyan text on 10% cyan tint |
 | `#B43429` | `#F8EBEA` | 5.21:1 | AA | Light danger text on 10% crimson tint |
@@ -286,11 +286,29 @@ Mechanical precision mirrors physical cinema hardware: crisp corners, full-perim
 - **Sticky A–Z Glossary Jump Bar:** Positioned directly below the sticky header (`top: var(--header-height)`), snapping horizontally on mobile with disabled styling for empty letters.
 - **Browser Surfaces:** Custom `::selection` highlight in tungsten amber tint, matching `caret-color`, `scrollbar-color`, `2px solid var(--focus-ring)` focus outlines (`3px` offset), and clean `text-underline-offset: 0.2em` link underlines.
 
+## Motion
+
+Motion stays disciplined around a single authored focal moment on the home hero backed by crisp, exact-property micro-interactions.
+
+### Focal Moment: Home Hero Viewfinder Reveal
+- **Clip-path wipe:** On load, the hero comparison plate wipes from the default frame (`eye-level-angle`) to the directed frame (`low-angle`) using `clip-path: inset(...)` over `700ms cubic-bezier(0.16, 1, 0.3, 1)` (`--duration-reveal` / `--ease-reveal`).
+- **Progressive enhancement & zero JS dependency:** The final directed frame renders visible by default in pure CSS so JavaScript failure or delay never hides content.
+- **Registration & timecode HUD:** Viewfinder corner ticks and the timecode/frame-state badge settle subtly during the reveal. The interactive `Compare default` toggle (`[data-plate-toggle]`) applies `will-change: clip-path, opacity` only while animating (`[data-plate-animating="true"]`) and clears it on `transitionend`.
+
+### Supporting Micro-Interactions & View Transitions
+- **Exact-property feedback (`150–250ms`):** Buttons compress on `:active` (`140ms`), copy buttons crossfade icons and tint to monitor slate cyan, nav links and tool tabs respond over `180–200ms`, and the mobile `<details>` drawer settles smoothly on open.
+- **Child-only card hover:** Category and technique cards never move their outer hit box on hover; only child registration corners (`.card-reg`) or wrapped thumbnails (`.card-thumb`) respond inside `@media (hover: hover) and (pointer: fine)`.
+- **Zero-lag paths:** Keyboard-triggered tab switches and live filter list updates (`[data-filter-item]`) run with zero animation or transition.
+- **Cross-page navigation:** `@view-transition { navigation: auto; }` provides a `160ms ease-out` root crossfade in supporting browsers and degrades silently elsewhere.
+
+### Reduced Motion Policy
+- Inside `@media (prefers-reduced-motion: reduce)`, spatial movement is removed (`clip-path` wipe becomes a `180ms` opacity crossfade, registration corner scales and `:active` press transforms become `none`, drawer open and cross-page view transitions drop spatial motion), while color, border, and opacity state feedback stay intact—never use a global `0.01ms` kill.
+
 ## Do's and Don'ts
 
 ### Do:
 - **Do** wrap every `:hover` rule inside `@media (hover: hover) and (pointer: fine)` so touch taps never leave sticky hover states.
-- **Do** disable transforms and transitions inside `@media (prefers-reduced-motion: reduce)`, including `:active { transform: none; }`.
+- **Do** remove spatial movement (`transform: none`, `clip-path` wipes replaced by opacity fades) inside `@media (prefers-reduced-motion: reduce)` while preserving color and opacity feedback, without a global `0.01ms` kill.
 - **Do** preserve `user-select: text` on all prompt blocks, definitions, and tables so creators can highlight and copy freely.
 - **Do** enforce `min-height: 44px` and `touch-action: manipulation` on every button, tab, link chip, and `<summary>` control.
 - **Do** keep `font-size: max(1rem, 16px)` on all inputs to prevent iOS Safari focus zoom without disabling pinch-to-zoom.

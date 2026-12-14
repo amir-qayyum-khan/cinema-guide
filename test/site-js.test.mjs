@@ -515,4 +515,59 @@ describe('static/js/site.js behaviours', () => {
     assert.equal(themeBtn.getAttribute('aria-pressed'), 'true');
     assert.equal(themeBtn.getAttribute('aria-label'), 'Light theme');
   });
+
+  it('defaults to dark theme even under OS light preference and toggles hero comparison plate', async () => {
+    const h = createHarness();
+    h.windowObj.matchMedia = () => ({ matches: true });
+
+    const themeBtn = h.doc.createElement('button');
+    themeBtn.setAttribute('type', 'button');
+    themeBtn.setAttribute('data-theme-toggle', '');
+    themeBtn.setAttribute('aria-pressed', 'false');
+
+    const plate = h.doc.createElement('figure');
+    plate.setAttribute('data-hero-plate', '');
+    const imgAfter = h.doc.createElement('img');
+    imgAfter.setAttribute('class', 'hero-plate-img hero-plate-img--after');
+    const hud = h.doc.createElement('span');
+    hud.setAttribute('data-plate-hud', '');
+    hud.textContent = 'Directed · Low angle';
+    const plateBtn = h.doc.createElement('button');
+    plateBtn.setAttribute('type', 'button');
+    plateBtn.setAttribute('data-plate-toggle', '');
+    plateBtn.setAttribute('aria-pressed', 'false');
+    plateBtn.textContent = 'Compare default';
+
+    plate.appendChild(imgAfter);
+    plate.appendChild(hud);
+    plate.appendChild(plateBtn);
+    h.doc.body.appendChild(themeBtn);
+    h.doc.body.appendChild(plate);
+
+    h.runScript();
+
+    // Dark theme stays default even when matchMedia prefers light
+    assert.equal(themeBtn.getAttribute('aria-pressed'), 'false');
+    await h.dispatchDoc('click', { target: themeBtn });
+    assert.equal(h.doc.documentElement.dataset.theme, 'light');
+    assert.equal(themeBtn.getAttribute('aria-pressed'), 'true');
+
+    // Toggle hero plate to default ("before") frame and verify cleanup on transitionend
+    await h.dispatchDoc('click', { target: plateBtn });
+    assert.equal(plate.dataset.plateState, 'before');
+    assert.equal(plate.dataset.plateAnimating, 'true');
+    assert.equal(plateBtn.getAttribute('aria-pressed'), 'true');
+    assert.equal(plateBtn.textContent, 'Show directed');
+    assert.equal(hud.textContent, 'Default · Eye level');
+
+    imgAfter.dispatchEvent({ type: 'transitionend' });
+    assert.equal(plate.dataset.plateAnimating, undefined);
+
+    // Toggle back to directed ("after") frame
+    await h.dispatchDoc('click', { target: plateBtn });
+    assert.equal(plate.dataset.plateState, 'after');
+    assert.equal(plateBtn.getAttribute('aria-pressed'), 'false');
+    assert.equal(plateBtn.textContent, 'Compare default');
+    assert.equal(hud.textContent, 'Directed · Low angle');
+  });
 });
