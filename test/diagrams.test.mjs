@@ -153,6 +153,37 @@ describe('renderEntryDiagram', () => {
     assert.ok(atmSvg.includes('&lt;1&gt;'));
   });
 
+  it('aims overhead/POV cameras along sightline and avoids badge/crop overlaps', () => {
+    for (const id of ['birds-eye-view', 'overhead-top-down']) {
+      const svg = renderEntryDiagram(realData.byId.get(id));
+      assert.match(svg, /<g transform="rotate\(90 /);
+      const fovMatch = /<path d="M(\d+) (\d+) L(\d+) (\d+) L(\d+) (\d+) Z"/.exec(svg);
+      assert.ok(fovMatch, `${id}: missing FOV path`);
+      const camY = Number(fovMatch[2]);
+      assert.ok(Number(fovMatch[4]) > camY && Number(fovMatch[6]) > camY, `${id}: FOV must point downward`);
+    }
+
+    const povSvg = renderEntryDiagram(realData.byId.get('pov-shot'));
+    assert.match(povSvg, /<g transform="rotate\(180 /);
+    const povFov = /<path d="M(\d+) (\d+) L(\d+) (\d+) L(\d+) (\d+) Z"/.exec(povSvg);
+    assert.ok(povFov, 'pov-shot: missing FOV path');
+    const povCamX = Number(povFov[1]);
+    assert.ok(Number(povFov[3]) < povCamX && Number(povFov[5]) < povCamX, 'pov-shot: FOV must point leftward');
+
+    const highAngleSvg = renderEntryDiagram(realData.byId.get('high-angle'));
+    assert.match(highAngleSvg, /<rect x="440" y="28" width="166" height="24"/);
+
+    for (const id of ['close-up', 'medium-close-up', 'full-shot']) {
+      const svg = renderEntryDiagram(realData.byId.get(id));
+      const cropMatch = /<rect x="\d+" y="(\d+)" width="\d+" height="\d+" fill="none"/.exec(svg);
+      const tagMatch = /<rect x="\d+" y="(\d+)" width="210" height="20"/.exec(svg);
+      assert.ok(cropMatch && tagMatch, `${id}: missing crop or tag rect`);
+      const cropY = Number(cropMatch[1]);
+      const tagY = Number(tagMatch[1]);
+      assert.ok(tagY + 20 <= cropY, `${id}: tag box (${tagY}..${tagY + 20}) overlaps crop box (${cropY})`);
+    }
+  });
+
   it('renders valid accessible SVGs across every entry in all 7 supported real catalogue categories', () => {
     for (const cat of DIAGRAM_CATEGORIES) {
       const entries = realData.categories.get(cat) || [];

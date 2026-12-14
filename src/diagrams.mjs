@@ -49,20 +49,20 @@ function renderHumanSilhouette(cx, baseY, scale = 1, opacity = 0.72) {
 }
 
 function getShotCropSpec(id) {
-  if (/extreme-close-up/.test(id)) return { x: 256, y: 66, w: 128, h: 72, tag: 'ECU · Eyes / Detail', scale: 1.32, cy: 295 };
-  if (/close-up/.test(id) && !/medium/.test(id)) return { x: 224, y: 54, w: 192, h: 108, tag: 'CU · Head & Shoulders', scale: 1.25, cy: 295 };
-  if (/medium-close-up/.test(id)) return { x: 204, y: 56, w: 232, h: 130, tag: 'MCU · Chest Up', scale: 1.18, cy: 295 };
-  if (/cowboy/.test(id)) return { x: 184, y: 62, w: 272, h: 153, tag: 'COWBOY · Mid-Thigh Up', scale: 1.05, cy: 295 };
-  if (/medium-wide/.test(id)) return { x: 168, y: 60, w: 304, h: 171, tag: 'MWS · Knees Up', scale: 1.02, cy: 295 };
-  if (/medium-shot/.test(id)) return { x: 192, y: 60, w: 256, h: 144, tag: 'MS · Waist Up', scale: 1.1, cy: 295 };
-  if (/full-shot/.test(id)) return { x: 160, y: 56, w: 320, h: 180, tag: 'FS · Head to Toe', scale: 0.92, cy: 280 };
-  if (/extreme-wide|establishing/.test(id)) return { x: 80, y: 74, w: 480, h: 220, tag: 'EWS · Vast Environment', scale: 0.48, cy: 278 };
-  if (/wide-shot/.test(id)) return { x: 112, y: 68, w: 416, h: 214, tag: 'WS · Full Figure + Space', scale: 0.72, cy: 278 };
+  if (/extreme-close-up/.test(id)) return { x: 256, y: 80, w: 128, h: 72, tag: 'ECU · Eyes / Detail', scale: 1.24, cy: 295 };
+  if (/close-up/.test(id) && !/medium/.test(id)) return { x: 224, y: 78, w: 192, h: 108, tag: 'CU · Head & Shoulders', scale: 1.15, cy: 295 };
+  if (/medium-close-up/.test(id)) return { x: 204, y: 78, w: 232, h: 130, tag: 'MCU · Chest Up', scale: 1.12, cy: 295 };
+  if (/cowboy/.test(id)) return { x: 184, y: 78, w: 272, h: 153, tag: 'COWBOY · Mid-Thigh Up', scale: 1.05, cy: 295 };
+  if (/medium-wide/.test(id)) return { x: 168, y: 78, w: 304, h: 171, tag: 'MWS · Knees Up', scale: 1.02, cy: 295 };
+  if (/medium-shot/.test(id)) return { x: 192, y: 78, w: 256, h: 144, tag: 'MS · Waist Up', scale: 1.1, cy: 295 };
+  if (/full-shot/.test(id)) return { x: 160, y: 78, w: 320, h: 180, tag: 'FS · Head to Toe', scale: 0.92, cy: 288 };
+  if (/extreme-wide|establishing/.test(id)) return { x: 80, y: 78, w: 480, h: 214, tag: 'EWS · Vast Environment', scale: 0.48, cy: 282 };
+  if (/wide-shot/.test(id)) return { x: 112, y: 78, w: 416, h: 210, tag: 'WS · Full Figure + Space', scale: 0.72, cy: 282 };
   if (/insert/.test(id)) return { x: 246, y: 120, w: 148, h: 84, tag: 'INSERT · Isolated Object', scale: 1.1, cy: 295 };
   if (/two-shot|three-shot|over-the-shoulder/.test(id)) {
-    return { x: 140, y: 66, w: 360, h: 202, tag: id.replace(/-/g, ' ').toUpperCase(), scale: 0.95, cy: 285 };
+    return { x: 140, y: 78, w: 360, h: 202, tag: id.replace(/-/g, ' ').toUpperCase(), scale: 0.95, cy: 288 };
   }
-  return { x: 184, y: 62, w: 272, h: 153, tag: 'FRAME CROP', scale: 1.05, cy: 290 };
+  return { x: 184, y: 78, w: 272, h: 153, tag: 'FRAME CROP', scale: 1.05, cy: 290 };
 }
 
 function renderShotSizeDiagram(entry) {
@@ -108,9 +108,9 @@ function getAngleSpec(id) {
   if (/low-angle/.test(id)) return { camX: 138, camY: 262, label: '+28° upward', note: 'Below eye line looking up' };
   if (/shoulder-level/.test(id)) return { camX: 128, camY: 162, label: 'Shoulder height', note: 'Slightly below eye line' };
   if (/high-angle/.test(id)) return { camX: 142, camY: 88, label: '-30° downward', note: 'Above eye line looking down' };
-  if (/birds-eye|overhead/.test(id)) return { camX: 448, camY: 58, label: '-90° overhead', note: 'Directly above subject looking straight down' };
+  if (/birds-eye|overhead/.test(id)) return { camX: 450, camY: 82, targetX: 450, targetY: 220, label: '-90° overhead', note: 'Directly above subject looking straight down' };
   if (/dutch/.test(id)) return { camX: 132, camY: 150, tilt: 20, label: '20° horizon roll', note: 'Rolled horizon axis relative to subject' };
-  if (/pov/.test(id)) return { camX: 446, camY: 146, label: '1st-person eye', note: 'Camera occupies character viewpoint' };
+  if (/pov/.test(id)) return { camX: 438, camY: 146, targetX: 150, targetY: 146, label: '1st-person eye', note: 'Camera occupies character viewpoint' };
   return { camX: 128, camY: 146, label: '0° eye-level', note: 'Neutral camera height aligned to eye line' };
 }
 
@@ -118,21 +118,39 @@ function renderAngleDiagram(entry) {
   const spec = getAngleSpec(entry.id);
   const subjX = 450;
   const eyeY = 146;
-  const camRotate = spec.tilt ? ` transform="rotate(${spec.tilt} ${spec.camX} ${spec.camY})"` : '';
+  const targetX = spec.targetX ?? subjX;
+  const targetY = spec.targetY ?? eyeY;
+  const dx = targetX - spec.camX;
+  const dy = targetY - spec.camY;
+  const dist = Math.hypot(dx, dy) || 1;
+  const ux = dx / dist;
+  const uy = dy / dist;
+  const px = -uy;
+  const py = ux;
+  const aimDeg = spec.tilt ?? Math.round((Math.atan2(dy, dx) * 180) / Math.PI);
+  const camRotate = aimDeg !== 0 ? ` transform="rotate(${aimDeg} ${spec.camX} ${spec.camY})"` : '';
+  const fovDist = Math.max(40, dist - 28);
+  const fovHalf = 34;
+  const fx = spec.camX + ux * fovDist;
+  const fy = spec.camY + uy * fovDist;
+  const f1x = Math.round(fx + px * fovHalf);
+  const f1y = Math.round(fy + py * fovHalf);
+  const f2x = Math.round(fx - px * fovHalf);
+  const f2y = Math.round(fy - py * fovHalf);
 
   const body =
     `<line x1="64" y1="296" x2="576" y2="296" stroke="${C.border}" stroke-width="1.5"/>` +
     `<line x1="90" y1="${eyeY}" x2="${subjX}" y2="${eyeY}" stroke="${C.grid}" stroke-dasharray="5 5" stroke-width="1.5"/>` +
     `<text x="90" y="${eyeY - 8}" fill="${C.muted}" font-family="ui-monospace, monospace" font-size="11">EYE LINE</text>` +
     renderHumanSilhouette(subjX, 296, 0.92, 0.85) +
-    `<line x1="${spec.camX}" y1="${spec.camY}" x2="${subjX}" y2="${eyeY}" stroke="${C.accent}" stroke-width="2.5"/>` +
-    `<path d="M${spec.camX} ${spec.camY} L${subjX - 30} ${eyeY - 34} L${subjX - 30} ${eyeY + 34} Z" fill="${C.accent}" fill-opacity="0.1"/>` +
+    `<line x1="${spec.camX}" y1="${spec.camY}" x2="${targetX}" y2="${targetY}" stroke="${C.accent}" stroke-width="2.5"/>` +
+    `<path d="M${spec.camX} ${spec.camY} L${f1x} ${f1y} L${f2x} ${f2y} Z" fill="${C.accent}" fill-opacity="0.1"/>` +
     `<g${camRotate}>` +
     `<rect x="${spec.camX - 22}" y="${spec.camY - 14}" width="36" height="28" rx="4" fill="${C.surface}" stroke="${C.tech}" stroke-width="2"/>` +
     `<polygon points="${spec.camX + 14},${spec.camY - 8} ${spec.camX + 26},${spec.camY - 13} ${spec.camX + 26},${spec.camY + 13} ${spec.camX + 14},${spec.camY + 8}" fill="${C.tech}"/>` +
     `</g>` +
-    `<rect x="44" y="64" width="150" height="24" rx="4" fill="${C.surface}" stroke="${C.accent}" stroke-width="1"/>` +
-    `<text x="54" y="80" fill="${C.accent}" font-family="ui-monospace, monospace" font-size="12" font-weight="600">${escapeHtml(spec.label)}</text>` +
+    `<rect x="440" y="28" width="166" height="24" rx="4" fill="${C.surface}" stroke="${C.accent}" stroke-width="1"/>` +
+    `<text x="450" y="44" fill="${C.accent}" font-family="ui-monospace, monospace" font-size="12" font-weight="600">${escapeHtml(spec.label)}</text>` +
     `<text x="34" y="330" fill="${C.muted}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">${escapeHtml(spec.note)}</text>`;
 
   return wrapSvg({
