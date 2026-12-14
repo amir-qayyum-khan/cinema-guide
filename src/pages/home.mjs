@@ -1,4 +1,4 @@
-import { SKILL_REPO_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
+import { SITE_TITLE, SITE_URL, SKILL_REPO_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { categoryUrl, escapeAttr, escapeHtml, toolUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
 
@@ -117,12 +117,29 @@ export function renderHomePage(siteData) {
     '</div>' +
     '</section>';
 
+  const homeDescription =
+    'Editorial cinematography reference for AI video creators covering shot sizes, angles, movements, lenses, lighting, weather intensity, and per-tool prompt guides.';
+
   return renderPage({
     title: '',
-    description:
-      'Editorial cinematography reference for AI video creators covering shot sizes, angles, movements, lenses, lighting, weather intensity, and per-tool prompt guides.',
+    rawTitle: `${SITE_TITLE} — AI Video Cinematography & Prompt Guide`,
+    description: homeDescription,
     canonicalPath: '/',
     activeNav: 'home',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: SITE_TITLE,
+        url: `${SITE_URL}/`,
+        description: homeDescription,
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${SITE_URL}/techniques/?q={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      },
+    ],
     bodyHtml,
     siteData,
   });

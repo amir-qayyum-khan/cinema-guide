@@ -1,4 +1,4 @@
-import { TECHNIQUE_CATEGORIES } from '../config.mjs';
+import { SITE_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { renderEntryDiagram } from '../diagrams.mjs';
 import { categoryUrl, escapeAttr, escapeHtml, formatIsoDate, techniqueUrl, toolUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
@@ -345,11 +345,43 @@ export function renderTechniquePage(entry, siteData) {
     renderCategoryPager(entry, siteData) +
     '</div>';
 
-  return renderPage({
-    title: `${entry.name} (${categoryTitle})`,
+  const canonicalPath = techniqueUrl(entry);
+  const canonicalUrl = `${SITE_URL}${canonicalPath}`;
+  const ogImage = mediaItems[0]?.file || '';
+  const imageUrl = ogImage ? `${SITE_URL}${ogImage}` : `${SITE_URL}/assets/og-default.png`;
+  const isoVerified = latestVerifiedOn(entry.sources);
+  const seoTitle = `${entry.name}: AI Video Prompt Guide (${categoryTitle})`;
+
+  const techArticleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: seoTitle,
     description: entry.definition,
-    canonicalPath: techniqueUrl(entry),
+    url: canonicalUrl,
+    image: imageUrl,
+    articleSection: categoryTitle,
+  };
+  if (isoVerified) {
+    techArticleSchema.dateModified = isoVerified;
+  }
+
+  const definedTermSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: entry.name,
+    description: entry.definition,
+    url: canonicalUrl,
+    inDefinedTermSet: `${SITE_URL}/glossary/`,
+  };
+
+  return renderPage({
+    title: seoTitle,
+    description: entry.definition,
+    canonicalPath,
     activeNav: 'techniques',
+    ogType: 'article',
+    ogImage,
+    jsonLd: [definedTermSchema, techArticleSchema],
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Techniques', href: '/techniques/' },

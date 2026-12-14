@@ -30,6 +30,7 @@ import { renderNotFoundPage } from '../src/pages/not-found.mjs';
 import {
   buildSearchIndex,
   renderCname,
+  renderLlmsTxt,
   renderNojekyll,
   renderRobotsTxt,
   renderSearchIndexJson,
@@ -116,7 +117,25 @@ describe('renderPage layout shell', () => {
     assert.ok(html.includes('<meta property="og:title" content="Lighting Techniques — Cinema for AI Creators">'));
     assert.ok(html.includes('<meta property="og:description" content="Guide to key, fill, and motivated light setups.">'));
     assert.ok(html.includes('<meta property="og:type" content="website">'));
+    assert.ok(html.includes('<meta property="og:site_name" content="Cinema for AI Creators">'));
+    assert.ok(html.includes('<meta property="og:image" content="https://cinema.swiftwf.com/assets/og-default.png">'));
+    assert.ok(html.includes('<meta name="twitter:card" content="summary_large_image">'));
+    assert.ok(html.includes('<meta name="twitter:title" content="Lighting Techniques — Cinema for AI Creators">'));
+    assert.ok(html.includes('<meta name="twitter:description" content="Guide to key, fill, and motivated light setups.">'));
+    assert.ok(html.includes('<meta name="twitter:image" content="https://cinema.swiftwf.com/assets/og-default.png">'));
+    assert.ok(html.includes('<meta name="theme-color" content="#0E0F12">'));
     assert.ok(html.includes('<link rel="icon" href="/assets/favicon.svg"'));
+    assert.ok(html.includes('<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">'));
+    assert.ok(html.includes('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180">'));
+    assert.ok(html.includes('<link rel="manifest" href="/manifest.webmanifest">'));
+
+    const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    assert.equal(ldMatches.length, 1);
+    const breadcrumbLd = JSON.parse(ldMatches[0][1]);
+    assert.equal(breadcrumbLd['@type'], 'BreadcrumbList');
+    assert.equal(breadcrumbLd.itemListElement.length, 3);
+    assert.equal(breadcrumbLd.itemListElement[0].item, 'https://cinema.swiftwf.com/');
+    assert.equal(breadcrumbLd.itemListElement[2].item, 'https://cinema.swiftwf.com/techniques/lighting/');
     const themeScriptIdx = html.indexOf("localStorage.getItem('cinema-theme')");
     const tokensCssIdx = html.indexOf('href="/css/tokens.css"');
     assert.ok(themeScriptIdx !== -1 && tokensCssIdx !== -1 && themeScriptIdx < tokensCssIdx);
@@ -227,6 +246,30 @@ describe('renderPage layout shell', () => {
     assert.equal(/gtag|analytics|plausible|posthog|mixpanel/i.test(html), false);
     assert.equal(/api[_-]?key|sk-[a-z0-9]{10,}/i.test(html), false);
   });
+
+  it('supports ogImage, ogType, rawTitle, and safe JSON-LD escaping', () => {
+    const html = renderPage({
+      title: 'Ignored',
+      rawTitle: 'Custom Full Title',
+      description: 'Custom desc',
+      canonicalPath: '/techniques/lighting/light-three-point/',
+      ogType: 'article',
+      ogImage: '/assets/examples/light-hard.webp',
+      jsonLd: [{ '@context': 'https://schema.org', '@type': 'TechArticle', headline: '</script><script>xss' }],
+      bodyHtml: '<div class="container"><h1>Custom</h1></div>',
+      siteData: fixtureSiteData,
+    });
+
+    assert.ok(html.includes('<title>Custom Full Title</title>'));
+    assert.ok(html.includes('<meta property="og:type" content="article">'));
+    assert.ok(html.includes('<meta property="og:image" content="https://cinema.swiftwf.com/assets/examples/light-hard.webp">'));
+    assert.ok(html.includes('<meta name="twitter:image" content="https://cinema.swiftwf.com/assets/examples/light-hard.webp">'));
+    assert.equal(html.includes('</script><script>xss'), false);
+    assert.ok(html.includes('\\u003c/script>'));
+    const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    assert.equal(ldMatches.length, 1);
+    assert.equal(JSON.parse(ldMatches[0][1]).headline, '</script><script>xss');
+  });
 });
 
 describe('renderHomePage', () => {
@@ -275,6 +318,9 @@ describe('renderHomePage', () => {
     }
     assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
     assert.ok(html.includes('/cinema'));
+    assert.ok(html.includes('<title>Cinema for AI Creators — AI Video Cinematography &amp; Prompt Guide</title>'));
+    const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    assert.ok(ldMatches.some((m) => JSON.parse(m[1])['@type'] === 'WebSite'));
   });
 
   it('computes live stats dynamically from the real pinned catalogue without hardcoded counts', () => {
@@ -296,6 +342,9 @@ describe('renderTechniquesMasterIndex and renderCategoryPage', () => {
     assert.ok(html.includes('data-filter-input'));
     assert.ok(html.includes('data-filter-count'));
     assert.ok(html.includes('data-filter-empty'));
+    assert.ok(html.includes('copyable AI video prompts for Kling, Flow (Veo), and Runway'));
+    const masterLd = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    assert.ok(masterLd.some((item) => item['@type'] === 'CollectionPage'));
     assert.match(html, /<button[^>]*type="button"[^>]*data-filter-chip="all"[^>]*aria-pressed="true"/);
     assert.match(html, /<button[^>]*type="button"[^>]*data-filter-clear[^>]*>/);
 
@@ -466,6 +515,13 @@ describe('renderTechniquePage', () => {
     for (const btn of buttons) {
       assert.match(btn, /type="button"/, `Button missing type="button": ${btn}`);
     }
+
+    assert.ok(html.includes(`<title>${rainEntry.name}: AI Video Prompt Guide (Atmosphere &amp; Weather) — Cinema for AI Creators</title>`));
+    assert.ok(html.includes('<meta property="og:type" content="article">'));
+    assert.ok(html.includes('<meta property="og:image" content="https://cinema.swiftwf.com/assets/examples/atm-rain-drizzle.webp">'));
+    const techLd = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    assert.ok(techLd.some((item) => item['@type'] === 'DefinedTerm'));
+    assert.ok(techLd.some((item) => item['@type'] === 'TechArticle'));
   });
 
   it('omits intensity and conflicts when absent, handles empty mistakes fallback, and renders category prev/next pager', () => {
@@ -650,6 +706,8 @@ describe('renderMultiShotPage, renderGlossaryPage, renderSkillPage, and renderNo
 
     assert.ok(html.includes('data-filter-input'));
     assert.ok(html.includes('class="glossary-jump"'));
+    const glossaryLd = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    assert.ok(glossaryLd.some((item) => item['@type'] === 'DefinedTermSet'));
 
     // Every jump anchor must resolve to an existing group id
     const jumpTargets = [...html.matchAll(/class="glossary-letter"[^>]*href="#(letter-[^"]+)"/g)].map((m) => m[1]);
@@ -716,6 +774,12 @@ describe('meta-files, buildSite, and preview server', () => {
     }
     const parsedJson = JSON.parse(renderSearchIndexJson(fixtureSiteData));
     assert.deepEqual(parsedJson, index);
+
+    const llmsTxt = renderLlmsTxt(fixtureSiteData);
+    assert.ok(llmsTxt.startsWith('# Cinema for AI Creators\n'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/tools/kling/'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/shot-sizes/'));
   });
 
   it('aborts buildSite when catalogue drift check fails', async () => {
@@ -786,7 +850,14 @@ describe('meta-files, buildSite, and preview server', () => {
       assert.equal(fs.readFileSync(path.join(distDir, '.nojekyll'), 'utf8'), '');
       assert.ok(fs.existsSync(path.join(distDir, 'robots.txt')));
       assert.ok(fs.existsSync(path.join(distDir, 'sitemap.xml')));
+      assert.ok(fs.existsSync(path.join(distDir, 'llms.txt')));
+      assert.ok(fs.existsSync(path.join(distDir, 'manifest.webmanifest')));
       assert.ok(fs.existsSync(path.join(distDir, 'search-index.json')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/og-default.png')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/favicon-48.png')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/apple-touch-icon.png')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/icon-192.png')));
+      assert.ok(fs.existsSync(path.join(distDir, 'assets/icon-512.png')));
       assert.ok(fs.existsSync(path.join(distDir, '404.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'techniques/index.html')));

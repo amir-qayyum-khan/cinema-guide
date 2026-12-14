@@ -1,4 +1,4 @@
-import { TECHNIQUE_CATEGORIES } from '../config.mjs';
+import { SITE_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { escapeAttr, escapeHtml, techniqueUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
 
@@ -92,11 +92,22 @@ export function renderGlossaryPage(siteData) {
     '</div>' +
     '</div>';
 
+  const glossaryDescription = `Alphabetical reference of all ${sortedEntries.length} cinematography terms, emotional tones, and AI video failure modes.`;
+
   return renderPage({
     title: 'Glossary',
-    description: `Alphabetical reference of all ${sortedEntries.length} cinematography terms, emotional tones, and AI video failure modes.`,
+    description: glossaryDescription,
     canonicalPath: '/glossary/',
     activeNav: 'glossary',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'DefinedTermSet',
+        name: 'Cinematography Glossary for AI Video Creators',
+        description: glossaryDescription,
+        url: `${SITE_URL}/glossary/`,
+      },
+    ],
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Glossary' },
