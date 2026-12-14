@@ -928,6 +928,66 @@
       "prompt_used": "A staircase forming a strong diagonal from lower left to upper right, a runner climbing it, hard sunlight, static shot.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-arri-alexa",
+      "entry_id": "gear-arri-alexa",
+      "variant_label": "ARRI Alexa",
+      "file": "/assets/examples/gear-arri-alexa.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium close-up of a detective under a flickering streetlamp, shot on an ARRI Alexa, soft highlight roll-off, natural skin tones, deep but detailed shadows.",
+      "prompt_used": "Medium close-up of a detective under a flickering streetlamp, shot on an ARRI Alexa, soft highlight roll-off, natural skin tones, deep but detailed shadows.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-vision3-500t",
+      "entry_id": "gear-vision3-500t",
+      "variant_label": "Kodak Vision3 500T (5219)",
+      "file": "/assets/examples/gear-vision3-500t.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a city street at night, shot on Kodak Vision3 500T film, tungsten-balanced filmic look, warm shopfront lights and fine grain.",
+      "prompt_used": "Wide shot of a city street at night, shot on Kodak Vision3 500T film, tungsten-balanced filmic look, warm shopfront lights and fine grain.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-cinestill-800t",
+      "entry_id": "gear-cinestill-800t",
+      "variant_label": "CineStill 800T",
+      "file": "/assets/examples/gear-cinestill-800t.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a woman under a pink neon sign at night, shot on CineStill 800T, red halation glowing around the bulbs, grainy, cool blue shadows.",
+      "prompt_used": "Medium shot of a woman under a pink neon sign at night, shot on CineStill 800T, red halation glowing around the bulbs, grainy, cool blue shadows.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-kodachrome",
+      "entry_id": "gear-kodachrome",
+      "variant_label": "Kodachrome",
+      "file": "/assets/examples/gear-kodachrome.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a family picnic by a lake in 1962, Kodachrome slide look, rich but restrained colours, slight contrast, warm afternoon sun.",
+      "prompt_used": "Wide shot of a family picnic by a lake in 1962, Kodachrome slide look, rich but restrained colours, slight contrast, warm afternoon sun.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-technicolor",
+      "entry_id": "gear-technicolor",
+      "variant_label": "Three-strip Technicolor",
+      "file": "/assets/examples/gear-technicolor.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a dance number on a painted soundstage street, three-strip Technicolor look, vivid saturated reds and blues, bright even theatrical lighting.",
+      "prompt_used": "Wide shot of a dance number on a painted soundstage street, three-strip Technicolor look, vivid saturated reds and blues, bright even theatrical lighting.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
