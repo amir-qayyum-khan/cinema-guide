@@ -13,6 +13,7 @@ import {
   joinHtml,
 } from '../src/html.mjs';
 import { renderPage } from '../src/layout.mjs';
+import { renderHomePage } from '../src/pages/home.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -181,5 +182,63 @@ describe('renderPage layout shell', () => {
     assert.equal(/<script[^>]+src="https?:\/\//i.test(html), false);
     assert.equal(/gtag|analytics|plausible|posthog|mixpanel/i.test(html), false);
     assert.equal(/api[_-]?key|sk-[a-z0-9]{10,}/i.test(html), false);
+  });
+});
+
+describe('renderHomePage', () => {
+  it('renders single h1, live catalogue stats, all 11 category links, guide cards, and skill callout', () => {
+    const html = renderHomePage(fixtureSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+    assert.ok(h1Matches[0].includes('Stop getting default-camera AI clips'));
+
+    // Fixture stats: 11 techniques across 11 categories, 3 tool guides, 1 conflict
+    assert.match(html, /<span class="stat-value">11<\/span>\s*<span class="stat-label">Techniques/);
+    assert.match(html, /<span class="stat-value">11<\/span>\s*<span class="stat-label">Categories/);
+    assert.match(html, /<span class="stat-value">3<\/span>\s*<span class="stat-label">Tool guides/);
+    assert.match(html, /<span class="stat-value">1<\/span>\s*<span class="stat-label">Conflict rule/);
+
+    const categorySlugs = [
+      'shot-sizes',
+      'angles',
+      'movements',
+      'rigs',
+      'lenses',
+      'gear-looks',
+      'lighting',
+      'atmosphere',
+      'time-of-day',
+      'grades',
+      'composition',
+    ];
+    for (const slug of categorySlugs) {
+      assert.ok(html.includes(`href="/techniques/${slug}/"`), `Missing category link ${slug}`);
+    }
+
+    const guideLinks = [
+      '/emotions/',
+      '/tools/',
+      '/tools/kling/',
+      '/tools/flow/',
+      '/tools/runway/',
+      '/mistakes/',
+      '/multi-shot/',
+      '/glossary/',
+      '/skill/',
+    ];
+    for (const href of guideLinks) {
+      assert.ok(html.includes(`href="${href}"`), `Missing guide link ${href}`);
+    }
+    assert.ok(html.includes('href="https://github.com/swiftwf/cinema-skill"'));
+    assert.ok(html.includes('/cinema'));
+  });
+
+  it('computes live stats dynamically from the real pinned catalogue without hardcoded counts', () => {
+    const realSiteData = loadSiteData();
+    const html = renderHomePage(realSiteData);
+    assert.match(html, /<span class="stat-value">177<\/span>\s*<span class="stat-label">Techniques/);
+    assert.match(html, /<span class="stat-value">11<\/span>\s*<span class="stat-label">Categories/);
+    assert.match(html, /<span class="stat-value">3<\/span>\s*<span class="stat-label">Tool guides/);
+    assert.match(html, /<span class="stat-value">22<\/span>\s*<span class="stat-label">Conflict rules/);
   });
 });
