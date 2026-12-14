@@ -1,0 +1,162 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Darkroom surface & ink palette */
+  --bg-ground: #0e0f12;
+  --bg-surface: #16181d;
+  --bg-elevated: #1f2229;
+  --bg-code: #121419;
+  --bg-header: rgba(14, 15, 18, 0.88);
+
+  --ink: #f2efe9;
+  --ink-muted: #a6a29a;
+  --ink-on-accent: #0e0f12;
+
+  /* Accents & semantic roles */
+  --accent: #e8a44c;
+  --accent-text: #e8a44c;
+  --accent-hover: #f1b768;
+  --accent-tint: rgba(232, 164, 76, 0.14);
+
+  --technical: #5bc0be;
+  --technical-tint: rgba(91, 192, 190, 0.14);
+
+  --danger: #e05a4f;
+  --danger-text: #ee7a70;
+  --danger-tint: rgba(224, 90, 79, 0.14);
+
+  /* Rules, focus & selection */
+  --border: #2b2f39;
+  --border-strong: #767b89;
+  --focus-ring: #e8a44c;
+  --selection-bg: rgba(232, 164, 76, 0.28);
+  --selection-ink: #f2efe9;
+
+  /* Elevation shadows */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.36);
+
+  /* Zero-CLS local typography stacks */
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.375rem, 1.4vw + 1rem, 1.75rem);
+  --text-3xl: clamp(1.625rem, 2.2vw + 1rem, 2.25rem);
+  --text-display: clamp(2rem, 3.8vw + 1rem, 3.35rem);
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-body: 1.65;
+  --leading-code: 1.55;
+
+  --measure: 68ch;
+  --container-max: 1200px;
+
+  /* Spacing rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Mechanical radii */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+
+  /* Motion grammar */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --duration-press: 140ms;
+  --duration-tab: 180ms;
+  --duration-ui: 200ms;
+
+  /* Layout & touch dimensions */
+  --header-height: 4rem;
+  --tap-min: 44px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-ground: #f7f4ee;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efece4;
+  --bg-code: #f1ede4;
+  --bg-header: rgba(247, 244, 238, 0.9);
+
+  --ink: #171614;
+  --ink-muted: #56524b;
+  --ink-on-accent: #ffffff;
+
+  --accent: #b46212;
+  --accent-text: #9a510a;
+  --accent-hover: #7f4207;
+  --accent-tint: rgba(180, 98, 18, 0.1);
+
+  --technical: #0f6b69;
+  --technical-tint: rgba(15, 107, 105, 0.1);
+
+  --danger: #b43429;
+  --danger-text: #b43429;
+  --danger-tint: rgba(180, 52, 41, 0.1);
+
+  --border: #dcd6c9;
+  --border-strong: #767168;
+  --focus-ring: #b46212;
+  --selection-bg: rgba(180, 98, 18, 0.2);
+  --selection-ink: #171614;
+
+  --shadow-sm: 0 2px 10px rgba(23, 22, 20, 0.06);
+  --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.08);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+
+    --bg-ground: #f7f4ee;
+    --bg-surface: #ffffff;
+    --bg-elevated: #efece4;
+    --bg-code: #f1ede4;
+    --bg-header: rgba(247, 244, 238, 0.9);
+
+    --ink: #171614;
+    --ink-muted: #56524b;
+    --ink-on-accent: #ffffff;
+
+    --accent: #b46212;
+    --accent-text: #9a510a;
+    --accent-hover: #7f4207;
+    --accent-tint: rgba(180, 98, 18, 0.1);
+
+    --technical: #0f6b69;
+    --technical-tint: rgba(15, 107, 105, 0.1);
+
+    --danger: #b43429;
+    --danger-text: #b43429;
+    --danger-tint: rgba(180, 52, 41, 0.1);
+
+    --border: #dcd6c9;
+    --border-strong: #767168;
+    --focus-ring: #b46212;
+    --selection-bg: rgba(180, 98, 18, 0.2);
+    --selection-ink: #171614;
+
+    --shadow-sm: 0 2px 10px rgba(23, 22, 20, 0.06);
+    --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.08);
+  }
+}
