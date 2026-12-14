@@ -6,6 +6,32 @@ function pluralize(count, singular, plural) {
   return count === 1 ? singular : plural;
 }
 
+function renderHeroPlate(siteData) {
+  const beforePlate = siteData.mediaByEntryId?.get('eye-level-angle')?.[0] || null;
+  const afterPlate = siteData.mediaByEntryId?.get('low-angle')?.[0] || null;
+  if (!beforePlate || !afterPlate) {
+    return '';
+  }
+
+  return (
+    '<figure class="hero-plate" data-hero-plate>' +
+    '<div class="hero-plate-stage">' +
+    `<img class="hero-plate-img hero-plate-img--before" src="${escapeAttr(beforePlate.file)}" alt="${escapeAttr(beforePlate.alt)}" width="${escapeAttr(beforePlate.width)}" height="${escapeAttr(beforePlate.height)}" fetchpriority="high" decoding="async">` +
+    `<img class="hero-plate-img hero-plate-img--after" src="${escapeAttr(afterPlate.file)}" alt="${escapeAttr(afterPlate.alt)}" width="${escapeAttr(afterPlate.width)}" height="${escapeAttr(afterPlate.height)}" fetchpriority="high" decoding="async">` +
+    '<span class="hero-plate-marks" aria-hidden="true"></span>' +
+    '<div class="hero-plate-hud" aria-hidden="true">' +
+    '<span class="hero-plate-tc">TC 00:00:01:00</span>' +
+    '<span class="hero-plate-state" data-plate-hud>Directed · Low angle</span>' +
+    '</div>' +
+    '</div>' +
+    '<figcaption class="hero-plate-caption">' +
+    '<span class="hero-plate-meta">Default: <a href="/techniques/angles/eye-level-angle/">Eye level</a> &rarr; Directed: <a href="/techniques/angles/low-angle/">Low angle</a></span>' +
+    '<button type="button" class="hero-plate-toggle" data-plate-toggle aria-pressed="false">Compare default</button>' +
+    '</figcaption>' +
+    '</figure>'
+  );
+}
+
 /**
  * Render the home page (`/`).
  * @param {import('../catalogue.mjs').SiteData} siteData
@@ -31,9 +57,13 @@ export function renderHomePage(siteData) {
     );
   }).join('');
 
+  const heroPlateHtml = renderHeroPlate(siteData);
+  const heroInnerClass = heroPlateHtml ? 'container hero-inner hero-inner--split' : 'container hero-inner';
+
   const bodyHtml =
     '<section class="hero">' +
-    '<div class="container hero-inner">' +
+    `<div class="${heroInnerClass}">` +
+    '<div class="hero-copy">' +
     '<div>' +
     '<h1 class="hero-title">Stop getting default-camera AI clips</h1>' +
     '<p class="hero-lead">Learn real cinematography vocabulary for AI video—shot sizes, camera angles, movement, lenses, lighting, and weather—and see exactly how Kling, Flow, and Runway want them phrased.</p>' +
@@ -48,6 +78,8 @@ export function renderHomePage(siteData) {
     `<li class="hero-stat"><span class="stat-value">${toolGuideCount}</span> <span class="stat-label">${pluralize(toolGuideCount, 'Tool guide', 'Tool guides')}</span></li>` +
     `<li class="hero-stat"><span class="stat-value">${conflictCount}</span> <span class="stat-label">${pluralize(conflictCount, 'Conflict rule', 'Conflict rules')}</span></li>` +
     '</ul>' +
+    '</div>' +
+    heroPlateHtml +
     '</div>' +
     '</section>' +
     '<section class="section" aria-labelledby="categories-heading">' +
