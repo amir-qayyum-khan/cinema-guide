@@ -144,6 +144,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-3);
+  min-width: 0;
   min-height: var(--tap-min);
   color: var(--ink);
   text-decoration: none;
@@ -151,7 +152,7 @@
   font-weight: 600;
   font-size: var(--text-lg);
   letter-spacing: -0.015em;
-  flex-shrink: 0;
+  flex-shrink: 1;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -221,6 +222,25 @@
   display: flex;
   align-items: center;
   gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.nav-github {
+  display: none;
+}
+
+@media (max-width: 479px) {
+  .site-brand {
+    font-size: var(--text-base);
+    gap: var(--space-2);
+    line-height: 1.2;
+  }
+
+  .theme-toggle,
+  [data-theme-toggle],
+  .nav-drawer-toggle {
+    padding: 0 var(--space-2);
+  }
 }
 
 .theme-toggle,
@@ -347,6 +367,10 @@
 @media (min-width: 960px) {
   .nav-links {
     display: flex;
+  }
+
+  .nav-github {
+    display: inline-flex;
   }
 
   .nav-drawer {
@@ -520,6 +544,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -555,6 +580,7 @@
 
 .card-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-3);
@@ -567,6 +593,7 @@
   font-weight: 600;
   line-height: 1.25;
   color: var(--ink);
+  overflow-wrap: anywhere;
   margin: 0;
 }
 
@@ -645,6 +672,17 @@
   border-color: var(--danger);
 }
 
+a.badge {
+  position: relative;
+  text-decoration: none;
+}
+
+a.badge::before {
+  content: "";
+  position: absolute;
+  inset: -10px -4px;
+}
+
 /* Inline Key Phrasing Snippet */
 
 .phrasing-snippet {
@@ -661,6 +699,7 @@
 }
 
 .phrasing-snippet code {
+  min-width: 0;
   background: none;
   border: 0;
   padding: 0;
@@ -673,6 +712,7 @@
    -------------------------------------------------------------------------- */
 
 .prompt-workbench {
+  min-width: 0;
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -1051,6 +1091,7 @@
 .intensity-step {
   display: grid;
   gap: var(--space-3);
+  min-width: 0;
   padding: var(--space-4);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1218,6 +1259,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1251,6 +1293,7 @@
 .conflict-card {
   display: grid;
   gap: var(--space-3);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1293,6 +1336,7 @@
 .failure-card {
   display: grid;
   gap: var(--space-4);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1303,6 +1347,7 @@
 
 .table-scroll {
   position: relative;
+  min-width: 0;
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x proximity;
@@ -1366,6 +1411,7 @@
 .spec-value {
   font-weight: 600;
   color: var(--ink);
+  overflow-wrap: anywhere;
 }
 
 .formula-steps {
@@ -1396,6 +1442,7 @@
 .style-bible {
   display: grid;
   gap: var(--space-4);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--accent);
@@ -1410,6 +1457,7 @@
 .shot-step {
   display: grid;
   gap: var(--space-3);
+  min-width: 0;
   padding: var(--space-5);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1424,6 +1472,7 @@
 .beat-row {
   display: grid;
   gap: var(--space-2);
+  min-width: 0;
   padding: var(--space-3) var(--space-4);
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
@@ -1538,6 +1587,7 @@
   font-size: var(--text-lg);
   font-weight: 600;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .glossary-def {
@@ -1630,9 +1680,15 @@
   color: var(--ink);
 }
 
+.sources-list a,
+.conflict-pair a {
+  overflow-wrap: anywhere;
+}
+
 .skill-callout {
   display: grid;
   gap: var(--space-4);
+  min-width: 0;
   padding: var(--space-6);
   background-color: var(--bg-surface);
   border: 1px solid var(--accent);

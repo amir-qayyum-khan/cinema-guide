@@ -108,7 +108,7 @@ export function renderPage({
     `<ul class="nav-links">${desktopLinks}</ul>` +
     '</nav>' +
     '<div class="nav-actions">' +
-    `<a class="btn btn-ghost" href="${escapeAttr(SKILL_REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub</a>` +
+    `<a class="btn btn-ghost nav-github" href="${escapeAttr(SKILL_REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub</a>` +
     '<button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">Theme</button>' +
     '<details class="nav-drawer">' +
     '<summary class="nav-drawer-toggle">Menu</summary>' +
@@ -121,7 +121,7 @@ export function renderPage({
     '</div>' +
     '</div>' +
     '</header>' +
-    `<main id="main-content" class="page-shell">${renderBreadcrumbs(breadcrumbs)}${bodyHtml}</main>` +
+    `<main id="main-content" tabindex="-1" class="page-shell">${renderBreadcrumbs(breadcrumbs)}${bodyHtml}</main>` +
     '<div id="copy-status" role="status" aria-live="polite" class="sr-only"></div>' +
     '<footer class="site-footer">' +
     '<div class="container footer-inner">' +

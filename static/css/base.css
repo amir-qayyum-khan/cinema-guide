@@ -191,6 +191,10 @@ picture {
   border-radius: var(--radius-xs);
 }
 
+main:focus {
+  outline: none;
+}
+
 .skip-link {
   position: fixed;
   top: var(--space-3);

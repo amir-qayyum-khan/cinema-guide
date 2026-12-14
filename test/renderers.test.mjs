@@ -137,7 +137,17 @@ describe('renderPage layout shell', () => {
     });
 
     assert.ok(html.includes('<a class="skip-link" href="#main-content">Skip to main content</a>'));
-    assert.ok(html.includes('<main id="main-content"'));
+    assert.ok(html.includes('<main id="main-content" tabindex="-1"'));
+    assert.ok(html.includes('class="btn btn-ghost nav-github"'));
+
+    const baseCss = fs.readFileSync(new URL('../static/css/base.css', import.meta.url), 'utf8');
+    const componentsCss = fs.readFileSync(new URL('../static/css/components.css', import.meta.url), 'utf8');
+    assert.match(baseCss, /@media\s*\(prefers-reduced-motion:\s*reduce\)[\s\S]*transform:\s*none\s*!important/);
+    assert.match(componentsCss, /\.nav-github\s*\{\s*display:\s*none;\s*\}/);
+    assert.match(componentsCss, /min-width:\s*0;/);
+    const hoverMatches = componentsCss.match(/:hover\b/g) || [];
+    const mediaHoverMatches = componentsCss.match(/@media\s*\(hover:\s*hover\)\s*and\s*\(pointer:\s*fine\)/g) || [];
+    assert.ok(hoverMatches.length > 0 && mediaHoverMatches.length > 0);
 
     const requiredNav = [
       ['href="/techniques/"', 'Techniques'],
