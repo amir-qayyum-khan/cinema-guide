@@ -364,6 +364,126 @@
       "prompt_used": "Wide shot of a couple standing at a stone lookout above the sea on a quiet cliff path, night, pale moonlight on the sea, one warm lamp at the lookout, long shadows.",
       "model": "Nano Banana 2.1",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "extreme-wide-shot",
+      "entry_id": "extreme-wide-shot",
+      "variant_label": "Extreme wide shot",
+      "file": "/assets/examples/extreme-wide-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Extreme wide shot of a lone hiker crossing a salt flat at dawn, the figure a tiny dark mark under an enormous pale sky, static camera, soft cool light.",
+      "prompt_used": "Extreme wide shot of a lone hiker crossing a salt flat at dawn, the figure a tiny dark mark under an enormous pale sky, static camera, soft cool light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "medium-wide-shot",
+      "entry_id": "medium-wide-shot",
+      "variant_label": "Medium wide shot",
+      "file": "/assets/examples/medium-wide-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium wide shot of two detectives walking down a dim hallway, framed from the knees up, camera tracking backward at walking pace.",
+      "prompt_used": "Medium wide shot of two detectives walking down a dim hallway, framed from the knees up, camera tracking backward at walking pace.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "cowboy-shot",
+      "entry_id": "cowboy-shot",
+      "variant_label": "Cowboy shot",
+      "file": "/assets/examples/cowboy-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Cowboy shot of a gunslinger squaring up in a dusty street at noon, framed from mid-thigh up, hand hovering near the holster, hard overhead sun.",
+      "prompt_used": "Cowboy shot of a gunslinger squaring up in a dusty street at noon, framed from mid-thigh up, hand hovering near the holster, hard overhead sun.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "full-shot",
+      "entry_id": "full-shot",
+      "variant_label": "Full shot",
+      "file": "/assets/examples/full-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Full shot of a woman in a red coat standing on a rainy crosswalk, head to toe in frame, neon reflections on wet asphalt, shallow depth of field.",
+      "prompt_used": "Full shot of a woman in a red coat standing on a rainy crosswalk, head to toe in frame, neon reflections on wet asphalt, shallow depth of field.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "medium-close-up",
+      "entry_id": "medium-close-up",
+      "variant_label": "Medium close-up",
+      "file": "/assets/examples/medium-close-up.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium close-up of an old fisherman looking out to sea, framed from the chest up, side window light, quiet and still.",
+      "prompt_used": "Medium close-up of an old fisherman looking out to sea, framed from the chest up, side window light, quiet and still.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "two-shot",
+      "entry_id": "two-shot",
+      "variant_label": "Two-shot",
+      "file": "/assets/examples/two-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Two-shot of an estranged father and daughter on a porch step, a small gap between them, evening light, medium framing, static camera.",
+      "prompt_used": "Two-shot of an estranged father and daughter on a porch step, a small gap between them, evening light, medium framing, static camera.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "establishing-shot",
+      "entry_id": "establishing-shot",
+      "variant_label": "Establishing shot",
+      "file": "/assets/examples/establishing-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Establishing shot of a fishing village at blue hour, rooftops and harbor lights below a heavy cloud bank, slow push-in, quiet ambient mood.",
+      "prompt_used": "Establishing shot of a fishing village at blue hour, rooftops and harbor lights below a heavy cloud bank, slow push-in, quiet ambient mood.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "three-shot",
+      "entry_id": "three-shot",
+      "variant_label": "Three-shot",
+      "file": "/assets/examples/three-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Three-shot of three mechanics leaning over an open engine, each in a distinct posture, workshop light, medium wide framing.",
+      "prompt_used": "Three-shot of three mechanics leaning over an open engine, each in a distinct posture, workshop light, medium wide framing.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "insert-shot",
+      "entry_id": "insert-shot",
+      "variant_label": "Insert shot",
+      "file": "/assets/examples/insert-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Insert shot of a hand sliding a brass key into a lock, macro detail, shallow focus, warm side light, slight slow push-in.",
+      "prompt_used": "Insert shot of a hand sliding a brass key into a lock, macro detail, shallow focus, warm side light, slight slow push-in.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "over-the-shoulder-shot",
+      "entry_id": "over-the-shoulder-shot",
+      "variant_label": "Over-the-shoulder shot",
+      "file": "/assets/examples/over-the-shoulder-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Over-the-shoulder shot from behind a detective's left shoulder, a suspect across the table in sharp focus, foreground shoulder soft and out of focus, harsh overhead lamp.",
+      "prompt_used": "Over-the-shoulder shot from behind a detective's left shoulder, a suspect across the table in sharp focus, foreground shoulder soft and out of focus, harsh overhead lamp.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
