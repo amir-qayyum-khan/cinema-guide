@@ -1838,6 +1838,15 @@ a.badge::before {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background-color: var(--bg-surface);
+  background-image:
+    linear-gradient(to right, var(--bg-surface), var(--bg-surface)),
+    linear-gradient(to right, var(--bg-surface), var(--bg-surface)),
+    linear-gradient(to right, rgba(0, 0, 0, 0.24), transparent),
+    linear-gradient(to left, rgba(0, 0, 0, 0.24), transparent);
+  background-position: left center, right center, left center, right center;
+  background-repeat: no-repeat;
+  background-size: 20px 100%, 20px 100%, 14px 100%, 14px 100%;
+  background-attachment: local, local, scroll, scroll;
 }
 
 .data-table {
@@ -1995,9 +2004,16 @@ a.badge::before {
   gap: var(--space-1);
   padding: var(--space-2) var(--space-3);
   margin-bottom: var(--space-6);
-  background-color: var(--bg-header);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background-color: var(--bg-surface);
+  background-image:
+    linear-gradient(to right, var(--bg-surface), var(--bg-surface)),
+    linear-gradient(to right, var(--bg-surface), var(--bg-surface)),
+    linear-gradient(to right, rgba(0, 0, 0, 0.24), transparent),
+    linear-gradient(to left, rgba(0, 0, 0, 0.24), transparent);
+  background-position: left center, right center, left center, right center;
+  background-repeat: no-repeat;
+  background-size: 20px 100%, 20px 100%, 14px 100%, 14px 100%;
+  background-attachment: local, local, scroll, scroll;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   overflow-x: auto;

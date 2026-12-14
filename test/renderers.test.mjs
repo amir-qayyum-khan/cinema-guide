@@ -371,6 +371,14 @@ describe('renderHomePage', () => {
     assert.equal(/transition\s*:\s*all\b/i.test(componentsCss), false);
     assert.equal(componentsCss.includes('prefers-color-scheme: light'), false);
     assert.ok(componentsCss.includes('hero-plate-wipe'));
+    assert.match(
+      componentsCss,
+      /\.table-scroll\s*\{[^}]*background-attachment:\s*local,\s*local,\s*scroll,\s*scroll;/s
+    );
+    assert.match(
+      componentsCss,
+      /\.glossary-jump\s*\{[^}]*background-attachment:\s*local,\s*local,\s*scroll,\s*scroll;/s
+    );
   });
 });
 
