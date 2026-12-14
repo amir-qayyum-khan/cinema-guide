@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tod-golden-hour",
+    "name": "Golden hour",
+    "category": "time-of-day",
+    "definition": "The brief window shortly after sunrise or before sunset when the sun sits low near the horizon.",
+    "effect": "Casts long warm directional shadows and wraps edges in rich amber highlights.",
+    "when_to_use": "Nostalgic exteriors, warmth, and lyrical transitions.",
+    "phrasing": "low golden-hour sunlight casting long warm shadows",
+    "mistakes": ["Combining golden hour sunlight with heavy rainstorms."],
+    "example_prompt": "Wide shot of a runner crossing a footbridge during golden hour, low amber sunlight casting long shadows across the deck.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+        "title": "Wikipedia: Golden hour",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

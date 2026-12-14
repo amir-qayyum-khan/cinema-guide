@@ -1,0 +1,20 @@
+[
+  {
+    "id": "grade-bleach-bypass",
+    "name": "Bleach bypass",
+    "category": "grades",
+    "definition": "A high-contrast, silver-retained look with muted saturation and deep shadows.",
+    "effect": "Gives metal, skin, and concrete a gritty, stark, unsentimental weight.",
+    "when_to_use": "Thrillers, industrial settings, and high-stakes drama.",
+    "phrasing": "bleach-bypass colour grade, muted saturation, crisp contrast, deep blacks",
+    "mistakes": ["Using bleach bypass on light romantic comedies."],
+    "example_prompt": "Medium shot of a dockworker coiling thick rope under overcast sky, bleach-bypass colour grade with muted tones and deep contrast.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bleach_bypass",
+        "title": "Wikipedia: Bleach bypass",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "atm-rain",
+    "name": "Falling rain",
+    "category": "atmosphere",
+    "definition": "Visible raindrops descending through the air, catching practical and ambient lights.",
+    "effect": "Adds kinetic texture, wet sheen, and compressed depth across the frame.",
+    "when_to_use": "Melancholy walks, tense arrivals, and street scenes.",
+    "phrasing": "steady rain falling through the air, fine streaks catching streetlights",
+    "intensity": [
+      {
+        "level": "light",
+        "phrasing": "drizzle: sparse fine droplets barely catching the light, damp pavement"
+      },
+      {
+        "level": "medium",
+        "phrasing": "steady rain: clear thin streaks falling, ripples in dark puddles"
+      },
+      {
+        "level": "heavy",
+        "phrasing": "downpour: dense sheets of rain splashing off asphalt, distant background veiled"
+      }
+    ],
+    "ask": {
+      "question": "How hard is the rain falling?",
+      "options": ["Drizzle", "Steady rain", "Downpour"]
+    },
+    "mistakes": ["Pairing heavy rain with bright direct sunlight from a clear sky."],
+    "example_prompt": "Wide shot of a cyclist waiting under an awning in steady rain, thin streaks catching warm shopfront light, ripples in street puddles.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "title": "Wikipedia: Rain",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "shot-close-up",
+    "name": "Close-up",
+    "category": "shot-sizes",
+    "definition": "Frames the subject's head and shoulders closely to highlight expression and micro-detail.",
+    "effect": "Pulls the viewer into the character's emotional state while softening background distractions.",
+    "when_to_use": "Intimate dialogue, quiet reactions, and key reveals.",
+    "phrasing": "close-up shot from chest up, tight focus on the face",
+    "mistakes": ["Using a close-up when spatial geography is still unestablished."],
+    "example_prompt": "Close-up shot from chest up of a watchmaker squinting through a loupe, warm desk lamp on one cheek, shallow depth of field.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Close-up",
+        "title": "Wikipedia: Close-up",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

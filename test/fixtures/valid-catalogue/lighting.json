@@ -1,0 +1,20 @@
+[
+  {
+    "id": "light-three-point",
+    "name": "Three-point lighting",
+    "category": "lighting",
+    "definition": "Balances a primary key light, a softer fill light, and a rear rim light to sculpt the subject.",
+    "effect": "Separates the subject clearly from the background with controlled shadow depth.",
+    "when_to_use": "Interviews, studio portraits, and clean narrative scenes.",
+    "phrasing": "three-point lighting with warm key, soft fill, and crisp rim highlight",
+    "mistakes": ["Making the fill as bright as the key and flattening all contrast."],
+    "example_prompt": "Medium shot of a violinist tuning an instrument under three-point lighting with a warm key, gentle fill, and crisp rim highlight.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+        "title": "Wikipedia: Three-point lighting",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

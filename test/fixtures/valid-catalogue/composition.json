@@ -1,0 +1,20 @@
+[
+  {
+    "id": "comp-rule-of-thirds",
+    "name": "Rule of thirds",
+    "category": "composition",
+    "definition": "Places the primary subject along one of two vertical or horizontal third lines rather than dead centre.",
+    "effect": "Leaves natural breathing room and directional space for movement or gaze.",
+    "when_to_use": "Narrative framing, dialogue looking across the frame, and landscapes.",
+    "phrasing": "composed on the left third of the frame with open negative space on the right",
+    "mistakes": ["Centering every shot by habit when gaze space is needed."],
+    "example_prompt": "Medium wide shot composed on the left third of a potter shaping clay by a window, open workshop space on the right.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+        "title": "Wikipedia: Rule of thirds",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

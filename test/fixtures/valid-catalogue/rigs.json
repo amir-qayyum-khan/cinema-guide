@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rig-tripod",
+    "name": "Locked-off tripod",
+    "category": "rigs",
+    "definition": "Fixes the camera firmly onto a stationary three-legged support.",
+    "effect": "Creates calm observational authority where only the subjects move.",
+    "when_to_use": "Architectural framing, comedic stillness, and disciplined dialogue.",
+    "phrasing": "locked-off tripod frame, completely steady horizon",
+    "mistakes": ["Describing a tripod shot with handheld shake cues."],
+    "example_prompt": "Wide locked-off tripod frame of an empty train platform as a commuter walks across from left to right, flat morning light.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tripod_(photography)",
+        "title": "Wikipedia: Tripod",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

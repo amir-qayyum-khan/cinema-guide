@@ -1,0 +1,69 @@
+{
+  "kling": {
+    "order": ["subject", "subject movement", "scene", "camera language", "lighting", "atmosphere"],
+    "max_words": 120,
+    "negative_prompt": true,
+    "durations": { "v4": "3-30 s" },
+    "aspects": ["16:9", "9:16", "1:1"],
+    "special_controls": ["camera_control", "prefer_multi_shots"],
+    "models": ["kling-video-v4_0"],
+    "notes": ["Keep one clear motion per short clip."],
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "flow": {
+    "order": ["shot framing and camera motion", "subject", "action", "location", "lighting", "style", "audio"],
+    "max_words": 100,
+    "negative_prompt": false,
+    "durations": { "Omni 1.2 Flash": "3-15 s" },
+    "aspects": ["16:9", "9:16"],
+    "special_controls": ["flow_techniques"],
+    "models": ["Omni 1.2 Flash"],
+    "notes": ["State ambient sound on a dedicated sentence."],
+    "sources": [
+      {
+        "url": "https://labs.google/flow",
+        "title": "Google Flow documentation",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "runway": {
+    "order": ["camera or subject motion verb", "subject", "scene", "lighting"],
+    "max_words": 90,
+    "negative_prompt": false,
+    "durations": "5 s or 10 s",
+    "aspects": ["16:9", "9:16"],
+    "special_controls": ["Director Mode"],
+    "models": ["Gen-4"],
+    "notes": ["Lead with a direct motion verb."],
+    "sources": [
+      {
+        "url": "https://help.runwayml.com/",
+        "title": "Runway prompting guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  },
+  "general": {
+    "order": ["shot size and camera", "subject and action", "location", "lighting and atmosphere"],
+    "max_words": 100,
+    "negative_prompt": false,
+    "durations": "5-10 s",
+    "aspects": ["16:9", "9:16", "1:1"],
+    "special_controls": [],
+    "notes": ["Write one clear sentence without quality buzzwords."],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cinematography",
+        "title": "Wikipedia: Cinematography",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+}

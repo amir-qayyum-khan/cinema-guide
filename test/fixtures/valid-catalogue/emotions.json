@@ -1,0 +1,20 @@
+[
+  {
+    "id": "emo-quiet-dread",
+    "name": "Quiet dread",
+    "category": "emotions",
+    "definition": "Slowly building unease driven by held framing, negative space, and cool shadow pools.",
+    "effect": "Makes the viewer anticipate an unseen threat before anything happens.",
+    "when_to_use": "Mystery openings, eerie corridors, and slow suspense.",
+    "phrasing": "wide static frame, slow push-in, cool dim corridor lighting, generous headroom",
+    "mistakes": ["Rushing the camera move or using bright flat lighting."],
+    "example_prompt": "Wide static frame with generous headroom of a night guard pausing at a dim hallway corner, cool fluorescent flicker ahead.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Suspense",
+        "title": "Wikipedia: Suspense",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

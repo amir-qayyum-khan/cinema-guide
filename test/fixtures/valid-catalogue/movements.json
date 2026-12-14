@@ -1,0 +1,23 @@
+[
+  {
+    "id": "move-dolly-in",
+    "name": "Slow dolly in",
+    "category": "movements",
+    "definition": "Moves the entire camera physically closer to the subject along a smooth track.",
+    "effect": "Builds quiet tension and draws attention inward without zooming distortion.",
+    "when_to_use": "Moments of realization or rising suspense.",
+    "phrasing": "slow dolly in toward the subject along a smooth track",
+    "tool_notes": {
+      "runway": "Lead with the camera motion verb so the track push stays steady."
+    },
+    "mistakes": ["Combining dolly in with rapid panning in the same short clip."],
+    "example_prompt": "Slow dolly in toward a pianist seated at an upright piano in a quiet hall, soft window light from the left.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+        "title": "Wikipedia: Tracking shot",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

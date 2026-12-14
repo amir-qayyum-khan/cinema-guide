@@ -1,0 +1,20 @@
+[
+  {
+    "id": "angle-low",
+    "name": "Low angle",
+    "category": "angles",
+    "definition": "Positions the camera below eye level looking upward at the subject.",
+    "effect": "Makes the subject appear imposing, confident, or looming against the ceiling or sky.",
+    "when_to_use": "Hero entrances, power shifts, and towering architecture.",
+    "phrasing": "low-angle shot looking up from waist height",
+    "mistakes": ["Overusing extreme upward tilts on ordinary conversation."],
+    "example_prompt": "Low-angle shot looking up from waist height at a courier standing under a steel bridge at dusk, overcast sky behind.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Low-angle_shot",
+        "title": "Wikipedia: Low-angle shot",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "gear-16mm-film",
+    "name": "16mm celluloid look",
+    "category": "gear-looks",
+    "definition": "Emulates smaller-gauge motion picture film with visible grain structure and organic highlight roll-off.",
+    "effect": "Adds tactile documentary warmth and nostalgic texture.",
+    "when_to_use": "Memory sequences, intimate indie dramas, and period pieces.",
+    "phrasing": "16mm film texture, fine organic grain, gentle highlight roll-off",
+    "mistakes": ["Stacking heavy digital sharpness cues alongside 16mm grain."],
+    "example_prompt": "Medium shot with 16mm film texture and fine organic grain of two friends sharing tea on a sunlit wooden porch.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/16_mm_film",
+        "title": "Wikipedia: 16 mm film",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

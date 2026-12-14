@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lens-85mm",
+    "name": "85mm portrait telephoto",
+    "category": "lenses",
+    "definition": "Short telephoto focal length with natural facial proportions and gentle background compression.",
+    "effect": "Separates the subject cleanly from distant clutter with creamy out-of-focus highlights.",
+    "when_to_use": "Portraits, reaction shots, and emotional isolation.",
+    "phrasing": "shot on an 85mm lens, compressed background, soft bokeh",
+    "mistakes": ["Using 85mm when the scene requires tight interior spatial context."],
+    "example_prompt": "Medium close-up shot on an 85mm lens of a baker dusting flour off an apron, warm bakery lamps melting into soft bokeh behind.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Telephoto_lens",
+        "title": "Wikipedia: Telephoto lens",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "a": "tod-golden-hour",
+    "b": "atm-rain",
+    "reason": "Golden hour requires low direct sun, whereas heavy rain implies thick cloud cover.",
+    "fix": "Choose either golden hour sun with a light passing shower, or steady rain under overcast skies."
+  }
+]

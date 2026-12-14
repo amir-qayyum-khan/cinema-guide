@@ -1,0 +1,20 @@
+[
+  {
+    "id": "fail-wide-faces",
+    "name": "Wide-shot facial detail loss",
+    "category": "failures",
+    "definition": "Tiny faces in distant wide shots tend to smear or lose consistent features during video synthesis.",
+    "effect": "Produces distorted eyes or shifting expressions when viewers inspect distant people.",
+    "when_to_use": "When planning establishing shots that include characters.",
+    "phrasing": "distant silhouette or back-turned figure in a wide establishing frame",
+    "mistakes": ["Asking for subtle facial tears inside an extreme wide shot."],
+    "example_prompt": "Wide establishing shot from behind a lone hiker overlooking a misty valley at dawn, crisp silhouette against pale sky.",
+    "sources": [
+      {
+        "url": "https://kling.ai/quickstart/text-to-video-prompt-guide",
+        "title": "Kling text-to-video prompt guide",
+        "verified_on": "2026-12-13"
+      }
+    ]
+  }
+]
