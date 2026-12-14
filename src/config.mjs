@@ -1,7 +1,7 @@
 export const SITE_TITLE = 'Cinema for AI Creators';
 export const SITE_DOMAIN = 'cinema.swiftwf.com';
 export const SITE_URL = 'https://cinema.swiftwf.com';
-export const SKILL_REPO_URL = 'https://github.com/swiftwf/cinema-skill';
+export const SKILL_REPO_URL = 'https://github.com/amir-qayyum-khan/cinema-skill';
 export const DEFAULT_SKILL_DIR = '../cenima-skill';
 
 export const REQUIRED_TOOLS = ['kling', 'flow', 'runway', 'general'];

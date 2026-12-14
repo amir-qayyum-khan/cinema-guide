@@ -164,7 +164,7 @@ describe('renderPage layout shell', () => {
     }
 
     assert.match(html, /href="\/tools\/"[^>]*aria-current="page"/);
-    assert.ok(html.includes('href="https://github.com/swiftwf/cinema-skill"'));
+    assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
     assert.match(html, /<button[^>]*type="button"[^>]*data-theme-toggle[^>]*>/);
     assert.match(html, /id="copy-status"[^>]*role="status"[^>]*aria-live="polite"[^>]*class="sr-only"/);
   });
@@ -207,7 +207,7 @@ describe('renderPage layout shell', () => {
     });
 
     assert.ok(html.includes('v0.1.0'));
-    assert.ok(html.includes('https://github.com/swiftwf/cinema-skill'));
+    assert.ok(html.includes('https://github.com/amir-qayyum-khan/cinema-skill'));
     assert.ok(html.includes('MIT'));
     assert.ok(html.includes('CC BY 4.0'));
 
@@ -266,7 +266,7 @@ describe('renderHomePage', () => {
     for (const href of guideLinks) {
       assert.ok(html.includes(`href="${href}"`), `Missing guide link ${href}`);
     }
-    assert.ok(html.includes('href="https://github.com/swiftwf/cinema-skill"'));
+    assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
     assert.ok(html.includes('/cinema'));
   });
 
@@ -662,7 +662,7 @@ describe('renderMultiShotPage, renderGlossaryPage, renderSkillPage, and renderNo
 
     assert.ok(html.includes('/cinema kling'));
     assert.ok(html.includes('/cinema audit'));
-    assert.ok(html.includes('href="https://github.com/swiftwf/cinema-skill"'));
+    assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
     assert.ok(html.includes('MIT'));
     assert.ok(html.includes('CC BY 4.0'));
   });
