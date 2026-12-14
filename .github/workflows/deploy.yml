@@ -1,0 +1,85 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cinema-guide
+
+    steps:
+      - name: Checkout cinema-guide
+        uses: actions/checkout@v4
+        with:
+          path: cinema-guide
+
+      - name: Checkout cinema-skill (optional strict drift source)
+        if: vars.SKILL_REPO != ''
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SKILL_REPO }}
+          path: cenima-skill
+          token: ${{ secrets.SKILL_REPO_TOKEN || github.token }}
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Check catalogue drift (strict upstream source)
+        if: vars.SKILL_REPO != ''
+        run: npm run check:drift -- --source ../cenima-skill --strict-source
+
+      - name: Check catalogue drift (pinned manifest integrity)
+        if: vars.SKILL_REPO == ''
+        run: npm run check:drift
+
+      - name: Build static site (strict upstream source)
+        if: vars.SKILL_REPO != ''
+        run: npm run build -- --source ../cenima-skill --strict-source
+
+      - name: Build static site
+        if: vars.SKILL_REPO == ''
+        run: npm run build
+
+      - name: Run unit and integration tests
+        run: npm test
+
+      - name: Check internal links, anchors, and Pages artifacts
+        run: npm run check:links
+
+      - name: Check static accessibility, mobile meta, and security
+        run: npm run check:a11y
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: cinema-guide/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
