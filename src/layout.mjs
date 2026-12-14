@@ -44,13 +44,51 @@ function renderBreadcrumbs(breadcrumbs) {
   );
 }
 
+function buildBreadcrumbSchema(breadcrumbs, canonicalUrl) {
+  if (!Array.isArray(breadcrumbs) || breadcrumbs.length === 0) {
+    return null;
+  }
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((crumb, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: crumb.label,
+      item: crumb.href
+        ? `${SITE_URL}${crumb.href.startsWith('/') ? crumb.href : `/${crumb.href}`}`
+        : canonicalUrl,
+    })),
+  };
+}
+
+function renderJsonLdScripts(items) {
+  const list = Array.isArray(items) ? items : items ? [items] : [];
+  return list
+    .filter(Boolean)
+    .map((item) => `<script type="application/ld+json">${JSON.stringify(item).replace(/</g, '\\u003c')}</script>`)
+    .join('');
+}
+
+function resolveOgImageUrl(ogImage) {
+  const pathOrUrl = ogImage || '/assets/og-default.png';
+  if (/^https?:\/\//i.test(pathOrUrl)) {
+    return pathOrUrl;
+  }
+  return `${SITE_URL}${pathOrUrl.startsWith('/') ? pathOrUrl : `/${pathOrUrl}`}`;
+}
+
 /**
  * Render the shared accessible HTML page shell.
  * @param {{
  *   title: string,
+ *   rawTitle?: string,
  *   description: string,
  *   canonicalPath?: string,
  *   activeNav?: string,
+ *   ogType?: string,
+ *   ogImage?: string,
+ *   jsonLd?: object | object[],
  *   breadcrumbs?: Array<{ label: string, href?: string }>,
  *   bodyHtml: string,
  *   siteData: import('./catalogue.mjs').SiteData
@@ -59,17 +97,26 @@ function renderBreadcrumbs(breadcrumbs) {
  */
 export function renderPage({
   title,
+  rawTitle = '',
   description,
   canonicalPath = '/',
   activeNav = '',
+  ogType = 'website',
+  ogImage = '',
+  jsonLd = [],
   breadcrumbs = [],
   bodyHtml = '',
   siteData,
 }) {
-  const fullTitle = title ? `${title} — ${SITE_TITLE}` : SITE_TITLE;
+  const fullTitle = rawTitle || (title ? `${title} — ${SITE_TITLE}` : SITE_TITLE);
   const normalizedPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
   const canonicalUrl = `${SITE_URL}${normalizedPath}`;
+  const ogImageUrl = resolveOgImageUrl(ogImage);
   const version = siteData?.manifest?.catalogue_version || '0.1.0';
+  const breadcrumbSchema = buildBreadcrumbSchema(breadcrumbs, canonicalUrl);
+  const pageSchemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
+  const allSchemas = breadcrumbSchema ? [breadcrumbSchema, ...pageSchemas] : pageSchemas;
+  const jsonLdHtml = renderJsonLdScripts(allSchemas);
 
   const desktopLinks = NAV_ITEMS.map((item) => {
     const current = item.key === activeNav ? ' aria-current="page"' : '';
@@ -91,9 +138,20 @@ export function renderPage({
     `<link rel="canonical" href="${escapeAttr(canonicalUrl)}">` +
     `<meta property="og:title" content="${escapeAttr(fullTitle)}">` +
     `<meta property="og:description" content="${escapeAttr(description)}">` +
-    '<meta property="og:type" content="website">' +
+    `<meta property="og:type" content="${escapeAttr(ogType)}">` +
+    `<meta property="og:site_name" content="${escapeAttr(SITE_TITLE)}">` +
     `<meta property="og:url" content="${escapeAttr(canonicalUrl)}">` +
+    `<meta property="og:image" content="${escapeAttr(ogImageUrl)}">` +
+    '<meta name="twitter:card" content="summary_large_image">' +
+    `<meta name="twitter:title" content="${escapeAttr(fullTitle)}">` +
+    `<meta name="twitter:description" content="${escapeAttr(description)}">` +
+    `<meta name="twitter:image" content="${escapeAttr(ogImageUrl)}">` +
+    '<meta name="theme-color" content="#0E0F12">' +
     '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">' +
+    '<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">' +
+    '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180">' +
+    '<link rel="manifest" href="/manifest.webmanifest">' +
+    jsonLdHtml +
     "<script>\ntry{var t=localStorage.getItem('cinema-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}\n</script>" +
     '<link rel="stylesheet" href="/css/tokens.css">' +
     '<link rel="stylesheet" href="/css/base.css">' +

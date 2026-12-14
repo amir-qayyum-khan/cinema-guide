@@ -10,6 +10,7 @@ import { renderGlossaryPage } from '../src/pages/glossary.mjs';
 import { renderHomePage } from '../src/pages/home.mjs';
 import {
   renderCname,
+  renderLlmsTxt,
   renderNojekyll,
   renderRobotsTxt,
   renderSearchIndexJson,
@@ -173,6 +174,7 @@ export async function buildSite({
   fs.writeFileSync(path.join(distDir, '.nojekyll'), renderNojekyll(), 'utf8');
   fs.writeFileSync(path.join(distDir, 'robots.txt'), renderRobotsTxt(), 'utf8');
   fs.writeFileSync(path.join(distDir, 'sitemap.xml'), renderSitemapXml(sitemapRoutes, lastmod), 'utf8');
+  fs.writeFileSync(path.join(distDir, 'llms.txt'), renderLlmsTxt(siteData), 'utf8');
   fs.writeFileSync(path.join(distDir, 'search-index.json'), renderSearchIndexJson(siteData), 'utf8');
 
   if (staticDir && fs.existsSync(staticDir)) {

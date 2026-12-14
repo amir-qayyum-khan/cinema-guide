@@ -25,6 +25,8 @@ function createFixtureDist({
   write('404.html', '<!DOCTYPE html><html lang="en"><body><h1>404</h1><a href="/">Home</a></body></html>');
   write('robots.txt', 'User-agent: *\nAllow: /\n');
   write('sitemap.xml', '<?xml version="1.0"?><urlset></urlset>\n');
+  write('llms.txt', '# Cinema for AI Creators\n');
+  write('manifest.webmanifest', '{"name":"Cinema for AI Creators"}\n');
   write('index.html', indexHtml);
   write('about/index.html', aboutHtml);
   write('css/base.css', 'body { margin: 0; }\n');
@@ -111,7 +113,7 @@ describe('checkDistLinks', () => {
   });
 
   it('reports missing required GitHub Pages root files', () => {
-    for (const missing of ['CNAME', '.nojekyll', '404.html', 'robots.txt', 'sitemap.xml']) {
+    for (const missing of ['CNAME', '.nojekyll', '404.html', 'robots.txt', 'sitemap.xml', 'llms.txt', 'manifest.webmanifest']) {
       const dir = createFixtureDist({ omitFiles: [missing] });
       try {
         const res = checkDistLinks(dir);

@@ -1,4 +1,4 @@
-import { TECHNIQUE_CATEGORIES } from '../config.mjs';
+import { SITE_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { categoryUrl, escapeAttr, escapeHtml, techniqueUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
 
@@ -113,11 +113,23 @@ export function renderTechniquesMasterIndex(siteData) {
     '</section>' +
     '</div>';
 
+  const masterDescription = `Browse and filter all ${allTechniques.length} cinematography techniques across ${TECHNIQUE_CATEGORIES.length} categories with copyable AI video prompts for Kling, Flow (Veo), and Runway.`;
+
   return renderPage({
     title: 'Cinematography Techniques',
-    description: `Browse and filter all ${allTechniques.length} cinematography techniques across ${TECHNIQUE_CATEGORIES.length} categories.`,
+    description: masterDescription,
     canonicalPath: '/techniques/',
     activeNav: 'techniques',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Cinematography Techniques',
+        description: masterDescription,
+        url: `${SITE_URL}/techniques/`,
+        numberOfItems: allTechniques.length,
+      },
+    ],
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Techniques' },
@@ -164,6 +176,16 @@ export function renderCategoryPage(categoryMeta, entries, siteData) {
     description: categoryMeta.description,
     canonicalPath: categoryUrl(categoryMeta.slug),
     activeNav: 'techniques',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: categoryMeta.title,
+        description: categoryMeta.description,
+        url: `${SITE_URL}${categoryUrl(categoryMeta.slug)}`,
+        numberOfItems: entries.length,
+      },
+    ],
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Techniques', href: '/techniques/' },

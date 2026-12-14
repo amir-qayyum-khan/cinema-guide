@@ -1,5 +1,5 @@
-import { SITE_DOMAIN, SITE_URL } from '../config.mjs';
-import { escapeHtml, techniqueUrl } from '../html.mjs';
+import { SITE_DOMAIN, SITE_TITLE, SITE_URL, SKILL_REPO_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
+import { categoryUrl, escapeHtml, techniqueUrl } from '../html.mjs';
 
 /**
  * Render GitHub Pages CNAME file content.
@@ -78,4 +78,41 @@ export function buildSearchIndex(siteData) {
  */
 export function renderSearchIndexJson(siteData) {
   return `${JSON.stringify(buildSearchIndex(siteData), null, 2)}\n`;
+}
+
+/**
+ * Render AI-crawler-friendly llms.txt index following the llmstxt.org format.
+ * @param {import('../catalogue.mjs').SiteData} siteData
+ * @returns {string}
+ */
+export function renderLlmsTxt(siteData) {
+  const totalTechniques = [...(siteData?.categories?.values() || [])].reduce(
+    (sum, list) => sum + list.length,
+    0
+  );
+  const categoryCount = TECHNIQUE_CATEGORIES.length;
+
+  const categoryLines = TECHNIQUE_CATEGORIES.map((cat) => {
+    const count = siteData?.categories?.get(cat.slug)?.length || 0;
+    return `- [${cat.title} (${count})](${SITE_URL}${categoryUrl(cat.slug)}): ${cat.description}`;
+  }).join('\n');
+
+  return (
+    `# ${SITE_TITLE}\n\n` +
+    `> Editorial cinematography reference for AI video creators covering ${totalTechniques} techniques across ${categoryCount} categories, with copyable per-tool prompt rules for Kling, Flow (Omni / Veo), Runway, and General targets. Content licensed under CC BY 4.0; synced with cinema-skill (${SKILL_REPO_URL}).\n\n` +
+    '## Core Sections\n\n' +
+    `- [All Cinematography Techniques](${SITE_URL}/techniques/): Browse and filter all ${totalTechniques} techniques across ${categoryCount} categories.\n` +
+    `- [Per-Tool AI Video Guides](${SITE_URL}/tools/): Prompt ordering, word limits, and negative-prompt rules across platforms.\n` +
+    `- [Kling Prompt Guide](${SITE_URL}/tools/kling/): Subject-first prompt order, negative prompts, and camera control notes for Kling.\n` +
+    `- [Flow / Veo Prompt Guide](${SITE_URL}/tools/flow/): Cinematography-first phrasing and ambient audio cue rules for Flow (Omni / Veo).\n` +
+    `- [Runway Prompt Guide](${SITE_URL}/tools/runway/): Motion-first verbs and single-move camera separation for Runway.\n` +
+    `- [Emotion Map](${SITE_URL}/emotions/): Translate emotional intent into shot sizes, camera angles, lighting, and colour.\n` +
+    `- [Common AI Mistakes & Prompt Conflicts](${SITE_URL}/mistakes/): Known AI video failure modes and incompatible camera/light/weather pairs.\n` +
+    `- [Multi-Shot Consistency & Style Bibles](${SITE_URL}/multi-shot/): Keep characters, lighting, and lenses consistent across cuts.\n` +
+    `- [Cinematography Glossary](${SITE_URL}/glossary/): Alphabetical index of all techniques, emotions, and model failure modes.\n` +
+    `- [/cinema CLI & Agent Skill](${SITE_URL}/skill/): Open-source skill repository and usage examples.\n` +
+    `- [Machine-Readable Search Index](${SITE_URL}/search-index.json): JSON array of all catalogue entries with definitions and URLs.\n\n` +
+    '## Technique Categories\n\n' +
+    `${categoryLines}\n`
+  );
 }
