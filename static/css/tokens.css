@@ -80,9 +80,11 @@
   /* Motion grammar */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
   --duration-press: 140ms;
   --duration-tab: 180ms;
   --duration-ui: 200ms;
+  --duration-reveal: 700ms;
 
   /* Layout & touch dimensions */
   --header-height: 4rem;
@@ -92,14 +94,14 @@
 [data-theme="light"] {
   color-scheme: light;
 
-  --bg-ground: #f7f4ee;
+  --bg-ground: #f4f5f7;
   --bg-surface: #ffffff;
-  --bg-elevated: #efece4;
-  --bg-code: #f1ede4;
-  --bg-header: rgba(247, 244, 238, 0.9);
+  --bg-elevated: #eaedf1;
+  --bg-code: #eceff3;
+  --bg-header: rgba(244, 245, 247, 0.9);
 
-  --ink: #171614;
-  --ink-muted: #56524b;
+  --ink: #14161a;
+  --ink-muted: #4e535e;
   --ink-on-accent: #ffffff;
 
   --accent: #b46212;
@@ -114,49 +116,12 @@
   --danger-text: #b43429;
   --danger-tint: rgba(180, 52, 41, 0.1);
 
-  --border: #dcd6c9;
-  --border-strong: #767168;
+  --border: #d4d8e0;
+  --border-strong: #6c727f;
   --focus-ring: #b46212;
   --selection-bg: rgba(180, 98, 18, 0.2);
-  --selection-ink: #171614;
+  --selection-ink: #14161a;
 
-  --shadow-sm: 0 2px 10px rgba(23, 22, 20, 0.06);
-  --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.08);
-}
-
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    color-scheme: light;
-
-    --bg-ground: #f7f4ee;
-    --bg-surface: #ffffff;
-    --bg-elevated: #efece4;
-    --bg-code: #f1ede4;
-    --bg-header: rgba(247, 244, 238, 0.9);
-
-    --ink: #171614;
-    --ink-muted: #56524b;
-    --ink-on-accent: #ffffff;
-
-    --accent: #b46212;
-    --accent-text: #9a510a;
-    --accent-hover: #7f4207;
-    --accent-tint: rgba(180, 98, 18, 0.1);
-
-    --technical: #0f6b69;
-    --technical-tint: rgba(15, 107, 105, 0.1);
-
-    --danger: #b43429;
-    --danger-text: #b43429;
-    --danger-tint: rgba(180, 52, 41, 0.1);
-
-    --border: #dcd6c9;
-    --border-strong: #767168;
-    --focus-ring: #b46212;
-    --selection-bg: rgba(180, 98, 18, 0.2);
-    --selection-ink: #171614;
-
-    --shadow-sm: 0 2px 10px rgba(23, 22, 20, 0.06);
-    --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.08);
-  }
+  --shadow-sm: 0 2px 10px rgba(20, 22, 26, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 22, 26, 0.08);
 }

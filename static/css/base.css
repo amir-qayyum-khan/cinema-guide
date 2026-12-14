@@ -1,3 +1,13 @@
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 160ms;
+  animation-timing-function: ease-out;
+}
+
 *,
 *::before,
 *::after {
@@ -11,6 +21,8 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top, 0px) + var(--space-6));
   scrollbar-color: var(--border-strong) var(--bg-ground);
+  scrollbar-width: thin;
+  accent-color: var(--accent-text);
 }
 
 body {
@@ -38,14 +50,17 @@ main {
 }
 
 input,
-textarea {
+textarea,
+[contenteditable] {
   caret-color: var(--accent-text);
 }
 
 h1,
 h2,
 h3,
-h4 {
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
   font-weight: 600;
   color: var(--ink);
@@ -80,6 +95,14 @@ h4 {
 p {
   margin-top: 0;
   margin-bottom: var(--space-4);
+}
+
+p,
+li,
+dd,
+figcaption,
+blockquote {
+  text-wrap: pretty;
 }
 
 ul,
@@ -146,7 +169,13 @@ td,
 th,
 .stat-value,
 .timecode,
-.word-count {
+.word-count,
+.badge,
+.category-count,
+.filter-count,
+.formula-step,
+.spec-value,
+.hero-stats {
   font-variant-numeric: tabular-nums;
 }
 
@@ -236,15 +265,12 @@ main:focus {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-
   *:active {
     transform: none !important;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
   }
 }
