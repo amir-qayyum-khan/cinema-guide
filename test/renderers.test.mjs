@@ -18,6 +18,8 @@ import { renderHomePage } from '../src/pages/home.mjs';
 import { renderCategoryPage, renderTechniquesMasterIndex } from '../src/pages/techniques-index.mjs';
 import { renderTechniquePage } from '../src/pages/technique-detail.mjs';
 import { renderToolGuidePage, renderToolsIndexPage } from '../src/pages/tools.mjs';
+import { renderEmotionsPage } from '../src/pages/emotions.mjs';
+import { renderMistakesPage } from '../src/pages/mistakes.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -506,5 +508,61 @@ describe('renderToolsIndexPage and renderToolGuidePage', () => {
     assert.ok(runwayHtml.includes('No individual catalogue entries currently require Runway-specific overrides'));
 
     assert.throws(() => renderToolGuidePage('unknown', realSiteData), /Unknown tool/);
+  });
+});
+
+describe('renderEmotionsPage and renderMistakesPage', () => {
+  it('renders emotions page with filter, anchors, visual phrasing, unique tab ids, mistakes, and sources', () => {
+    const realSiteData = loadSiteData();
+    const html = renderEmotionsPage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+    assert.ok(h1Matches[0].includes('I want it to feel'));
+
+    assert.ok(html.includes('data-filter-input'));
+    assert.ok(html.includes('data-filter-empty'));
+
+    for (const emotion of realSiteData.emotions) {
+      assert.ok(html.includes(`id="${emotion.id}"`), `Missing emotion anchor ${emotion.id}`);
+      assert.ok(html.includes(escapeHtml(emotion.name)));
+      assert.ok(html.includes(escapeHtml(emotion.definition)));
+      assert.ok(html.includes(escapeHtml(emotion.effect)));
+      assert.ok(html.includes(escapeHtml(emotion.phrasing)));
+      assert.ok(html.includes(`id="tab-${emotion.id}-kling"`), `Missing unique tab id for ${emotion.id}`);
+    }
+
+    // Ensure no duplicate id attributes across the entire emotions page
+    const idAttrs = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(idAttrs.length, new Set(idAttrs).size, 'Duplicate id attributes found in emotions page');
+  });
+
+  it('renders mistakes page with all failure modes and filterable conflict matrix links', () => {
+    const realSiteData = loadSiteData();
+    const html = renderMistakesPage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('data-filter-input'));
+
+    for (const failure of realSiteData.failures) {
+      assert.ok(html.includes(`id="${failure.id}"`), `Missing failure anchor ${failure.id}`);
+      assert.ok(html.includes(escapeHtml(failure.name)));
+      assert.ok(html.includes(escapeHtml(failure.definition)));
+      assert.ok(html.includes(escapeHtml(failure.phrasing)));
+      assert.ok(html.includes(`id="tab-${failure.id}-kling"`));
+    }
+
+    for (const conflict of realSiteData.conflicts) {
+      const entryA = realSiteData.byId.get(conflict.a);
+      const entryB = realSiteData.byId.get(conflict.b);
+      assert.ok(entryA && entryB);
+      assert.ok(html.includes(escapeHtml(conflict.reason)));
+      assert.ok(html.includes(escapeHtml(conflict.fix)));
+      assert.ok(html.includes(`href="${techniqueUrl(entryA)}"`), `Missing link for ${conflict.a}`);
+      assert.ok(html.includes(`href="${techniqueUrl(entryB)}"`), `Missing link for ${conflict.b}`);
+    }
+
+    const idAttrs = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(idAttrs.length, new Set(idAttrs).size, 'Duplicate id attributes found in mistakes page');
   });
 });
