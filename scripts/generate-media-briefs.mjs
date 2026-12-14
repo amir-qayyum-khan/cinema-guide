@@ -96,8 +96,11 @@ export function buildMediaBriefs(siteData) {
 
       const aspectRatio = aspectRatioForEntry(entry, group.aspect_ratio);
 
+      const anchor = group.subject_anchor.trim().replace(/\.+$/, '');
+
       if (group.expandIntensity && Array.isArray(entry.intensity) && entry.intensity.length > 0) {
         for (const step of entry.intensity) {
+          const phrasing = step.phrasing.trim().replace(/\.+$/, '');
           batch1.push({
             id: `${entry.id}-${step.level}`,
             entry_id: entry.id,
@@ -109,10 +112,11 @@ export function buildMediaBriefs(siteData) {
             subject_anchor: group.subject_anchor,
             aspect_ratio: aspectRatio,
             target_file: `/assets/examples/${entry.id}-${step.level}.webp`,
-            prompt: `${group.subject_anchor}, ${step.phrasing}.`,
+            prompt: `${anchor}, ${phrasing}.`,
           });
         }
       } else {
+        const phrasing = entry.phrasing.trim().replace(/\.+$/, '');
         batch1.push({
           id: entry.id,
           entry_id: entry.id,
@@ -123,7 +127,7 @@ export function buildMediaBriefs(siteData) {
           subject_anchor: group.subject_anchor,
           aspect_ratio: aspectRatio,
           target_file: `/assets/examples/${entry.id}.webp`,
-          prompt: entry.example_prompt.trim(),
+          prompt: `${anchor}, ${phrasing}.`,
         });
       }
     }

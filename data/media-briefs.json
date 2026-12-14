@@ -16,7 +16,7 @@
       "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/extreme-close-up.webp",
-      "prompt": "Extreme close-up on a green eye with a faint reflection of a window, pupil slowly contracting, macro detail, static camera."
+      "prompt": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp, extreme close-up on the eyes."
     },
     {
       "id": "close-up",
@@ -28,7 +28,7 @@
       "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/close-up.webp",
-      "prompt": "Close-up on a young soldier's face as he reads a letter, eyes glistening, soft window light from the left, shallow depth of field, locked-off camera."
+      "prompt": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp, close-up on her face."
     },
     {
       "id": "medium-shot",
@@ -40,7 +40,7 @@
       "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/medium-shot.webp",
-      "prompt": "Medium shot of a chef tasting soup, framed from the waist up, steam rising, warm kitchen light, shallow depth of field."
+      "prompt": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp, medium shot, framed from the waist up."
     },
     {
       "id": "wide-shot",
@@ -52,7 +52,7 @@
       "subject_anchor": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/wide-shot.webp",
-      "prompt": "Wide shot of a baker walking between long steel tables in an empty pre-dawn bakery, full figure visible, warm tungsten pools against blue window light."
+      "prompt": "Lone watchmaker at a wooden workbench lit by a warm brass desk lamp, wide shot showing the full figure within the room."
     },
     {
       "id": "low-angle",
@@ -64,7 +64,7 @@
       "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/low-angle.webp",
-      "prompt": "Low angle looking up at a general in a dark greatcoat against a storm sky, hard backlight, medium shot, static camera."
+      "prompt": "Coat-clad detective standing beneath an elevated train overpass at dusk, low angle looking up at the figure."
     },
     {
       "id": "eye-level-angle",
@@ -76,7 +76,7 @@
       "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/eye-level-angle.webp",
-      "prompt": "Eye-level angle, a market vendor arranging oranges, natural morning light, medium shot, static camera."
+      "prompt": "Coat-clad detective standing beneath an elevated train overpass at dusk, eye-level angle, camera at the subject's eye height."
     },
     {
       "id": "high-angle",
@@ -88,7 +88,7 @@
       "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/high-angle.webp",
-      "prompt": "High angle looking down on a boy sitting alone on the school steps, long shadows, medium wide shot, slow drift downward."
+      "prompt": "Coat-clad detective standing beneath an elevated train overpass at dusk, high angle looking down on the character."
     },
     {
       "id": "dutch-angle",
@@ -100,7 +100,7 @@
       "subject_anchor": "Coat-clad detective standing beneath an elevated train overpass at dusk",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/dutch-angle.webp",
-      "prompt": "Dutch angle tilted 20 degrees on a man standing in a flickering corridor, medium close-up, cold green fluorescent light, slow push-in."
+      "prompt": "Coat-clad detective standing beneath an elevated train overpass at dusk, Dutch angle with the horizon tilted about 15 degrees."
     },
     {
       "id": "lens-24mm",
@@ -112,7 +112,7 @@
       "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/lens-24mm.webp",
-      "prompt": "Handheld 24mm shot following a courier through a crowded market, stalls pressing in on both sides, midday sun."
+      "prompt": "Subject standing in the centre of a rain-damp alley with distant neon signage, 24mm lens, roomy wide perspective with strong depth."
     },
     {
       "id": "lens-50mm",
@@ -124,7 +124,7 @@
       "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/lens-50mm.webp",
-      "prompt": "Medium shot on a 50mm lens of a barista pouring latte art, natural proportions, soft morning window light."
+      "prompt": "Subject standing in the centre of a rain-damp alley with distant neon signage, shot on a 50mm lens, natural proportions."
     },
     {
       "id": "lens-85mm",
@@ -136,7 +136,7 @@
       "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/lens-85mm.webp",
-      "prompt": "Close-up of an elderly woman laughing, 85mm portrait lens, creamy blurred garden behind, golden afternoon light."
+      "prompt": "Subject standing in the centre of a rain-damp alley with distant neon signage, 85mm portrait lens, flattering proportions, soft blurred background."
     },
     {
       "id": "lens-anamorphic",
@@ -148,7 +148,7 @@
       "subject_anchor": "Subject standing in the centre of a rain-damp alley with distant neon signage",
       "aspect_ratio": "21:9",
       "target_file": "/assets/examples/lens-anamorphic.webp",
-      "prompt": "Anamorphic widescreen shot of a lone car on a rain-soaked night street, oval bokeh from neon signs, a long horizontal blue flare off the headlights."
+      "prompt": "Subject standing in the centre of a rain-damp alley with distant neon signage, anamorphic lens, 2.39:1 widescreen, oval bokeh and horizontal blue lens flares."
     },
     {
       "id": "light-hard",
@@ -160,7 +160,7 @@
       "subject_anchor": "Portrait subject seated beside an interior studio window",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-hard.webp",
-      "prompt": "Close-up of a boxer in a locker room, hard light from a bare bulb above, crisp black shadows under his brow and jaw."
+      "prompt": "Portrait subject seated beside an interior studio window, hard light with crisp sharp-edged shadows."
     },
     {
       "id": "light-soft",
@@ -172,7 +172,7 @@
       "subject_anchor": "Portrait subject seated beside an interior studio window",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-soft.webp",
-      "prompt": "Close-up of a mother holding a baby by a large window, soft diffused daylight wrapping around both faces, gentle feathered shadows."
+      "prompt": "Portrait subject seated beside an interior studio window, soft diffused light wrapping gently around her face."
     },
     {
       "id": "light-high-key",
@@ -184,7 +184,7 @@
       "subject_anchor": "Character seated at a minimalist table in an interior room",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-high-key.webp",
-      "prompt": "Wide shot of a bright kitchen at breakfast, high-key lighting, soft even light everywhere, minimal shadows, cheerful."
+      "prompt": "Character seated at a minimalist table in an interior room, high-key lighting, bright and even with soft minimal shadows."
     },
     {
       "id": "light-low-key",
@@ -196,7 +196,7 @@
       "subject_anchor": "Character seated at a minimalist table in an interior room",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-low-key.webp",
-      "prompt": "Medium shot of a detective at a desk in a dark office, low-key lighting, one pool of light on his face, the rest falling into deep shadow."
+      "prompt": "Character seated at a minimalist table in an interior room, low-key lighting, deep shadows and a single pool of light."
     },
     {
       "id": "light-rembrandt",
@@ -208,7 +208,7 @@
       "subject_anchor": "Side-turned figure framed in a darkened studio room",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-rembrandt.webp",
-      "prompt": "Close-up of an old sea captain, Rembrandt lighting, a small triangle of light under his shadowed eye, dark painterly background."
+      "prompt": "Side-turned figure framed in a darkened studio room, Rembrandt lighting with a small triangle of light on the shadowed cheek."
     },
     {
       "id": "light-silhouette",
@@ -220,7 +220,7 @@
       "subject_anchor": "Side-turned figure framed in a darkened studio room",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/light-silhouette.webp",
-      "prompt": "Wide shot of a lone hiker silhouetted on a ridge against a blazing orange sunset sky, the figure a solid black shape, long shadow behind."
+      "prompt": "Side-turned figure framed in a darkened studio room, a silhouette against a bright sunset sky, the figure reading as a solid black shape."
     },
     {
       "id": "atm-rain-light",
@@ -310,7 +310,7 @@
       "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/tod-golden-hour.webp",
-      "prompt": "Wide shot of a couple dancing slowly in a wheat field at golden hour, warm low sun, long soft shadows, glowing rim light on their hair."
+      "prompt": "Coastal stone lookout overlooking the sea along a quiet cliff path, golden hour, warm low sun, long soft shadows, glowing rim light."
     },
     {
       "id": "tod-blue-hour",
@@ -322,7 +322,7 @@
       "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/tod-blue-hour.webp",
-      "prompt": "Wide shot from a rooftop overlooking a city in blue hour, deep blue sky, window lights just turning on, a woman leaning on the railing."
+      "prompt": "Coastal stone lookout overlooking the sea along a quiet cliff path, blue hour twilight, deep blue sky and glowing city lights."
     },
     {
       "id": "tod-midday",
@@ -334,7 +334,7 @@
       "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/tod-midday.webp",
-      "prompt": "Wide shot of two gunmen facing each other in a dusty street at midday, harsh overhead sun, short sharp shadows, squinting eyes."
+      "prompt": "Coastal stone lookout overlooking the sea along a quiet cliff path, harsh midday sun overhead, short sharp shadows."
     },
     {
       "id": "tod-night",
@@ -346,7 +346,7 @@
       "subject_anchor": "Coastal stone lookout overlooking the sea along a quiet cliff path",
       "aspect_ratio": "16:9",
       "target_file": "/assets/examples/tod-night.webp",
-      "prompt": "Wide shot of an empty parking lot at night lit by a single sodium streetlamp and a pale moon, long shadows, wet asphalt."
+      "prompt": "Coastal stone lookout overlooking the sea along a quiet cliff path, night scene lit by streetlamps and a cool moon."
     }
   ],
   "batch2": [

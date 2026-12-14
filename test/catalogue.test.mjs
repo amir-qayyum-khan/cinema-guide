@@ -419,6 +419,30 @@ describe('buildMediaBriefs', () => {
       assert.ok(batch1EntryIds.has(id) || batch2EntryIds.has(id), `Missing technique ${id} in briefs`);
     }
 
+    for (const item of briefs.batch1) {
+      const entry = siteData.byId.get(item.entry_id);
+      const anchor = item.subject_anchor.trim().replace(/\.+$/, '');
+      const expectedPhrasing = item.intensity_level
+        ? entry.intensity.find((s) => s.level === item.intensity_level)?.phrasing
+        : entry.phrasing;
+      assert.ok(expectedPhrasing, `Missing phrasing for ${item.id}`);
+      const cleanPhrasing = expectedPhrasing.trim().replace(/\.+$/, '');
+      assert.ok(
+        item.prompt.startsWith(anchor),
+        `Batch 1 brief ${item.id} prompt must start with subject_anchor "${anchor}": ${item.prompt}`
+      );
+      assert.ok(
+        item.prompt.includes(cleanPhrasing),
+        `Batch 1 brief ${item.id} prompt must include phrasing "${cleanPhrasing}": ${item.prompt}`
+      );
+    }
+
+    const shotSizes = briefs.batch1.filter((b) => b.pair_group === 'compare-shot-sizes');
+    assert.equal(shotSizes.length, 4);
+    for (const item of shotSizes) {
+      assert.ok(item.prompt.includes('Lone watchmaker at a wooden workbench lit by a warm brass desk lamp'));
+    }
+
     for (const item of [...briefs.batch1, ...briefs.batch2]) {
       assert.ok(siteData.byId.has(item.entry_id), `Unknown entry_id ${item.entry_id}`);
       assert.equal(typeof item.prompt, 'string');
