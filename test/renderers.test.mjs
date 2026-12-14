@@ -167,6 +167,13 @@ describe('renderPage layout shell', () => {
     assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
     assert.match(html, /<button[^>]*type="button"[^>]*data-theme-toggle[^>]*aria-label="Light theme"[^>]*>/);
     assert.match(html, /id="copy-status"[^>]*role="status"[^>]*aria-live="polite"[^>]*class="sr-only"/);
+    assert.ok(html.includes('<nav class="nav-primary" aria-label="Primary">'));
+    assert.ok(html.includes('<nav aria-label="Mobile navigation"><ul class="nav-drawer-list">'));
+    assert.match(baseCss, /scroll-padding-top:\s*calc\(var\(--header-height\)\s*\+\s*env\(safe-area-inset-top,\s*0px\)\s*\+\s*var\(--space-6\)\)/);
+    assert.match(componentsCss, /\.nav-primary\s*\{\s*display:\s*none;\s*\}/);
+    assert.equal(/\.nav-drawer\s*\{\s*position:\s*relative;/.test(componentsCss), false);
+    assert.match(componentsCss, /\.nav-drawer-panel\s*\{[\s\S]*?position:\s*absolute;[\s\S]*?top:\s*100%;/);
+    assert.match(componentsCss, /\.glossary-group\s*\{[\s\S]*?scroll-margin-top:\s*calc\(var\(--header-height\)\s*\+\s*env\(safe-area-inset-top,\s*0px\)\s*\+\s*5rem\);/);
   });
 
   it('renders breadcrumbs when provided and omits them when empty', () => {
@@ -756,10 +763,14 @@ describe('meta-files, buildSite, and preview server', () => {
         })
       );
 
+      const mediaManifestPath = path.join(tmpRoot, 'media-manifest.json');
+      fs.writeFileSync(mediaManifestPath, JSON.stringify({ version: 1, items: [] }));
+
       const summary = await buildSite({
         distDir,
         catalogueDir: FIXTURE_DIR,
         manifestPath,
+        mediaManifestPath,
         sourceSkillDir: path.join(tmpRoot, 'absent-skill'),
         strictSource: false,
       });

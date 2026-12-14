@@ -168,8 +168,12 @@
   border-radius: var(--radius-xs);
 }
 
-.nav-links {
+.nav-primary {
   display: none;
+}
+
+.nav-links {
+  display: flex;
   align-items: center;
   gap: var(--space-1);
   list-style: none;
@@ -280,10 +284,6 @@
 
 /* Mobile <details> Drawer (Zero-JS progressive navigation) */
 
-.nav-drawer {
-  position: relative;
-}
-
 .nav-drawer-toggle {
   display: inline-flex;
   align-items: center;
@@ -317,8 +317,8 @@
 }
 
 .nav-drawer-panel {
-  position: fixed;
-  top: calc(var(--header-height) + env(safe-area-inset-top, 0px));
+  position: absolute;
+  top: 100%;
   left: 0;
   right: 0;
   z-index: 95;
@@ -365,6 +365,10 @@
 }
 
 @media (min-width: 960px) {
+  .nav-primary {
+    display: block;
+  }
+
   .nav-links {
     display: flex;
   }
@@ -1553,6 +1557,7 @@ a.badge::before {
 
 .glossary-group {
   margin-top: var(--space-8);
+  scroll-margin-top: calc(var(--header-height) + env(safe-area-inset-top, 0px) + 5rem);
 }
 
 .glossary-group-heading {

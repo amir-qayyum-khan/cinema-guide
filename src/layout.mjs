@@ -104,7 +104,7 @@ export function renderPage({
     '<header class="site-header">' +
     '<div class="container nav-inner">' +
     `<a class="site-brand" href="/">${renderBrandMark()}<span>${escapeHtml(SITE_TITLE)}</span></a>` +
-    '<nav aria-label="Primary">' +
+    '<nav class="nav-primary" aria-label="Primary">' +
     `<ul class="nav-links">${desktopLinks}</ul>` +
     '</nav>' +
     '<div class="nav-actions">' +
@@ -113,9 +113,9 @@ export function renderPage({
     '<details class="nav-drawer">' +
     '<summary class="nav-drawer-toggle">Menu</summary>' +
     '<div class="nav-drawer-panel">' +
-    `<ul class="nav-drawer-list">${mobileLinks}` +
+    `<nav aria-label="Mobile navigation"><ul class="nav-drawer-list">${mobileLinks}` +
     `<li><a href="${escapeAttr(SKILL_REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub Skill Repo</a></li>` +
-    '</ul>' +
+    '</ul></nav>' +
     '</div>' +
     '</details>' +
     '</div>' +
