@@ -94,6 +94,7 @@ export function renderPage({
     '<meta property="og:type" content="website">' +
     `<meta property="og:url" content="${escapeAttr(canonicalUrl)}">` +
     '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">' +
+    "<script>\ntry{var t=localStorage.getItem('cinema-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}\n</script>" +
     '<link rel="stylesheet" href="/css/tokens.css">' +
     '<link rel="stylesheet" href="/css/base.css">' +
     '<link rel="stylesheet" href="/css/components.css">' +

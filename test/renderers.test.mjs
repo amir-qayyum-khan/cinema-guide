@@ -117,9 +117,13 @@ describe('renderPage layout shell', () => {
     assert.ok(html.includes('<meta property="og:description" content="Guide to key, fill, and motivated light setups.">'));
     assert.ok(html.includes('<meta property="og:type" content="website">'));
     assert.ok(html.includes('<link rel="icon" href="/assets/favicon.svg"'));
+    const themeScriptIdx = html.indexOf("localStorage.getItem('cinema-theme')");
+    const tokensCssIdx = html.indexOf('href="/css/tokens.css"');
+    assert.ok(themeScriptIdx !== -1 && tokensCssIdx !== -1 && themeScriptIdx < tokensCssIdx);
     assert.ok(html.includes('href="/css/tokens.css"'));
     assert.ok(html.includes('href="/css/base.css"'));
     assert.ok(html.includes('href="/css/components.css"'));
+    assert.ok(html.includes('<script type="module" src="/js/site.js"></script>'));
   });
 
   it('includes skip link, main landmark, nav links, external repo link, theme toggle, and live region', () => {
@@ -769,6 +773,8 @@ describe('meta-files, buildSite, and preview server', () => {
       assert.ok(fs.existsSync(path.join(distDir, 'glossary/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'skill/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'css/tokens.css')));
+      assert.ok(fs.existsSync(path.join(distDir, 'js/site.js')));
+      assert.ok(fs.statSync(path.join(distDir, 'js/site.js')).size < 4096);
       assert.ok(fs.existsSync(path.join(distDir, 'assets/favicon.svg')));
 
       server = createPreviewServer({ distDir });
