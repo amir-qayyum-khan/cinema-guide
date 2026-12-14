@@ -760,6 +760,30 @@
       "prompt_used": "Motion-controlled macro move across a watch face, perfectly repeatable and smooth, hard raking light, high detail.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "fpv-drone-rig",
+      "entry_id": "fpv-drone-rig",
+      "variant_label": "FPV drone rig",
+      "file": "/assets/examples/fpv-drone-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "FPV drone-mounted camera diving through a derelict warehouse, banking around columns, fast movement, dusty shafts of light.",
+      "prompt_used": "FPV drone-mounted camera diving through a derelict warehouse, banking around columns, fast movement, dusty shafts of light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "telescopic-crane-rig",
+      "entry_id": "telescopic-crane-rig",
+      "variant_label": "Telescopic crane",
+      "file": "/assets/examples/telescopic-crane-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Telescopic crane move gliding forward through a party then rising over the crowd, a long flowing path, warm club light.",
+      "prompt_used": "Telescopic crane move gliding forward through a party then rising over the crowd, a long flowing path, warm club light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
