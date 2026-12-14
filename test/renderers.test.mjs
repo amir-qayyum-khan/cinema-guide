@@ -165,7 +165,7 @@ describe('renderPage layout shell', () => {
 
     assert.match(html, /href="\/tools\/"[^>]*aria-current="page"/);
     assert.ok(html.includes('href="https://github.com/amir-qayyum-khan/cinema-skill"'));
-    assert.match(html, /<button[^>]*type="button"[^>]*data-theme-toggle[^>]*>/);
+    assert.match(html, /<button[^>]*type="button"[^>]*data-theme-toggle[^>]*aria-label="Light theme"[^>]*>/);
     assert.match(html, /id="copy-status"[^>]*role="status"[^>]*aria-live="polite"[^>]*class="sr-only"/);
   });
 
@@ -441,6 +441,8 @@ describe('renderTechniquePage', () => {
     }
     assert.match(html, /role="tab"[^>]*aria-selected="true"[^>]*tabindex="0"/);
     assert.ok(html.includes('Negative prompt'));
+    assert.ok(html.includes('data-copy-label="Kling prompt"'));
+    assert.ok(html.includes(`data-copy-label="${rainEntry.name} phrasing"`));
 
     // Conflicts with tod-golden-hour
     assert.ok(html.includes('href="/techniques/time-of-day/tod-golden-hour/"'));

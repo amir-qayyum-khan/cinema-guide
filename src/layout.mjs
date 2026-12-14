@@ -109,7 +109,7 @@ export function renderPage({
     '</nav>' +
     '<div class="nav-actions">' +
     `<a class="btn btn-ghost nav-github" href="${escapeAttr(SKILL_REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub</a>` +
-    '<button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">Theme</button>' +
+    '<button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Light theme">Theme</button>' +
     '<details class="nav-drawer">' +
     '<summary class="nav-drawer-toggle">Menu</summary>' +
     '<div class="nav-drawer-panel">' +

@@ -35,7 +35,7 @@ export function renderSkillPage(siteData) {
       renderCopyButton({
         text: item.command,
         label: 'Copy command',
-        copyLabel: item.label,
+        copyLabel: `${item.label} command`,
       }) +
       '</div>' +
       `<pre class="prompt-code"><code>${escapeHtml(item.command)}</code></pre>` +

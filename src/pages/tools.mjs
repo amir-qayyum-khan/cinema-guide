@@ -219,7 +219,7 @@ export function renderToolGuidePage(toolKey, siteData) {
       renderCopyButton({
         text: samplePromptObj.prompt,
         label: `Copy ${meta.title} example`,
-        copyLabel: `${meta.title} example`,
+        copyLabel: `${meta.title} example prompt`,
       }) +
       '</div>' +
       `<pre class="prompt-code"><code>${escapeHtml(samplePromptObj.prompt)}</code></pre>` +

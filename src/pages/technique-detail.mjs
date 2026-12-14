@@ -98,7 +98,7 @@ export function renderPromptWorkbench(prompts, { idPrefix, ariaLabel = 'Per-tool
         renderCopyButton({
           text: item.prompt,
           label: `Copy ${item.label} prompt`,
-          copyLabel: `${item.label}`,
+          copyLabel: `${item.label} prompt`,
         }) +
         '</div>' +
         `<pre class="prompt-code"><code>${escapeHtml(item.prompt)}</code></pre>` +
@@ -197,7 +197,7 @@ function renderIntensitySection(entry) {
         renderCopyButton({
           text: step.phrasing,
           label: 'Copy phrasing',
-          copyLabel: `${entry.name} (${step.level})`,
+          copyLabel: `${entry.name} (${step.level}) phrasing`,
         }) +
         '</li>'
       );
@@ -315,7 +315,7 @@ export function renderTechniquePage(entry, siteData) {
     renderCopyButton({
       text: entry.phrasing,
       label: 'Copy phrasing',
-      copyLabel: entry.name,
+      copyLabel: `${entry.name} phrasing`,
     }) +
     '</div>' +
     '</section>' +

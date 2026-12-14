@@ -67,7 +67,7 @@ export function renderMultiShotPage(siteData) {
       renderCopyButton({
         text: shot.prompt,
         label: 'Copy shot prompt',
-        copyLabel: shot.step,
+        copyLabel: `${shot.step} prompt`,
       }) +
       '</div>' +
       `<p class="card-desc"><strong>Continuity join:</strong> ${escapeHtml(shot.join)}</p>` +
