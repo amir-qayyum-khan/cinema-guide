@@ -1,0 +1,18 @@
+{
+  "name": "cinema-guide",
+  "version": "0.1.0",
+  "description": "Static cinematography guide for AI video creators, generated from the cinema-skill catalogue",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "sync:catalogue": "node scripts/sync-catalogue.mjs",
+    "check:drift": "node scripts/check-catalogue-drift.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:a11y": "node scripts/check-a11y.mjs",
+    "media:briefs": "node scripts/generate-media-briefs.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
