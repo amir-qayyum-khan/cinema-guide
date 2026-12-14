@@ -349,6 +349,12 @@ describe('renderTechniquesMasterIndex and renderCategoryPage', () => {
     assert.ok(html.includes('aria-label="Breadcrumb"'));
     assert.ok(html.includes('href="/techniques/"'));
 
+    assert.ok(html.includes('<h2 class="technique-card-title">'));
+    assert.equal(html.includes('<h3 class="technique-card-title">'), false);
+
+    const masterHtml = renderTechniquesMasterIndex(cloned);
+    assert.ok(masterHtml.includes('<h3 class="technique-card-title">'));
+
     const entry = lightingEntries[0];
     assert.ok(html.includes(entry.name));
     assert.ok(html.includes(entry.definition));

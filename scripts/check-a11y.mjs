@@ -165,6 +165,16 @@ function checkHtmlFile(relFile, html, errors, stats) {
     errors.push(`${relFile}: empty <h1> heading`);
   }
 
+  const headingLevels = [...bodyStripped.matchAll(/<h([1-6])\b/gi)].map((m) => Number(m[1]));
+  for (let i = 1; i < headingLevels.length; i += 1) {
+    if (headingLevels[i] > headingLevels[i - 1] + 1) {
+      errors.push(
+        `${relFile}: skipped heading level (<h${headingLevels[i - 1]}> followed by <h${headingLevels[i]}>)`
+      );
+      break;
+    }
+  }
+
   const imgTags = bodyStripped.match(/<img\b[^>]*>/gi) || [];
   for (const img of imgTags) {
     stats.checkedImages += 1;

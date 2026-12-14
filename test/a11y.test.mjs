@@ -148,6 +148,18 @@ describe('checkDistA11y', () => {
     }
   });
 
+  it('reports skipped heading levels such as h1 followed directly by h3', () => {
+    const skippedHtml = VALID_HTML.replace('<h1>Heading</h1>', '<h1>Heading</h1><h3>Skipped</h3>');
+    const dir = createFixtureDist({ html: skippedHtml });
+    try {
+      const res = checkDistA11y(dir);
+      assert.equal(res.ok, false);
+      assert.ok(res.errors.some((e) => /heading level/i.test(e)));
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
   it('passes across every file in the real built dist directory', () => {
     assert.ok(fs.existsSync(REAL_DIST), 'Expected real dist/ directory to exist (run npm run build)');
     const res = checkDistA11y(REAL_DIST);

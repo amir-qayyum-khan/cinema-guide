@@ -2,7 +2,7 @@ import { TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { categoryUrl, escapeAttr, escapeHtml, techniqueUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
 
-function renderTechniqueCard(entry, categoryTitle, siteData, { showCategoryBadge = false } = {}) {
+function renderTechniqueCard(entry, categoryTitle, siteData, { showCategoryBadge = false, headingTag = 'h3' } = {}) {
   const mediaItem = siteData.mediaByEntryId?.get(entry.id)?.[0] || null;
   const conflictsCount = siteData.conflictsById?.get(entry.id)?.length || 0;
   const searchBlob = `${entry.name} ${entry.definition} ${entry.phrasing} ${categoryTitle}`.toLowerCase();
@@ -30,7 +30,7 @@ function renderTechniqueCard(entry, categoryTitle, siteData, { showCategoryBadge
     `<a class="technique-card" href="${escapeAttr(techniqueUrl(entry))}" data-filter-item data-filter-category="${escapeAttr(entry.category)}" data-filter-text="${escapeAttr(searchBlob)}">` +
     thumbHtml +
     metaStrip +
-    `<h3 class="technique-card-title">${escapeHtml(entry.name)}</h3>` +
+    `<${headingTag} class="technique-card-title">${escapeHtml(entry.name)}</${headingTag}>` +
     `<p class="technique-card-desc">${escapeHtml(entry.definition)}</p>` +
     `<code class="technique-card-phrase">${escapeHtml(entry.phrasing)}</code>` +
     '</a>'
@@ -136,7 +136,12 @@ export function renderTechniquesMasterIndex(siteData) {
  */
 export function renderCategoryPage(categoryMeta, entries, siteData) {
   const cardsHtml = entries
-    .map((entry) => renderTechniqueCard(entry, categoryMeta.shortTitle, siteData, { showCategoryBadge: false }))
+    .map((entry) =>
+      renderTechniqueCard(entry, categoryMeta.shortTitle, siteData, {
+        showCategoryBadge: false,
+        headingTag: 'h2',
+      })
+    )
     .join('');
 
   const bodyHtml =
