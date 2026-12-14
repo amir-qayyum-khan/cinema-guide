@@ -784,6 +784,18 @@
       "prompt_used": "Telescopic crane move gliding forward through a party then rising over the crowd, a long flowing path, warm club light.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "body-mount-rig",
+      "entry_id": "body-mount-rig",
+      "variant_label": "Body-mount rig (Snorricam)",
+      "file": "/assets/examples/body-mount-rig.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Body-mounted camera pointed at a man's face as he walks through a night street, background swaying, neon colors.",
+      "prompt_used": "Body-mounted camera pointed at a man's face as he walks through a night street, background swaying, neon colors.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
