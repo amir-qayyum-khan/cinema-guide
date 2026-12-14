@@ -21,7 +21,7 @@ jobs:
           path: cinema-guide
 
       - name: Checkout cinema-skill (optional strict drift source)
-        if: vars.SKILL_REPO != ''
+        if: vars.SKILL_REPO != '' && (github.event_name != 'pull_request' || !github.event.pull_request.head.repo.fork)
         uses: actions/checkout@v4
         with:
           repository: ${{ vars.SKILL_REPO }}
@@ -34,19 +34,21 @@ jobs:
           node-version: '24'
 
       - name: Check catalogue drift (strict upstream source)
-        if: vars.SKILL_REPO != ''
+        if: vars.SKILL_REPO != '' && (github.event_name != 'pull_request' || !github.event.pull_request.head.repo.fork)
         run: npm run check:drift -- --source ../cenima-skill --strict-source
 
       - name: Check catalogue drift (pinned manifest integrity)
-        if: vars.SKILL_REPO == ''
+        if: vars.SKILL_REPO == '' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork)
+        env:
+          CATALOGUE_UPSTREAM_PACKAGE_JSON_URL: https://raw.githubusercontent.com/amir-qayyum-khan/cinema-skill/main/package.json
         run: npm run check:drift
 
       - name: Build static site (strict upstream source)
-        if: vars.SKILL_REPO != ''
+        if: vars.SKILL_REPO != '' && (github.event_name != 'pull_request' || !github.event.pull_request.head.repo.fork)
         run: npm run build -- --source ../cenima-skill --strict-source
 
       - name: Build static site
-        if: vars.SKILL_REPO == ''
+        if: vars.SKILL_REPO == '' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork)
         run: npm run build
 
       - name: Run unit and integration tests

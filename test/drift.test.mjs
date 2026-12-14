@@ -2,6 +2,7 @@ import { describe, it, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -156,5 +157,35 @@ describe('checkCatalogueDrift', () => {
       strictSource: false,
     });
     assert.equal(tamperedRes.ok, false);
+  });
+
+  it('does not misreport invalid local manifest catalogue_version as an upstream fetch failure', async () => {
+    const { root, pinnedDir, manifestPath } = setupDriftWorkspace('0.1.0');
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    manifest.catalogue_version = 'not-a-semver';
+    fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+
+    const server = http.createServer((req, res) => {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ name: 'cinema-skill', version: '0.1.0' }));
+    });
+    await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+    const { port } = server.address();
+
+    try {
+      const res = await checkCatalogueDrift({
+        pinnedDir,
+        manifestPath,
+        sourceSkillDir: path.join(root, 'missing-skill'),
+        upstreamPackageJsonUrl: `http://127.0.0.1:${port}/package.json`,
+        strictSource: false,
+      });
+      assert.equal(res.ok, false);
+      assert.ok(res.errors.some((e) => /Manifest catalogue_version invalid/i.test(e)));
+      assert.equal(res.errors.some((e) => /Failed to verify upstream/i.test(e)), false);
+      assert.equal(res.warnings.some((w) => /Failed to verify upstream/i.test(w)), false);
+    } finally {
+      await new Promise((resolve) => server.close(resolve));
+    }
   });
 });

@@ -46,6 +46,8 @@ jobs:
 
       - name: Check catalogue drift (pinned manifest integrity)
         if: vars.SKILL_REPO == ''
+        env:
+          CATALOGUE_UPSTREAM_PACKAGE_JSON_URL: https://raw.githubusercontent.com/amir-qayyum-khan/cinema-skill/main/package.json
         run: npm run check:drift
 
       - name: Build static site (strict upstream source)

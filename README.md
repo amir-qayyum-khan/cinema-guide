@@ -54,7 +54,7 @@ npm run media:briefs
 
 - **CI (`.github/workflows/ci.yml`)**: Runs on every push and pull request. Executes drift check, build, `npm test`, `npm run check:links`, and `npm run check:a11y`.
 - **Pages Deploy (`.github/workflows/deploy.yml`)**: Runs on `push` to `main` (and `workflow_dispatch`), verifies the full build, uploads `dist/`, and deploys via `actions/deploy-pages@v4`.
-- **Optional strict upstream drift check in CI**: Set repository variable `SKILL_REPO` (for example `swiftwf/cinema-skill`) and, if the skill repository is private, secret `SKILL_REPO_TOKEN` so CI checks out the skill repository as a sibling directory and enforces `--strict-source`.
+- **Optional strict upstream drift check in CI**: Set repository variable `SKILL_REPO` (for example `amir-qayyum-khan/cinema-skill`) and, if the skill repository is private, secret `SKILL_REPO_TOKEN` so CI checks out the skill repository as a sibling directory and enforces `--strict-source`.
 
 ### Custom Domain & DNS (`cinema.swiftwf.com`)
 

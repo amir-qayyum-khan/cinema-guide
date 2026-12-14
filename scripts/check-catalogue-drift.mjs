@@ -175,10 +175,16 @@ export async function checkCatalogueDrift({
       }
       const remotePkg = await response.json();
       parseSemver(remotePkg?.version);
-      if (manifest?.catalogue_version && compareSemver(manifest.catalogue_version, remotePkg.version) < 0) {
-        errors.push(
-          `Pinned catalogue_version (${manifest.catalogue_version}) is older than upstream version (${remotePkg.version})`
-        );
+      if (manifest?.catalogue_version) {
+        try {
+          if (compareSemver(manifest.catalogue_version, remotePkg.version) < 0) {
+            errors.push(
+              `Pinned catalogue_version (${manifest.catalogue_version}) is older than upstream version (${remotePkg.version})`
+            );
+          }
+        } catch {
+          // Local manifest version error already recorded above.
+        }
       }
     } catch (err) {
       const msg = `Failed to verify upstream package.json at ${upstreamPackageJsonUrl}: ${err.message}`;
