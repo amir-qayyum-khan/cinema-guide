@@ -29,12 +29,15 @@ import { renderSkillPage } from '../src/pages/skill.mjs';
 import { renderNotFoundPage } from '../src/pages/not-found.mjs';
 import {
   buildSearchIndex,
+  renderCatalogueJson,
   renderCname,
+  renderLlmsFullTxt,
   renderLlmsTxt,
   renderNojekyll,
   renderRobotsTxt,
   renderSearchIndexJson,
   renderSitemapXml,
+  renderTechniqueMarkdown,
 } from '../src/pages/meta-files.mjs';
 import { buildSite } from '../scripts/build.mjs';
 import { createPreviewServer } from '../scripts/preview.mjs';
@@ -818,6 +821,53 @@ describe('meta-files, buildSite, and preview server', () => {
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/tools/kling/'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/shot-sizes/'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/llms-full.txt'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/catalogue.json'));
+    assert.ok(llmsTxt.includes('/techniques/<category>/<id>/index.md'));
+
+    const llmsFull = renderLlmsFullTxt(fixtureSiteData);
+    assert.ok(llmsFull.startsWith('# Cinema for AI Creators\n'));
+    assert.ok(llmsFull.includes('## Tool Guides'));
+    assert.ok(llmsFull.includes('## Techniques'));
+    assert.ok(llmsFull.includes('## Emotions'));
+    assert.ok(llmsFull.includes('## Common Mistakes & Conflicts'));
+    for (const entry of fixtureSiteData.allEntries) {
+      assert.ok(llmsFull.includes(entry.name));
+      assert.ok(llmsFull.includes(entry.example_prompt));
+    }
+
+    const catalogue = JSON.parse(renderCatalogueJson(fixtureSiteData));
+    assert.equal(catalogue.version, fixtureSiteData.manifest.catalogue_version);
+    assert.equal(catalogue.site_url, 'https://cinema.swiftwf.com');
+    assert.equal(catalogue.license, 'CC BY 4.0');
+    assert.equal(catalogue.categories.length, TECHNIQUE_CATEGORIES.length);
+    const lightingCat = catalogue.categories.find((c) => c.slug === 'lighting');
+    assert.ok(lightingCat);
+    assert.ok(lightingCat.entries.length >= 1);
+    assert.equal(
+      lightingCat.entries[0].url,
+      `https://cinema.swiftwf.com${techniqueUrl(lightingCat.entries[0])}`
+    );
+    assert.equal(
+      lightingCat.entries[0].markdown_url,
+      `https://cinema.swiftwf.com${techniqueUrl(lightingCat.entries[0])}index.md`
+    );
+    assert.equal(catalogue.emotions.length, fixtureSiteData.emotions.length);
+    assert.equal(catalogue.failures.length, fixtureSiteData.failures.length);
+    assert.equal(catalogue.conflicts.length, fixtureSiteData.conflicts.length);
+    assert.ok(catalogue.tools.kling && catalogue.tools.flow && catalogue.tools.runway);
+
+    const sampleEntry = fixtureSiteData.byId.get('light-three-point');
+    const md = renderTechniqueMarkdown(sampleEntry, fixtureSiteData);
+    assert.ok(md.startsWith(`# ${sampleEntry.name}\n`));
+    assert.ok(md.includes(`https://cinema.swiftwf.com${techniqueUrl(sampleEntry)}`));
+    assert.ok(md.includes('## Definition'));
+    assert.ok(md.includes(sampleEntry.definition));
+    assert.ok(md.includes('## Prompt Phrasing'));
+    assert.ok(md.includes(sampleEntry.phrasing));
+    assert.ok(md.includes('## Example Prompt'));
+    assert.ok(md.includes(sampleEntry.example_prompt));
+    assert.ok(md.includes('## Common Mistakes'));
   });
 
   it('aborts buildSite when catalogue drift check fails', async () => {
@@ -889,6 +939,8 @@ describe('meta-files, buildSite, and preview server', () => {
       assert.ok(fs.existsSync(path.join(distDir, 'robots.txt')));
       assert.ok(fs.existsSync(path.join(distDir, 'sitemap.xml')));
       assert.ok(fs.existsSync(path.join(distDir, 'llms.txt')));
+      assert.ok(fs.existsSync(path.join(distDir, 'llms-full.txt')));
+      assert.ok(fs.existsSync(path.join(distDir, 'catalogue.json')));
       assert.ok(fs.existsSync(path.join(distDir, 'manifest.webmanifest')));
       assert.ok(fs.existsSync(path.join(distDir, 'search-index.json')));
       assert.ok(fs.existsSync(path.join(distDir, 'assets/og-default.png')));
@@ -901,6 +953,7 @@ describe('meta-files, buildSite, and preview server', () => {
       assert.ok(fs.existsSync(path.join(distDir, 'techniques/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'techniques/lighting/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'techniques/lighting/light-three-point/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'techniques/lighting/light-three-point/index.md')));
       assert.ok(fs.existsSync(path.join(distDir, 'tools/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'tools/kling/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'tools/flow/index.html')));
@@ -932,6 +985,15 @@ describe('meta-files, buildSite, and preview server', () => {
       const jsonRes = await fetch(`${baseUrl}/search-index.json`);
       assert.equal(jsonRes.status, 200);
       assert.match(jsonRes.headers.get('content-type') || '', /application\/json/);
+
+      const catJsonRes = await fetch(`${baseUrl}/catalogue.json`);
+      assert.equal(catJsonRes.status, 200);
+      assert.match(catJsonRes.headers.get('content-type') || '', /application\/json/);
+
+      const mdRes = await fetch(`${baseUrl}/techniques/lighting/light-three-point/index.md`);
+      assert.equal(mdRes.status, 200);
+      assert.match(mdRes.headers.get('content-type') || '', /text\/markdown/);
+      assert.ok((await mdRes.text()).startsWith('# '));
 
       const missingRes = await fetch(`${baseUrl}/does-not-exist/`);
       assert.equal(missingRes.status, 404);

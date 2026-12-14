@@ -4,7 +4,17 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SITE_DOMAIN } from '../src/config.mjs';
 
 const REPO_ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
-const REQUIRED_ROOT_FILES = ['CNAME', '.nojekyll', '404.html', 'robots.txt', 'sitemap.xml', 'llms.txt', 'manifest.webmanifest'];
+const REQUIRED_ROOT_FILES = [
+  'CNAME',
+  '.nojekyll',
+  '404.html',
+  'robots.txt',
+  'sitemap.xml',
+  'llms.txt',
+  'llms-full.txt',
+  'catalogue.json',
+  'manifest.webmanifest',
+];
 const EXTERNAL_SCHEME_RE = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
 function collectFiles(dir, extFilter, out = []) {

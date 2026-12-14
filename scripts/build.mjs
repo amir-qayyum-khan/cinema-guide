@@ -9,12 +9,15 @@ import { renderEmotionsPage } from '../src/pages/emotions.mjs';
 import { renderGlossaryPage } from '../src/pages/glossary.mjs';
 import { renderHomePage } from '../src/pages/home.mjs';
 import {
+  renderCatalogueJson,
   renderCname,
+  renderLlmsFullTxt,
   renderLlmsTxt,
   renderNojekyll,
   renderRobotsTxt,
   renderSearchIndexJson,
   renderSitemapXml,
+  renderTechniqueMarkdown,
 } from '../src/pages/meta-files.mjs';
 import { renderMistakesPage } from '../src/pages/mistakes.mjs';
 import { renderMultiShotPage } from '../src/pages/multi-shot.mjs';
@@ -148,6 +151,11 @@ export async function buildSite({
     emit(categoryUrl(categoryMeta.slug), renderCategoryPage(categoryMeta, entries, siteData));
     for (const entry of entries) {
       emit(techniqueUrl(entry), renderTechniquePage(entry, siteData));
+      fs.writeFileSync(
+        path.join(distDir, 'techniques', entry.category, entry.id, 'index.md'),
+        renderTechniqueMarkdown(entry, siteData),
+        'utf8'
+      );
       techniqueCount += 1;
     }
   }
@@ -175,6 +183,8 @@ export async function buildSite({
   fs.writeFileSync(path.join(distDir, 'robots.txt'), renderRobotsTxt(), 'utf8');
   fs.writeFileSync(path.join(distDir, 'sitemap.xml'), renderSitemapXml(sitemapRoutes, lastmod), 'utf8');
   fs.writeFileSync(path.join(distDir, 'llms.txt'), renderLlmsTxt(siteData), 'utf8');
+  fs.writeFileSync(path.join(distDir, 'llms-full.txt'), renderLlmsFullTxt(siteData), 'utf8');
+  fs.writeFileSync(path.join(distDir, 'catalogue.json'), renderCatalogueJson(siteData), 'utf8');
   fs.writeFileSync(path.join(distDir, 'search-index.json'), renderSearchIndexJson(siteData), 'utf8');
 
   if (staticDir && fs.existsSync(staticDir)) {

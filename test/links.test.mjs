@@ -26,6 +26,8 @@ function createFixtureDist({
   write('robots.txt', 'User-agent: *\nAllow: /\n');
   write('sitemap.xml', '<?xml version="1.0"?><urlset></urlset>\n');
   write('llms.txt', '# Cinema for AI Creators\n');
+  write('llms-full.txt', '# Cinema for AI Creators — Full Reference\n');
+  write('catalogue.json', '{"version":"0.1.0","categories":[]}\n');
   write('manifest.webmanifest', '{"name":"Cinema for AI Creators"}\n');
   write('index.html', indexHtml);
   write('about/index.html', aboutHtml);
