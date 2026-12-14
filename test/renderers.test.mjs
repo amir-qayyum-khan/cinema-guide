@@ -16,6 +16,7 @@ import {
 import { renderPage } from '../src/layout.mjs';
 import { renderHomePage } from '../src/pages/home.mjs';
 import { renderCategoryPage, renderTechniquesMasterIndex } from '../src/pages/techniques-index.mjs';
+import { renderTechniquePage } from '../src/pages/technique-detail.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -316,5 +317,123 @@ describe('renderTechniquesMasterIndex and renderCategoryPage', () => {
       html,
       /<img class="card-thumb"[^>]*src="\/assets\/examples\/light-three-point\.webp"[^>]*alt="Portrait lit with three-point studio lighting"[^>]*width="1200"[^>]*height="675"/
     );
+  });
+});
+
+describe('renderTechniquePage', () => {
+  it('renders breadcrumbs and all 9 sections in exact reading order for atmosphere entry with conflicts and media', () => {
+    const rainEntry = fixtureSiteData.byId.get('atm-rain');
+    const cloned = {
+      ...fixtureSiteData,
+      mediaByEntryId: new Map([
+        [
+          'atm-rain',
+          [
+            {
+              id: 'plate-rain-drizzle',
+              entry_id: 'atm-rain',
+              variant_label: 'Light drizzle',
+              prompt_used: 'Light drizzle falling on wet cobblestones under warm streetlight',
+              file: '/assets/examples/atm-rain-drizzle.webp',
+              width: 1200,
+              height: 675,
+              alt: 'Wet cobblestones under light drizzle',
+              model: 'Nano Banana Pro',
+              generated_on: '2026-12-14',
+            },
+            {
+              id: 'plate-rain-downpour',
+              entry_id: 'atm-rain',
+              variant_label: 'Heavy downpour',
+              prompt_used: 'Heavy downpour hammering cobblestones with strong splash',
+              file: '/assets/examples/atm-rain-downpour.webp',
+              width: 1200,
+              height: 675,
+              alt: 'Heavy rain splashing on street',
+              model: 'Nano Banana Pro',
+              generated_on: '2026-12-14',
+            },
+          ],
+        ],
+      ]),
+    };
+
+    const html = renderTechniquePage(rainEntry, cloned);
+
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+    assert.ok(h1Matches[0].includes(rainEntry.name));
+
+    // Breadcrumbs: Home / Techniques / Atmosphere & Weather / Rain
+    assert.ok(html.includes('href="/techniques/"'));
+    assert.ok(html.includes('href="/techniques/atmosphere/"'));
+    assert.ok(html.includes(`<span aria-current="page">${rainEntry.name}</span>`));
+
+    // Verify reading order of sections
+    const markers = [
+      'id="sec-definition"',
+      'id="sec-visual"',
+      'id="sec-why"',
+      'id="sec-intensity"',
+      'id="sec-prompts"',
+      'id="sec-mistakes"',
+      'id="sec-conflicts"',
+      'id="sec-sources"',
+    ];
+    let lastPos = -1;
+    for (const marker of markers) {
+      const idx = html.indexOf(marker);
+      assert.ok(idx > lastPos, `Expected ${marker} to appear after previous section (idx=${idx}, last=${lastPos})`);
+      lastPos = idx;
+    }
+
+    // Visual reference: both media figures and inline SVG diagram
+    assert.ok(html.includes('<svg viewBox="0 0 640 360"'));
+    assert.ok(html.includes('src="/assets/examples/atm-rain-drizzle.webp"'));
+    assert.ok(html.includes('src="/assets/examples/atm-rain-downpour.webp"'));
+    assert.ok(html.includes('Light drizzle falling on wet cobblestones under warm streetlight'));
+
+    // Intensity scale
+    assert.ok(html.includes('intensity-ladder'));
+    for (const step of rainEntry.intensity) {
+      assert.ok(html.includes(step.level));
+      assert.ok(html.includes(step.phrasing));
+    }
+
+    // Per-tool tabs (General, Kling, Flow, Runway)
+    assert.ok(html.includes('role="tablist"'));
+    for (const tool of ['general', 'kling', 'flow', 'runway']) {
+      assert.ok(html.includes(`data-tab-target="${tool}"`));
+    }
+    assert.match(html, /role="tab"[^>]*aria-selected="true"[^>]*tabindex="0"/);
+    assert.ok(html.includes('Negative prompt'));
+
+    // Conflicts with tod-golden-hour
+    assert.ok(html.includes('href="/techniques/time-of-day/tod-golden-hour/"'));
+
+    // Every <button> has explicit type="button"
+    const buttons = html.match(/<button\b[^>]*>/g) || [];
+    assert.ok(buttons.length > 0);
+    for (const btn of buttons) {
+      assert.match(btn, /type="button"/, `Button missing type="button": ${btn}`);
+    }
+  });
+
+  it('omits intensity and conflicts when absent, handles empty mistakes fallback, and renders category prev/next pager', () => {
+    const gearEntry = fixtureSiteData.byId.get('gear-16mm-film');
+    const gearHtml = renderTechniquePage({ ...gearEntry, mistakes: [] }, fixtureSiteData);
+    assert.equal(gearHtml.includes('id="sec-intensity"'), false);
+    assert.equal(gearHtml.includes('id="sec-conflicts"'), false);
+    assert.equal(gearHtml.includes('id="sec-visual"'), false);
+    assert.ok(gearHtml.includes('id="sec-mistakes"'));
+
+    // Test prev/next pager on real multi-entry category
+    const realSiteData = loadSiteData();
+    const lightingEntries = realSiteData.categories.get('lighting') || [];
+    assert.ok(lightingEntries.length >= 3);
+    const middleHtml = renderTechniquePage(lightingEntries[1], realSiteData);
+    assert.ok(middleHtml.includes('class="pager"'));
+    assert.ok(middleHtml.includes(`href="/techniques/lighting/${lightingEntries[0].id}/"`));
+    assert.ok(middleHtml.includes(`href="/techniques/lighting/${lightingEntries[2].id}/"`));
   });
 });
