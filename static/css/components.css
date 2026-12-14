@@ -238,7 +238,7 @@
   flex-shrink: 0;
 }
 
-.nav-github {
+.nav-actions .nav-github {
   display: none;
 }
 
@@ -431,7 +431,7 @@
     display: flex;
   }
 
-  .nav-github {
+  .nav-actions .nav-github {
     display: inline-flex;
   }
 
