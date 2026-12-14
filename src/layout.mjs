@@ -167,7 +167,16 @@ export function renderPage({
     '</nav>' +
     '<div class="nav-actions">' +
     `<a class="btn btn-ghost nav-github" href="${escapeAttr(SKILL_REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub</a>` +
-    '<button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Light theme">Theme</button>' +
+    '<button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Light theme">' +
+    '<svg class="theme-icon theme-icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">' +
+    '<circle cx="8" cy="8" r="3"/>' +
+    '<path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke-linecap="round"/>' +
+    '</svg>' +
+    '<svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">' +
+    '<path d="M13.5 9.8A5.8 5.8 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3Z" stroke-linejoin="round"/>' +
+    '</svg>' +
+    '<span class="theme-toggle-label">Theme</span>' +
+    '</button>' +
     '<details class="nav-drawer">' +
     '<summary class="nav-drawer-toggle">Menu</summary>' +
     '<div class="nav-drawer-panel">' +

@@ -22,10 +22,7 @@ export function renderEmotionsPage(siteData) {
 
       return (
         `<article class="emotion-card" id="${escapeAttr(emotion.id)}" data-filter-item data-filter-text="${escapeAttr(searchBlob)}">` +
-        '<div class="card-header">' +
         `<h2 class="card-title">${escapeHtml(emotion.name)}</h2>` +
-        '<span class="badge badge-category">Emotion</span>' +
-        '</div>' +
         `<p>${escapeHtml(emotion.definition)}</p>` +
         `<p><strong>Viewer effect:</strong> ${escapeHtml(emotion.effect)}</p>` +
         `<p><strong>When to use:</strong> ${escapeHtml(emotion.when_to_use)}</p>` +

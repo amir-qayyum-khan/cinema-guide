@@ -22,10 +22,7 @@ export function renderMistakesPage(siteData) {
 
       return (
         `<article class="failure-card" id="${escapeAttr(failure.id)}">` +
-        '<div class="card-header">' +
         `<h3 class="card-title">${escapeHtml(failure.name)}</h3>` +
-        '<span class="badge badge-conflict">Known failure mode</span>' +
-        '</div>' +
         `<p>${escapeHtml(failure.definition)}</p>` +
         `<p><strong>What breaks:</strong> ${escapeHtml(failure.effect)}</p>` +
         `<p><strong>How to fix it:</strong> ${escapeHtml(failure.when_to_use)}</p>` +

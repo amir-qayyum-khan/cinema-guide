@@ -92,7 +92,7 @@ export function renderMultiShotPage(siteData) {
       (tool) =>
         '<article class="card">' +
         '<div class="card-header">' +
-        `<span class="badge badge-tool">${escapeHtml(tool.name)}</span>` +
+        `<h3 class="card-title">${escapeHtml(tool.name)}</h3>` +
         `<a class="btn btn-ghost" href="${escapeAttr(toolUrl(tool.key))}">Full guide</a>` +
         '</div>' +
         `<ul>${tool.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` +
@@ -115,7 +115,7 @@ export function renderMultiShotPage(siteData) {
     '<p class="section-lead">Write one locked paragraph for character, wardrobe, palette, lens, lighting rig, and colour grade, then paste it verbatim into every shot prompt.</p>' +
     '<div class="style-bible">' +
     '<div class="prompt-header">' +
-    '<span class="badge badge-category">Style Bible Template</span>' +
+    '<span class="spec-label">Style Bible Template</span>' +
     renderCopyButton({
       text: STYLE_BIBLE_TEMPLATE,
       label: 'Copy Style Bible',

@@ -267,10 +267,10 @@ function renderCategoryPager(entry, siteData) {
 
   const prevHtml = prev
     ? `<a class="pager-link" href="${escapeAttr(techniqueUrl(prev))}"><span class="pager-dir">Previous</span><span class="pager-title">${escapeHtml(prev.name)}</span></a>`
-    : '<div></div>';
+    : '<div class="pager-spacer" aria-hidden="true"></div>';
   const nextHtml = next
     ? `<a class="pager-link pager-link--next" href="${escapeAttr(techniqueUrl(next))}"><span class="pager-dir">Next</span><span class="pager-title">${escapeHtml(next.name)}</span></a>`
-    : '<div></div>';
+    : '<div class="pager-spacer" aria-hidden="true"></div>';
 
   return `<nav class="pager" aria-label="Category pagination">${prevHtml}${nextHtml}</nav>`;
 }

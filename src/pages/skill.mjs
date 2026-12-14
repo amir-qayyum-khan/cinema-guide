@@ -54,7 +54,7 @@ export function renderSkillPage(siteData) {
     '</header>' +
     '<section class="section" aria-labelledby="what-skill-does">' +
     '<h2 id="what-skill-does">What the skill does</h2>' +
-    '<div class="card-grid">' +
+    '<div class="card-grid card-grid--two">' +
     '<article class="card">' +
     '<h3 class="card-title">Interactive intensity questions</h3>' +
     '<p class="card-desc">Detects weather, night lighting, mood, and shot count in your scene idea, then asks 3–4 quick questions (drizzle vs downpour, motivated light source, aspect ratio) before writing.</p>' +
