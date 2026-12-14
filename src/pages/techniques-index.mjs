@@ -8,7 +8,9 @@ function renderTechniqueCard(entry, categoryTitle, siteData, { showCategoryBadge
   const searchBlob = `${entry.name} ${entry.definition} ${entry.phrasing} ${categoryTitle}`.toLowerCase();
 
   const thumbHtml = mediaItem
-    ? `<img class="card-thumb" src="${escapeAttr(mediaItem.file)}" alt="${escapeAttr(mediaItem.alt)}" width="${escapeAttr(mediaItem.width)}" height="${escapeAttr(mediaItem.height)}" loading="lazy">`
+    ? '<div class="card-thumb-wrap">' +
+      `<img class="card-thumb" src="${escapeAttr(mediaItem.file)}" alt="${escapeAttr(mediaItem.alt)}" width="${escapeAttr(mediaItem.width)}" height="${escapeAttr(mediaItem.height)}" loading="lazy">` +
+      '</div>'
     : '';
 
   const badges = [];
@@ -24,17 +26,39 @@ function renderTechniqueCard(entry, categoryTitle, siteData, { showCategoryBadge
     );
   }
 
-  const metaStrip = badges.length > 0 ? `<div class="card-header">${badges.join('')}</div>` : '';
+  const metaStrip = badges.length > 0 ? `<div class="technique-card-meta">${badges.join('')}</div>` : '';
 
   return (
     `<a class="technique-card" href="${escapeAttr(techniqueUrl(entry))}" data-filter-item data-filter-category="${escapeAttr(entry.category)}" data-filter-text="${escapeAttr(searchBlob)}">` +
     thumbHtml +
-    metaStrip +
     `<${headingTag} class="technique-card-title">${escapeHtml(entry.name)}</${headingTag}>` +
     `<p class="technique-card-desc">${escapeHtml(entry.definition)}</p>` +
+    metaStrip +
     `<code class="technique-card-phrase">${escapeHtml(entry.phrasing)}</code>` +
     '</a>'
   );
+}
+
+/**
+ * Render the 11 cinematography category cards with varied featured first-row layout.
+ * @param {import('../catalogue.mjs').SiteData} siteData
+ * @returns {string}
+ */
+export function renderCategoryCards(siteData) {
+  return TECHNIQUE_CATEGORIES.map((cat, idx) => {
+    const count = siteData.categories.get(cat.slug)?.length || 0;
+    const featuredClass = idx === 0 ? ' category-card--featured' : '';
+    return (
+      `<a class="category-card${featuredClass}" href="${escapeAttr(categoryUrl(cat.slug))}">` +
+      '<span class="card-reg" aria-hidden="true"></span>' +
+      '<div class="category-card-top">' +
+      `<h3 class="card-title">${escapeHtml(cat.title)}</h3>` +
+      `<span class="category-count">${count}<span class="sr-only"> ${count === 1 ? 'entry' : 'entries'}</span></span>` +
+      '</div>' +
+      `<p class="card-desc">${escapeHtml(cat.description)}</p>` +
+      '</a>'
+    );
+  }).join('');
 }
 
 /**
@@ -53,19 +77,7 @@ export function renderTechniquesMasterIndex(siteData) {
     }
   }
 
-  const categoryJumpCards = TECHNIQUE_CATEGORIES.map((cat) => {
-    const count = siteData.categories.get(cat.slug)?.length || 0;
-    return (
-      `<a class="category-card" href="${escapeAttr(categoryUrl(cat.slug))}">` +
-      '<div class="card-header">' +
-      `<span class="badge badge-group">${escapeHtml(cat.group)}</span>` +
-      `<span class="badge">${count}</span>` +
-      '</div>' +
-      `<h3 class="card-title">${escapeHtml(cat.title)}</h3>` +
-      `<p class="card-desc">${escapeHtml(cat.description)}</p>` +
-      '</a>'
-    );
-  }).join('');
+  const categoryJumpCards = renderCategoryCards(siteData);
 
   const chipsHtml =
     '<button type="button" class="chip" data-filter-chip="all" aria-pressed="true">All (' +

@@ -95,12 +95,9 @@ export function renderToolsIndexPage(siteData) {
       const verified = formatIsoDate(latestVerifiedOn(spec.sources));
       return (
         '<article class="card">' +
-        '<div class="card-header">' +
-        `<span class="badge badge-tool">${spec.max_words} words max</span>` +
-        (verified ? `<span class="badge badge-verified">${escapeHtml(verified)}</span>` : '') +
-        '</div>' +
         `<h3 class="card-title"><a class="card-link" href="${escapeAttr(toolUrl(key))}">${escapeHtml(meta.title)}</a></h3>` +
         `<p class="card-desc">${escapeHtml(meta.summary)}</p>` +
+        `<p class="card-meta">${spec.max_words} words max${verified ? ` · Verified ${escapeHtml(verified)}` : ''}</p>` +
         `<a class="btn btn-primary" href="${escapeAttr(toolUrl(key))}">Open ${escapeHtml(meta.title)} guide</a>` +
         '</article>'
       );

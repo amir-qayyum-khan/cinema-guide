@@ -9,7 +9,7 @@ export function renderNotFoundPage(siteData) {
   const bodyHtml =
     '<div class="container">' +
     '<section class="not-found" aria-labelledby="not-found-heading">' +
-    '<span class="badge badge-conflict">404 · Frame Missing</span>' +
+    '<p class="status-code">404 · Frame Missing</p>' +
     '<h1 id="not-found-heading">Page not found</h1>' +
     '<p class="page-lead">That path is outside the frame. Jump back to the home guide, browse all cinematography categories, or search the alphabetical glossary.</p>' +
     '<div class="hero-actions">' +

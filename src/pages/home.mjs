@@ -1,6 +1,7 @@
 import { SITE_TITLE, SITE_URL, SKILL_REPO_URL, TECHNIQUE_CATEGORIES } from '../config.mjs';
 import { categoryUrl, escapeAttr, escapeHtml, toolUrl } from '../html.mjs';
 import { renderPage } from '../layout.mjs';
+import { renderCategoryCards } from './techniques-index.mjs';
 
 function pluralize(count, singular, plural) {
   return count === 1 ? singular : plural;
@@ -43,19 +44,7 @@ export function renderHomePage(siteData) {
   const toolGuideCount = Object.keys(siteData.tools || {}).filter((key) => key !== 'general').length;
   const conflictCount = Array.isArray(siteData.conflicts) ? siteData.conflicts.length : 0;
 
-  const categoryCards = TECHNIQUE_CATEGORIES.map((cat) => {
-    const count = siteData.categories.get(cat.slug)?.length || 0;
-    return (
-      `<a class="category-card" href="${escapeAttr(categoryUrl(cat.slug))}">` +
-      '<div class="card-header">' +
-      `<span class="badge badge-group">${escapeHtml(cat.group)}</span>` +
-      `<span class="badge">${count} ${count === 1 ? 'entry' : 'entries'}</span>` +
-      '</div>' +
-      `<h3 class="card-title">${escapeHtml(cat.title)}</h3>` +
-      `<p class="card-desc">${escapeHtml(cat.description)}</p>` +
-      '</a>'
-    );
-  }).join('');
+  const categoryCards = renderCategoryCards(siteData);
 
   const heroPlateHtml = renderHeroPlate(siteData);
   const heroInnerClass = heroPlateHtml ? 'container hero-inner hero-inner--split' : 'container hero-inner';
@@ -97,15 +86,13 @@ export function renderHomePage(siteData) {
     '<div class="section-header">' +
     '<h2 id="guides-heading">Workflows &amp; field guides</h2>' +
     '</div>' +
-    '<div class="card-grid">' +
+    '<div class="guide-grid">' +
     '<article class="card">' +
-    '<div class="card-header"><span class="badge badge-category">Feelings</span></div>' +
     '<h3 class="card-title"><a class="card-link" href="/emotions/">Emotion Map</a></h3>' +
     '<p class="card-desc">Start from the feeling you want—tension, awe, intimacy, or dread—and pull the exact camera, light, and colour language that creates it.</p>' +
     '<a class="btn btn-ghost" href="/emotions/">Open Emotion Map</a>' +
     '</article>' +
     '<article class="card">' +
-    '<div class="card-header"><span class="badge badge-tool">Targets</span></div>' +
     '<h3 class="card-title"><a class="card-link" href="/tools/">Per-Tool Guides</a></h3>' +
     '<p class="card-desc">Prompt order, word limits, negative-prompt rules, and special controls sourced and dated for each platform.</p>' +
     '<div class="meta-strip">' +
@@ -115,19 +102,16 @@ export function renderHomePage(siteData) {
     '</div>' +
     '</article>' +
     '<article class="card">' +
-    '<div class="card-header"><span class="badge badge-conflict">Pitfalls</span></div>' +
     '<h3 class="card-title"><a class="card-link" href="/mistakes/">Common AI Mistakes</a></h3>' +
     '<p class="card-desc">Known model failure modes—smeared wide-shot faces, glitched hands, warped text—plus conflicting prompt combinations and fixes.</p>' +
     '<a class="btn btn-ghost" href="/mistakes/">View mistakes &amp; conflicts</a>' +
     '</article>' +
     '<article class="card">' +
-    '<div class="card-header"><span class="badge badge-verified">Continuity</span></div>' +
     '<h3 class="card-title"><a class="card-link" href="/multi-shot/">Multi-Shot Consistency</a></h3>' +
     '<p class="card-desc">Keep characters, lighting, and lens look locked across cuts using a repeatable Style Bible and timestamped beats.</p>' +
     '<a class="btn btn-ghost" href="/multi-shot/">Read Style Bible guide</a>' +
     '</article>' +
     '<article class="card">' +
-    '<div class="card-header"><span class="badge">Reference</span></div>' +
     '<h3 class="card-title"><a class="card-link" href="/glossary/">A–Z Glossary</a></h3>' +
     '<p class="card-desc">Quick alphabetical index of every technique, emotion, and failure mode in the pinned catalogue.</p>' +
     '<a class="btn btn-ghost" href="/glossary/">Open Glossary</a>' +
@@ -138,7 +122,6 @@ export function renderHomePage(siteData) {
     '<section class="section" aria-labelledby="skill-heading">' +
     '<div class="container">' +
     '<div class="skill-callout">' +
-    '<span class="badge badge-category">CLI &amp; Agent Skill</span>' +
     '<h2 id="skill-heading">Turn scene ideas into tailored prompts with the <code>/cinema</code> skill</h2>' +
     '<p class="prose">This guide and the <code>/cinema</code> skill share one pinned catalogue so vocabulary never drifts. Run <code>/cinema</code> in your coding or prompt environment to answer targeted intensity questions, audit prompts or clips, and format for Kling, Flow, or Runway.</p>' +
     '<div class="hero-actions">' +
