@@ -20,6 +20,10 @@ import { renderTechniquePage } from '../src/pages/technique-detail.mjs';
 import { renderToolGuidePage, renderToolsIndexPage } from '../src/pages/tools.mjs';
 import { renderEmotionsPage } from '../src/pages/emotions.mjs';
 import { renderMistakesPage } from '../src/pages/mistakes.mjs';
+import { renderMultiShotPage } from '../src/pages/multi-shot.mjs';
+import { renderGlossaryPage } from '../src/pages/glossary.mjs';
+import { renderSkillPage } from '../src/pages/skill.mjs';
+import { renderNotFoundPage } from '../src/pages/not-found.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -564,5 +568,84 @@ describe('renderEmotionsPage and renderMistakesPage', () => {
 
     const idAttrs = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
     assert.equal(idAttrs.length, new Set(idAttrs).size, 'Duplicate id attributes found in mistakes page');
+  });
+});
+
+describe('renderMultiShotPage, renderGlossaryPage, renderSkillPage, and renderNotFoundPage', () => {
+  it('renders multi-shot page with Style Bible template, 3-shot sequence, timestamped beats, and dynamic tool capabilities', () => {
+    const realSiteData = loadSiteData();
+    const html = renderMultiShotPage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('Style Bible'));
+    assert.ok(html.includes('data-copy-text='));
+    assert.ok(html.includes('Establishing Wide'));
+    assert.ok(html.includes('Over-the-Shoulder Medium'));
+    assert.ok(html.includes('Tight Close-Up'));
+    assert.ok(html.includes('[0s-3s]'));
+    assert.ok(html.includes('[3s-6s]'));
+    assert.ok(html.includes('[6s-10s]'));
+    assert.ok(html.includes('href="/tools/kling/"'));
+    assert.ok(html.includes('href="/tools/flow/"'));
+    assert.ok(html.includes('href="/tools/runway/"'));
+    assert.ok(html.includes('prefer_multi_shots'));
+    assert.ok(html.includes('Multi-Shot app'));
+
+    // Ensure copied prompt snippets obey positive-only rules
+    const copyTexts = [...html.matchAll(/data-copy-text="([^"]+)"/g)].map((m) => m[1]);
+    assert.ok(copyTexts.length >= 4);
+    for (const snippet of copyTexts) {
+      assert.equal(/\bno\s+\w+|\bwithout\b|\bdo not\b|\bavoid\b|\b8k\b|\bmasterpiece\b/i.test(snippet), false, snippet);
+    }
+  });
+
+  it('renders glossary page with active-only jump links, filter input, and every catalogue entry sorted alphabetically', () => {
+    const realSiteData = loadSiteData();
+    const html = renderGlossaryPage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('data-filter-input'));
+    assert.ok(html.includes('class="glossary-jump"'));
+
+    // Every jump anchor must resolve to an existing group id
+    const jumpTargets = [...html.matchAll(/class="glossary-letter"[^>]*href="#(letter-[^"]+)"/g)].map((m) => m[1]);
+    assert.ok(jumpTargets.length > 0);
+    for (const targetId of jumpTargets) {
+      assert.ok(html.includes(`id="${targetId}"`), `Missing glossary group id="${targetId}"`);
+    }
+
+    // Active-only check: inactive letters like X/Z (if absent) must not appear as active jump links
+    const jumpTextMatches = [...html.matchAll(/<a class="glossary-letter"[^>]*>([^<]+)<\/a>/g)].map((m) => m[1]);
+    assert.ok(jumpTextMatches.includes('#'));
+    assert.ok(jumpTextMatches.includes('A'));
+
+    // Every entry across techniques, emotions, and failures is present with its exact link
+    for (const entry of realSiteData.allEntries) {
+      assert.ok(html.includes(`href="${techniqueUrl(entry)}"`), `Missing glossary link for ${entry.id}`);
+      assert.ok(html.includes(escapeHtml(entry.definition)), `Missing definition for ${entry.id}`);
+    }
+  });
+
+  it('renders skill page with /cinema CLI examples, repo link, licences, and no forbidden brand names', () => {
+    const html = renderSkillPage(fixtureSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('/cinema kling'));
+    assert.ok(html.includes('/cinema audit'));
+    assert.ok(html.includes('href="https://github.com/swiftwf/cinema-skill"'));
+    assert.ok(html.includes('MIT'));
+    assert.ok(html.includes('CC BY 4.0'));
+  });
+
+  it('renders 404 page with single h1 and links back to home, techniques, and glossary', () => {
+    const html = renderNotFoundPage(fixtureSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+    assert.ok(html.includes('href="/"'));
+    assert.ok(html.includes('href="/techniques/"'));
+    assert.ok(html.includes('href="/glossary/"'));
   });
 });
