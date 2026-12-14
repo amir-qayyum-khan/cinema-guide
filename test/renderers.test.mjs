@@ -17,6 +17,7 @@ import { renderPage } from '../src/layout.mjs';
 import { renderHomePage } from '../src/pages/home.mjs';
 import { renderCategoryPage, renderTechniquesMasterIndex } from '../src/pages/techniques-index.mjs';
 import { renderTechniquePage } from '../src/pages/technique-detail.mjs';
+import { renderToolGuidePage, renderToolsIndexPage } from '../src/pages/tools.mjs';
 
 const FIXTURE_DIR = fileURLToPath(new URL('./fixtures/valid-catalogue', import.meta.url));
 const FIXTURE_MANIFEST = path.join(FIXTURE_DIR, 'catalogue-manifest.json');
@@ -435,5 +436,75 @@ describe('renderTechniquePage', () => {
     assert.ok(middleHtml.includes('class="pager"'));
     assert.ok(middleHtml.includes(`href="/techniques/lighting/${lightingEntries[0].id}/"`));
     assert.ok(middleHtml.includes(`href="/techniques/lighting/${lightingEntries[2].id}/"`));
+  });
+});
+
+describe('renderToolsIndexPage and renderToolGuidePage', () => {
+  it('renders tools index comparison table covering Kling, Flow, Runway, and General', () => {
+    const realSiteData = loadSiteData();
+    const html = renderToolsIndexPage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('href="/tools/kling/"'));
+    assert.ok(html.includes('href="/tools/flow/"'));
+    assert.ok(html.includes('href="/tools/runway/"'));
+    assert.ok(html.includes('Kling'));
+    assert.ok(html.includes('Flow (Omni / Veo)'));
+    assert.ok(html.includes('Runway'));
+    assert.ok(html.includes('General'));
+    assert.ok(html.includes('120 words'));
+    assert.ok(html.includes('100 words'));
+    assert.ok(html.includes('60 words'));
+    assert.ok(html.includes('40 words'));
+    assert.ok(html.includes('13 Dec 2026'));
+  });
+
+  it('renders Kling, Flow, and Runway tool guide pages from tools.json with technique-specific table', () => {
+    const realSiteData = loadSiteData();
+
+    for (const toolKey of ['kling', 'flow', 'runway']) {
+      const html = renderToolGuidePage(toolKey, realSiteData);
+      const spec = realSiteData.tools[toolKey];
+      const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+      assert.equal(h1Matches.length, 1);
+      assert.ok(html.includes('aria-label="Breadcrumb"'));
+      assert.ok(html.includes('href="/tools/"'));
+
+      // Prompt order formula steps
+      assert.ok(html.includes('class="formula-steps"'));
+      for (const step of spec.order) {
+        assert.ok(html.includes(step), `Missing order step "${step}" for ${toolKey}`);
+      }
+
+      // Copyable annotated example
+      assert.ok(html.includes('data-copy-text='));
+
+      // Technical limits
+      assert.ok(html.includes(`${spec.max_words} words`));
+      for (const control of spec.special_controls) {
+        assert.ok(html.includes(escapeHtml(control)), `Missing special control for ${toolKey}`);
+      }
+      for (const note of spec.notes) {
+        assert.ok(html.includes(escapeHtml(note)), `Missing note for ${toolKey}`);
+      }
+      for (const src of spec.sources) {
+        assert.ok(html.includes(`href="${escapeHtml(src.url)}"`), `Missing source url for ${toolKey}`);
+      }
+    }
+
+    // Kling and Flow have entries with tool_notes in real catalogue
+    const klingHtml = renderToolGuidePage('kling', realSiteData);
+    const klingNoted = realSiteData.allEntries.find((e) => e.tool_notes?.kling);
+    assert.ok(klingNoted);
+    assert.ok(klingHtml.includes(escapeHtml(klingNoted.name)));
+    assert.ok(klingHtml.includes(escapeHtml(klingNoted.tool_notes.kling)));
+
+    // Runway has 0 entries with tool_notes in real catalogue -> clean fallback message
+    const runwayHtml = renderToolGuidePage('runway', realSiteData);
+    assert.ok(runwayHtml.includes('Technique-specific behaviours for Runway'));
+    assert.ok(runwayHtml.includes('No individual catalogue entries currently require Runway-specific overrides'));
+
+    assert.throws(() => renderToolGuidePage('unknown', realSiteData), /Unknown tool/);
   });
 });
