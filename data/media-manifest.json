@@ -592,6 +592,90 @@
       "prompt_used": "Over-the-hip shot from behind a tall guard to a prisoner on a bench, hip soft in the foreground, cold corridor light.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-dawn",
+      "entry_id": "tod-dawn",
+      "variant_label": "Dawn",
+      "file": "/assets/examples/tod-dawn.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a fisherman pushing a boat into still water at dawn, pale pre-sunrise light, cool blue with a faint pink glow on the horizon, mist on the water.",
+      "prompt_used": "Wide shot of a fisherman pushing a boat into still water at dawn, pale pre-sunrise light, cool blue with a faint pink glow on the horizon, mist on the water.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-sunrise",
+      "entry_id": "tod-sunrise",
+      "variant_label": "Sunrise",
+      "file": "/assets/examples/tod-sunrise.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a runner on an empty beach at sunrise, low warm light, long shadows stretching across the sand, sparkling rim light on the waves.",
+      "prompt_used": "Wide shot of a runner on an empty beach at sunrise, low warm light, long shadows stretching across the sand, sparkling rim light on the waves.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-morning",
+      "entry_id": "tod-morning",
+      "variant_label": "Morning light",
+      "file": "/assets/examples/tod-morning.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Tracking shot of a cyclist riding through a leafy neighbourhood in clear morning light, sun climbing above the rooftops.",
+      "prompt_used": "Tracking shot of a cyclist riding through a leafy neighbourhood in clear morning light, sun climbing above the rooftops.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-afternoon",
+      "entry_id": "tod-afternoon",
+      "variant_label": "Afternoon light",
+      "file": "/assets/examples/tod-afternoon.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of friends chatting on a park bench in warm afternoon sun sinking lower in the sky, dappled light through the leaves.",
+      "prompt_used": "Medium shot of friends chatting on a park bench in warm afternoon sun sinking lower in the sky, dappled light through the leaves.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-sunset",
+      "entry_id": "tod-sunset",
+      "variant_label": "Sunset",
+      "file": "/assets/examples/tod-sunset.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a sailboat gliding across a calm bay at sunset, deep orange sky, the sun on the horizon, silhouette of the mast.",
+      "prompt_used": "Wide shot of a sailboat gliding across a calm bay at sunset, deep orange sky, the sun on the horizon, silhouette of the mast.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-dusk",
+      "entry_id": "tod-dusk",
+      "variant_label": "Dusk / twilight",
+      "file": "/assets/examples/tod-dusk.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a quiet village street at dusk, cool darkening sky, warm yellow windows lighting up one by one, a dog crossing the lane.",
+      "prompt_used": "Wide shot of a quiet village street at dusk, cool darkening sky, warm yellow windows lighting up one by one, a dog crossing the lane.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "tod-overcast",
+      "entry_id": "tod-overcast",
+      "variant_label": "Overcast day",
+      "file": "/assets/examples/tod-overcast.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a widow standing at a graveside under a flat overcast sky, soft even diffused light, muted colours, faint barely visible shadows.",
+      "prompt_used": "Medium shot of a widow standing at a graveside under a flat overcast sky, soft even diffused light, muted colours, faint barely visible shadows.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
