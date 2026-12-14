@@ -520,6 +520,78 @@
       "prompt_used": "Strict top-down overhead shot of a round table set for dinner, hands entering the frame to pass dishes, soft even light, static camera.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "birds-eye-view",
+      "entry_id": "birds-eye-view",
+      "variant_label": "Bird's-eye view",
+      "file": "/assets/examples/birds-eye-view.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Bird's-eye view of a crowded night market, lantern strings glowing, people flowing between stalls, slow forward drift.",
+      "prompt_used": "Bird's-eye view of a crowded night market, lantern strings glowing, people flowing between stalls, slow forward drift.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "hip-level",
+      "entry_id": "hip-level",
+      "variant_label": "Hip level",
+      "file": "/assets/examples/hip-level.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Hip-level medium shot of a gunslinger's hand hovering at his holster, dust blowing at his boots, hard noon sun, static camera.",
+      "prompt_used": "Hip-level medium shot of a gunslinger's hand hovering at his holster, dust blowing at his boots, hard noon sun, static camera.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "knee-level",
+      "entry_id": "knee-level",
+      "variant_label": "Knee level",
+      "file": "/assets/examples/knee-level.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Knee-level tracking shot alongside a bride walking down a stone corridor, hem of the dress sweeping the floor, soft side light.",
+      "prompt_used": "Knee-level tracking shot alongside a bride walking down a stone corridor, hem of the dress sweeping the floor, soft side light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "ground-level",
+      "entry_id": "ground-level",
+      "variant_label": "Ground level",
+      "file": "/assets/examples/ground-level.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Ground-level shot of sprinters' feet exploding off the blocks, dust clouds, ground-level camera, fast action, bright stadium light.",
+      "prompt_used": "Ground-level shot of sprinters' feet exploding off the blocks, dust clouds, ground-level camera, fast action, bright stadium light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "pov-shot",
+      "entry_id": "pov-shot",
+      "variant_label": "Point-of-view shot",
+      "file": "/assets/examples/pov-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "First-person point-of-view shot walking toward a dim cabin, hands lifting a flashlight into view, handheld sway, night fog.",
+      "prompt_used": "First-person point-of-view shot walking toward a dim cabin, hands lifting a flashlight into view, handheld sway, night fog.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "over-the-hip-shot",
+      "entry_id": "over-the-hip-shot",
+      "variant_label": "Over-the-hip",
+      "file": "/assets/examples/over-the-hip-shot.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Over-the-hip shot from behind a tall guard to a prisoner on a bench, hip soft in the foreground, cold corridor light.",
+      "prompt_used": "Over-the-hip shot from behind a tall guard to a prisoner on a bench, hip soft in the foreground, cold corridor light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
