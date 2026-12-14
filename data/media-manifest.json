@@ -484,6 +484,42 @@
       "prompt_used": "Over-the-shoulder shot from behind a detective's left shoulder, a suspect across the table in sharp focus, foreground shoulder soft and out of focus, harsh overhead lamp.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "shoulder-level",
+      "entry_id": "shoulder-level",
+      "variant_label": "Shoulder level",
+      "file": "/assets/examples/shoulder-level.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot from shoulder height of a pilot adjusting her gloves, cockpit light on her face, static camera.",
+      "prompt_used": "Medium shot from shoulder height of a pilot adjusting her gloves, cockpit light on her face, static camera.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "worms-eye-view",
+      "entry_id": "worms-eye-view",
+      "variant_label": "Worm's-eye view",
+      "file": "/assets/examples/worms-eye-view.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Worm's-eye view from the pavement as a line of riot police march past the lens, boots large in the foreground, towers rising into smog.",
+      "prompt_used": "Worm's-eye view from the pavement as a line of riot police march past the lens, boots large in the foreground, towers rising into smog.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "overhead-top-down",
+      "entry_id": "overhead-top-down",
+      "variant_label": "Overhead / top-down",
+      "file": "/assets/examples/overhead-top-down.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Strict top-down overhead shot of a round table set for dinner, hands entering the frame to pass dishes, soft even light, static camera.",
+      "prompt_used": "Strict top-down overhead shot of a round table set for dinner, hands entering the frame to pass dishes, soft even light, static camera.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
