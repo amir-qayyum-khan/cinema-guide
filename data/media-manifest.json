@@ -988,6 +988,90 @@
       "prompt_used": "Wide shot of a dance number on a painted soundstage street, three-strip Technicolor look, vivid saturated reds and blues, bright even theatrical lighting.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-panavision-primo",
+      "entry_id": "gear-panavision-primo",
+      "variant_label": "Panavision Primo lenses",
+      "file": "/assets/examples/gear-panavision-primo.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of an office tower lobby at morning, Panavision Primo lens look, clean contrasty image, minimal flare, crisp glass reflections.",
+      "prompt_used": "Wide shot of an office tower lobby at morning, Panavision Primo lens look, clean contrasty image, minimal flare, crisp glass reflections.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-super16",
+      "entry_id": "gear-super16",
+      "variant_label": "Super 16 film",
+      "file": "/assets/examples/gear-super16.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Handheld shot of two kids on bikes in a dusty street, shot on Super 16 film, visible grain, soft contrast, natural summer light.",
+      "prompt_used": "Handheld shot of two kids on bikes in a dusty street, shot on Super 16 film, visible grain, soft contrast, natural summer light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-helios-44",
+      "entry_id": "gear-helios-44",
+      "variant_label": "Helios 44-2",
+      "file": "/assets/examples/gear-helios-44.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a boy on a sunlit hill in front of leafy trees, vintage Helios 44-2 swirly bokeh, soft dreamy contrast, late afternoon light.",
+      "prompt_used": "Medium shot of a boy on a sunlit hill in front of leafy trees, vintage Helios 44-2 swirly bokeh, soft dreamy contrast, late afternoon light.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-imax-65mm",
+      "entry_id": "gear-imax-65mm",
+      "variant_label": "IMAX 65mm",
+      "file": "/assets/examples/gear-imax-65mm.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Aerial view over a canyon at sunrise, IMAX 65mm large-format look, immense clarity, every rock face crisp, vast scale.",
+      "prompt_used": "Aerial view over a canyon at sunrise, IMAX 65mm large-format look, immense clarity, every rock face crisp, vast scale.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-panavision-anamorphic",
+      "entry_id": "gear-panavision-anamorphic",
+      "variant_label": "Panavision anamorphic",
+      "file": "/assets/examples/gear-panavision-anamorphic.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a rider on a ridge at dusk, Panavision anamorphic widescreen, oval bokeh from distant fires, a soft horizontal flare off the sun.",
+      "prompt_used": "Wide shot of a rider on a ridge at dusk, Panavision anamorphic widescreen, oval bokeh from distant fires, a soft horizontal flare off the sun.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-zeiss-f07",
+      "entry_id": "gear-zeiss-f07",
+      "variant_label": "Zeiss f/0.7 candlelight lens",
+      "file": "/assets/examples/gear-zeiss-f07.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of two nobles at a card table lit only by candles, painterly Barry Lyndon style, very shallow focus, deep amber shadows.",
+      "prompt_used": "Medium shot of two nobles at a card table lit only by candles, painterly Barry Lyndon style, very shallow focus, deep amber shadows.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "gear-cooke-look",
+      "entry_id": "gear-cooke-look",
+      "variant_label": "Cooke look",
+      "file": "/assets/examples/gear-cooke-look.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Close-up of a woman reading a letter by a window, Cooke lens look, warm natural images and skin tones, soft daylight.",
+      "prompt_used": "Close-up of a woman reading a letter by a window, Cooke lens look, warm natural images and skin tones, soft daylight.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
