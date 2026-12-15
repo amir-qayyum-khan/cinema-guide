@@ -1072,6 +1072,42 @@
       "prompt_used": "Close-up of a woman reading a letter by a window, Cooke lens look, warm natural images and skin tones, soft daylight.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-wet-surfaces",
+      "entry_id": "atm-wet-surfaces",
+      "variant_label": "Wet surfaces and puddles (after rain)",
+      "file": "/assets/examples/atm-wet-surfaces.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of an empty street under a dry sky with clouds parting, glossy wet asphalt reflecting the red and green neon, small puddles, a lone cyclist passing.",
+      "prompt_used": "Wide shot of an empty street under a dry sky with clouds parting, glossy wet asphalt reflecting the red and green neon, small puddles, a lone cyclist passing.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-wind",
+      "entry_id": "atm-wind",
+      "variant_label": "Wind",
+      "file": "/assets/examples/atm-wind.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Medium shot of a woman on a cliff edge in strong wind, her coat flapping and hair streaming sideways, tall grass bending in waves.",
+      "prompt_used": "Medium shot of a woman on a cliff edge in strong wind, her coat flapping and hair streaming sideways, tall grass bending in waves.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-haze",
+      "entry_id": "atm-haze",
+      "variant_label": "Haze",
+      "file": "/assets/examples/atm-haze.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a city skyline in visible haze, distant towers washed out and bluish, low sun a soft pale disc.",
+      "prompt_used": "Wide shot of a city skyline in visible haze, distant towers washed out and bluish, low sun a soft pale disc.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
