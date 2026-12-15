@@ -1108,6 +1108,114 @@
       "prompt_used": "Wide shot of a city skyline in visible haze, distant towers washed out and bluish, low sun a soft pale disc.",
       "model": "Nano Banana",
       "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-mist",
+      "entry_id": "atm-mist",
+      "variant_label": "Mist",
+      "file": "/assets/examples/atm-mist.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a lake at dawn with low drifting mist hanging over the still water, a rowing boat in the middle, pine silhouettes behind.",
+      "prompt_used": "Wide shot of a lake at dawn with low drifting mist hanging over the still water, a rowing boat in the middle, pine silhouettes behind.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-snow",
+      "entry_id": "atm-snow",
+      "variant_label": "Snow",
+      "file": "/assets/examples/atm-snow.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a fox crossing a quiet village lane in steady snowfall, soft thick flakes drifting through the glow of windows, rooftops white.",
+      "prompt_used": "Wide shot of a fox crossing a quiet village lane in steady snowfall, soft thick flakes drifting through the glow of windows, rooftops white.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-dust",
+      "entry_id": "atm-dust",
+      "variant_label": "Dust in the air",
+      "file": "/assets/examples/atm-dust.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of an abandoned workshop, dust motes drifting slowly through a single sunbeam from a broken window, old tools in shadow.",
+      "prompt_used": "Wide shot of an abandoned workshop, dust motes drifting slowly through a single sunbeam from a broken window, old tools in shadow.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-storm-lightning",
+      "entry_id": "atm-storm-lightning",
+      "variant_label": "Storm and lightning",
+      "file": "/assets/examples/atm-storm-lightning.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a farmhouse on a hill under a violent storm, branching lightning lighting the clouds in a hard white flash, rain driving sideways.",
+      "prompt_used": "Wide shot of a farmhouse on a hill under a violent storm, branching lightning lighting the clouds in a hard white flash, rain driving sideways.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-god-rays",
+      "entry_id": "atm-god-rays",
+      "variant_label": "God rays / volumetric light",
+      "file": "/assets/examples/atm-god-rays.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a forest clearing at dawn with clear shafts of sunlight slanting through the mist between the trees, floating particles glowing in the beams.",
+      "prompt_used": "Wide shot of a forest clearing at dawn with clear shafts of sunlight slanting through the mist between the trees, floating particles glowing in the beams.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-falling-leaves",
+      "entry_id": "atm-falling-leaves",
+      "variant_label": "Falling leaves and petals",
+      "file": "/assets/examples/atm-falling-leaves.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a couple walking under a cherry tree, a steady flutter of pink petals drifting down through the afternoon light, soft focus background.",
+      "prompt_used": "Wide shot of a couple walking under a cherry tree, a steady flutter of pink petals drifting down through the afternoon light, soft focus background.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-smoke",
+      "entry_id": "atm-smoke",
+      "variant_label": "Smoke",
+      "file": "/assets/examples/atm-smoke.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a jazz club in drifting layers of smoke, a single spotlight beam visible through it, saxophonist in silhouette.",
+      "prompt_used": "Wide shot of a jazz club in drifting layers of smoke, a single spotlight beam visible through it, saxophonist in silhouette.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-heat-shimmer",
+      "entry_id": "atm-heat-shimmer",
+      "variant_label": "Heat shimmer",
+      "file": "/assets/examples/atm-heat-shimmer.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Telephoto shot of a pickup truck far down a desert highway, heat shimmer rising off the asphalt, the distant road like a silver pool, long telephoto compression.",
+      "prompt_used": "Telephoto shot of a pickup truck far down a desert highway, heat shimmer rising off the asphalt, the distant road like a silver pool, long telephoto compression.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
+    },
+    {
+      "id": "atm-sandstorm",
+      "entry_id": "atm-sandstorm",
+      "variant_label": "Sandstorm",
+      "file": "/assets/examples/atm-sandstorm.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "Wide shot of a caravan on a dune crest as a towering wall of sand rolls across the desert behind them, the sky turning dark orange, cloth wrapped over faces.",
+      "prompt_used": "Wide shot of a caravan on a dune crest as a towering wall of sand rolls across the desert behind them, the sky turning dark orange, cloth wrapped over faces.",
+      "model": "Nano Banana",
+      "generated_on": "2026-12-14"
     }
   ]
 }
