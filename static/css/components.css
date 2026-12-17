@@ -220,7 +220,8 @@
   font-weight: 600;
 }
 
-.nav-link[aria-current="page"]::after {
+.nav-link[aria-current="page"]::after,
+.nav-dropdown-toggle[data-active="true"]::after {
   content: "";
   position: absolute;
   left: var(--space-3);
@@ -229,6 +230,147 @@
   height: 2px;
   background-color: var(--accent);
   border-radius: var(--radius-pill);
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  gap: var(--space-1);
+  list-style: none;
+  cursor: pointer;
+}
+
+.nav-dropdown-toggle::-webkit-details-marker,
+.nav-dropdown-toggle::marker,
+.nav-drawer-sub-toggle::-webkit-details-marker,
+.nav-drawer-sub-toggle::marker {
+  display: none;
+  content: "";
+}
+
+.nav-dropdown-toggle[data-active="true"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.nav-caret {
+  flex-shrink: 0;
+  transition: transform var(--duration-ui) var(--ease-out);
+}
+
+.nav-dropdown[open] > .nav-dropdown-toggle .nav-caret,
+.nav-drawer-sub[open] > .nav-drawer-sub-toggle .nav-caret {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 95;
+  width: min(520px, calc(100vw - 2rem));
+  padding: var(--space-3);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.nav-dropdown[open] .nav-dropdown-panel {
+  animation: drawer-open var(--duration-tab) var(--ease-out);
+}
+
+.nav-dropdown-featured {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-dropdown-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-dropdown-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-width: 0;
+  min-height: 36px;
+  padding: var(--space-1) var(--space-2);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition: color var(--duration-ui) ease, background-color var(--duration-ui) ease, border-color var(--duration-ui) ease;
+}
+
+.nav-dropdown-item--featured {
+  background-color: var(--bg-elevated);
+  border-color: var(--border);
+  font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-dropdown-item:hover {
+    color: var(--ink);
+    background-color: var(--bg-elevated);
+    border-color: var(--border-strong);
+  }
+}
+
+.nav-dropdown-item[aria-current="page"] {
+  background-color: var(--accent-tint);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.nav-dropdown-count {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.nav-drawer-sub-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--tap-min);
+  padding: var(--space-2) var(--space-3);
+  color: var(--ink);
+  font-size: var(--text-base);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  list-style: none;
+  cursor: pointer;
+}
+
+.nav-drawer-sub-toggle[data-active="true"] {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.nav-drawer-sub-list {
+  display: grid;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0 0 var(--space-2);
+  padding: 0 0 0 var(--space-3);
+  border-left: 1px solid var(--border);
 }
 
 .nav-actions {
@@ -1961,6 +2103,29 @@ a.badge::before {
 .shot-step .card-desc,
 .beat-row > span:last-child {
   max-width: var(--measure);
+}
+
+.movement-clip {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.movement-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--bg-code);
+}
+
+.movement-clip-caption {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
 }
 
 .beat-timeline {

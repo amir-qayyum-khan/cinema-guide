@@ -93,6 +93,11 @@ export function renderHomePage(siteData) {
     '<a class="btn btn-ghost" href="/emotions/">Open Emotion Map</a>' +
     '</article>' +
     '<article class="card">' +
+    '<h3 class="card-title"><a class="card-link" href="/movements/">Movement Field Guide</a></h3>' +
+    '<p class="card-desc">Choreograph camera motion, subject blocking, environmental motion, and pacing together with copyable 4-layer prompt recipes.</p>' +
+    '<a class="btn btn-ghost" href="/movements/">Open Movement Guide</a>' +
+    '</article>' +
+    '<article class="card">' +
     '<h3 class="card-title"><a class="card-link" href="/tools/">Per-Tool Guides</a></h3>' +
     '<p class="card-desc">Prompt order, word limits, negative-prompt rules, and special controls sourced and dated for each platform.</p>' +
     '<div class="meta-strip">' +

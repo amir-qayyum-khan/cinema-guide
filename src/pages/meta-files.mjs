@@ -108,6 +108,7 @@ export function renderLlmsTxt(siteData) {
     `- [Flow / Veo Prompt Guide](${SITE_URL}/tools/flow/): Cinematography-first phrasing and ambient audio cue rules for Flow (Omni / Veo).\n` +
     `- [Runway Prompt Guide](${SITE_URL}/tools/runway/): Motion-first verbs and single-move camera separation for Runway.\n` +
     `- [Emotion Map](${SITE_URL}/emotions/): Translate emotional intent into shot sizes, camera angles, lighting, and colour.\n` +
+    `- [Movement in Cinematic Clips Field Guide](${SITE_URL}/movements/): Layer camera movement, subject blocking, environmental motion, and pacing with copyable recipes and tool controls.\n` +
     `- [Common AI Mistakes & Prompt Conflicts](${SITE_URL}/mistakes/): Known AI video failure modes and incompatible camera/light/weather pairs.\n` +
     `- [Multi-Shot Consistency & Style Bibles](${SITE_URL}/multi-shot/): Keep characters, lighting, and lenses consistent across cuts.\n` +
     `- [Cinematography Glossary](${SITE_URL}/glossary/): Alphabetical index of all techniques, emotions, and model failure modes.\n` +

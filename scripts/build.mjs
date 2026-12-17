@@ -20,6 +20,7 @@ import {
   renderTechniqueMarkdown,
 } from '../src/pages/meta-files.mjs';
 import { renderMistakesPage } from '../src/pages/mistakes.mjs';
+import { renderMovementsGuidePage } from '../src/pages/movements.mjs';
 import { renderMultiShotPage } from '../src/pages/multi-shot.mjs';
 import { renderNotFoundPage } from '../src/pages/not-found.mjs';
 import { renderSkillPage } from '../src/pages/skill.mjs';
@@ -166,6 +167,7 @@ export async function buildSite({
   }
 
   emit('/emotions/', renderEmotionsPage(siteData));
+  emit('/movements/', renderMovementsGuidePage(siteData));
   emit('/mistakes/', renderMistakesPage(siteData));
   emit('/multi-shot/', renderMultiShotPage(siteData));
   emit('/glossary/', renderGlossaryPage(siteData));

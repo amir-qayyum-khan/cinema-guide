@@ -1,5 +1,5 @@
-import { SITE_TITLE, SITE_URL, SKILL_REPO_URL } from './config.mjs';
-import { escapeAttr, escapeHtml } from './html.mjs';
+import { SITE_TITLE, SITE_URL, SKILL_REPO_URL, TECHNIQUE_CATEGORIES } from './config.mjs';
+import { categoryUrl, escapeAttr, escapeHtml } from './html.mjs';
 
 export const NAV_ITEMS = [
   { key: 'techniques', label: 'Techniques', href: '/techniques/' },
@@ -78,6 +78,92 @@ function resolveOgImageUrl(ogImage) {
   return `${SITE_URL}${pathOrUrl.startsWith('/') ? pathOrUrl : `/${pathOrUrl}`}`;
 }
 
+function renderTechniquesDropdown(siteData, activeNav, normalizedPath) {
+  const totalTechniques = [...(siteData?.categories?.values() || [])].reduce(
+    (sum, list) => sum + list.length,
+    0
+  );
+  const isActive = activeNav === 'techniques' || activeNav === 'movements';
+  const categoryItems = TECHNIQUE_CATEGORIES.map((cat) => {
+    const href = categoryUrl(cat.slug);
+    const count = siteData?.categories?.get(cat.slug)?.length || 0;
+    const current = normalizedPath === href ? ' aria-current="page"' : '';
+    return (
+      '<li>' +
+      `<a class="nav-dropdown-item" href="${escapeAttr(href)}"${current}>` +
+      `<span>${escapeHtml(cat.title)}</span>` +
+      `<span class="nav-dropdown-count">${count}</span>` +
+      '</a>' +
+      '</li>'
+    );
+  }).join('');
+
+  return (
+    '<li>' +
+    '<details class="nav-dropdown">' +
+    `<summary class="nav-link nav-dropdown-toggle"${isActive ? ' data-active="true"' : ''}>` +
+    '<span>Techniques</span>' +
+    '<svg class="nav-caret" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">' +
+    '<path d="M3 4.5 6 7.5 9 4.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+    '</svg>' +
+    '</summary>' +
+    '<div class="nav-dropdown-panel">' +
+    '<div class="nav-dropdown-featured">' +
+    `<a class="nav-dropdown-item nav-dropdown-item--featured" href="/techniques/"${normalizedPath === '/techniques/' ? ' aria-current="page"' : ''}>` +
+    '<span>All Techniques</span>' +
+    `<span class="nav-dropdown-count">${totalTechniques}</span>` +
+    '</a>' +
+    `<a class="nav-dropdown-item nav-dropdown-item--featured" href="/movements/"${normalizedPath === '/movements/' ? ' aria-current="page"' : ''}>` +
+    '<span>Movement Field Guide</span>' +
+    '<span class="nav-dropdown-count">Guide</span>' +
+    '</a>' +
+    '</div>' +
+    `<ul class="nav-dropdown-list">${categoryItems}</ul>` +
+    '</div>' +
+    '</details>' +
+    '</li>'
+  );
+}
+
+function renderMobileTechniquesSubmenu(siteData, activeNav, normalizedPath) {
+  const totalTechniques = [...(siteData?.categories?.values() || [])].reduce(
+    (sum, list) => sum + list.length,
+    0
+  );
+  const isActive = activeNav === 'techniques' || activeNav === 'movements';
+  const categoryItems = TECHNIQUE_CATEGORIES.map((cat) => {
+    const href = categoryUrl(cat.slug);
+    const count = siteData?.categories?.get(cat.slug)?.length || 0;
+    const current = normalizedPath === href ? ' aria-current="page"' : '';
+    return (
+      '<li>' +
+      `<a href="${escapeAttr(href)}"${current}>` +
+      `<span>${escapeHtml(cat.title)}</span>` +
+      `<span class="nav-dropdown-count">${count}</span>` +
+      '</a>' +
+      '</li>'
+    );
+  }).join('');
+
+  return (
+    '<li>' +
+    `<details class="nav-drawer-sub"${isActive ? ' open' : ''}>` +
+    `<summary class="nav-drawer-sub-toggle"${isActive ? ' data-active="true"' : ''}>` +
+    '<span>Techniques</span>' +
+    '<svg class="nav-caret" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">' +
+    '<path d="M3 4.5 6 7.5 9 4.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+    '</svg>' +
+    '</summary>' +
+    '<ul class="nav-drawer-sub-list">' +
+    `<li><a href="/techniques/"${normalizedPath === '/techniques/' ? ' aria-current="page"' : ''}><span>All Techniques</span><span class="nav-dropdown-count">${totalTechniques}</span></a></li>` +
+    `<li><a href="/movements/"${normalizedPath === '/movements/' ? ' aria-current="page"' : ''}><span>Movement Field Guide</span><span class="nav-dropdown-count">Guide</span></a></li>` +
+    categoryItems +
+    '</ul>' +
+    '</details>' +
+    '</li>'
+  );
+}
+
 /**
  * Render the shared accessible HTML page shell.
  * @param {{
@@ -119,11 +205,17 @@ export function renderPage({
   const jsonLdHtml = renderJsonLdScripts(allSchemas);
 
   const desktopLinks = NAV_ITEMS.map((item) => {
+    if (item.key === 'techniques') {
+      return renderTechniquesDropdown(siteData, activeNav, normalizedPath);
+    }
     const current = item.key === activeNav ? ' aria-current="page"' : '';
     return `<li><a class="nav-link" href="${escapeAttr(item.href)}"${current}>${escapeHtml(item.label)}</a></li>`;
   }).join('');
 
   const mobileLinks = NAV_ITEMS.map((item) => {
+    if (item.key === 'techniques') {
+      return renderMobileTechniquesSubmenu(siteData, activeNav, normalizedPath);
+    }
     const current = item.key === activeNav ? ' aria-current="page"' : '';
     return `<li><a href="${escapeAttr(item.href)}"${current}>${escapeHtml(item.label)}</a></li>`;
   }).join('');

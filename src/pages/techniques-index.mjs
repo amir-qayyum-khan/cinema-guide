@@ -168,6 +168,17 @@ export function renderCategoryPage(categoryMeta, entries, siteData) {
     )
     .join('');
 
+  const movementCalloutHtml =
+    categoryMeta.slug === 'movements'
+      ? '<div class="skill-callout">' +
+        '<h2>Direct all four layers of movement</h2>' +
+        '<p class="prose">Pair individual camera paths with subject blocking, environmental motion, and pacing in the Movement Field Guide.</p>' +
+        '<div class="hero-actions">' +
+        '<a class="btn btn-primary" href="/movements/">Open Movement Field Guide</a>' +
+        '</div>' +
+        '</div>'
+      : '';
+
   const bodyHtml =
     '<div class="container">' +
     '<header class="page-header">' +
@@ -178,6 +189,7 @@ export function renderCategoryPage(categoryMeta, entries, siteData) {
     `<span class="badge">${entries.length} ${entries.length === 1 ? 'technique' : 'techniques'}</span>` +
     '</div>' +
     '</header>' +
+    movementCalloutHtml +
     `<section class="section" aria-label="${escapeAttr(categoryMeta.title)} entries">` +
     `<div class="card-grid">${cardsHtml}</div>` +
     '</section>' +

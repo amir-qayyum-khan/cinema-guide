@@ -23,6 +23,7 @@ import { renderTechniquePage } from '../src/pages/technique-detail.mjs';
 import { renderToolGuidePage, renderToolsIndexPage } from '../src/pages/tools.mjs';
 import { renderEmotionsPage } from '../src/pages/emotions.mjs';
 import { renderMistakesPage } from '../src/pages/mistakes.mjs';
+import { renderMovementsGuidePage } from '../src/pages/movements.mjs';
 import { renderMultiShotPage } from '../src/pages/multi-shot.mjs';
 import { renderGlossaryPage } from '../src/pages/glossary.mjs';
 import { renderSkillPage } from '../src/pages/skill.mjs';
@@ -172,7 +173,8 @@ describe('renderPage layout shell', () => {
     assert.ok(hoverMatches.length > 0 && mediaHoverMatches.length > 0);
 
     const requiredNav = [
-      ['href="/techniques/"', 'Techniques'],
+      ['href="/techniques/"', 'All Techniques'],
+      ['href="/movements/"', 'Movement Field Guide'],
       ['href="/tools/"', 'Tools'],
       ['href="/emotions/"', 'Emotion Map'],
       ['href="/mistakes/"', 'Mistakes'],
@@ -183,6 +185,10 @@ describe('renderPage layout shell', () => {
     for (const [href, label] of requiredNav) {
       assert.ok(html.includes(href), `Missing nav link ${href}`);
       assert.ok(html.includes(label), `Missing nav label ${label}`);
+    }
+    assert.ok(html.includes('class="nav-dropdown"'));
+    for (const cat of TECHNIQUE_CATEGORIES) {
+      assert.ok(html.includes(`href="/techniques/${cat.slug}/"`), `Missing dropdown category link ${cat.slug}`);
     }
 
     assert.match(html, /href="\/tools\/"[^>]*aria-current="page"/);
@@ -307,6 +313,7 @@ describe('renderHomePage', () => {
 
     const guideLinks = [
       '/emotions/',
+      '/movements/',
       '/tools/',
       '/tools/kling/',
       '/tools/flow/',
@@ -458,10 +465,17 @@ describe('renderTechniquesMasterIndex and renderCategoryPage', () => {
     assert.ok(html.includes(entry.definition));
     assert.ok(html.includes(entry.phrasing));
     assert.ok(html.includes(`href="/techniques/lighting/${entry.id}/"`));
+    assert.equal(html.includes('Open Movement Field Guide'), false);
     assert.match(
       html,
       /<img class="card-thumb"[^>]*src="\/assets\/examples\/light-three-point\.webp"[^>]*alt="Portrait lit with three-point studio lighting"[^>]*width="1200"[^>]*height="675"/
     );
+
+    const movementsMeta = TECHNIQUE_CATEGORIES.find((c) => c.slug === 'movements');
+    const movementsEntries = cloned.categories.get('movements') || [];
+    const movementsHtml = renderCategoryPage(movementsMeta, movementsEntries, cloned);
+    assert.ok(movementsHtml.includes('href="/movements/"'));
+    assert.ok(movementsHtml.includes('Open Movement Field Guide'));
   });
 });
 
@@ -719,6 +733,69 @@ describe('renderEmotionsPage and renderMistakesPage', () => {
 });
 
 describe('renderMultiShotPage, renderGlossaryPage, renderSkillPage, and renderNotFoundPage', () => {
+  it('renders movement field guide page with 4 layers, speed scale, 4 positive-only recipes, movement conflicts, and tool controls', () => {
+    const realSiteData = loadSiteData();
+    const html = renderMovementsGuidePage(realSiteData);
+    const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g) || [];
+    assert.equal(h1Matches.length, 1);
+
+    assert.ok(html.includes('<link rel="canonical" href="https://cinema.swiftwf.com/movements/">'));
+    assert.match(html, /class="nav-link nav-dropdown-toggle"[^>]*data-active="true"/);
+    assert.match(html, /href="\/movements\/"[^>]*aria-current="page"/);
+    assert.ok(html.includes('aria-label="Breadcrumb"'));
+    assert.ok(html.includes('Movement Field Guide'));
+
+    for (const layer of ['Camera Movement', 'Subject Blocking', 'Environmental Motion', 'Pacing']) {
+      assert.ok(html.includes(layer), `Missing movement layer: ${layer}`);
+    }
+
+    for (const link of [
+      '/techniques/movements/',
+      '/techniques/movements/dolly-in/',
+      '/techniques/movements/lateral-tracking/',
+      '/techniques/movements/pull-back-reveal/',
+      '/techniques/movements/locked-off-static/',
+    ]) {
+      assert.ok(html.includes(`href="${link}"`), `Missing movement technique link: ${link}`);
+    }
+
+    for (const speed of ['Locked-off', 'Slow / Glacial', 'Steady / Measured', 'Brisk / Energetic', 'Whip / Kinetic']) {
+      assert.ok(html.includes(speed), `Missing speed tier: ${speed}`);
+    }
+
+    assert.ok(html.includes('Intimate Realization'));
+    assert.ok(html.includes('Kinetic Action Tracking'));
+    assert.ok(html.includes('Scale &amp; Isolation Reveal'));
+    assert.ok(html.includes('Controlled Tension'));
+
+    for (const [video, poster] of [
+      ['/assets/examples/movement-push-in.mp4', '/assets/examples/movement-push-in-poster.webp'],
+      ['/assets/examples/movement-lateral-track.mp4', '/assets/examples/movement-lateral-track-poster.webp'],
+      ['/assets/examples/movement-pull-back-reveal.mp4', '/assets/examples/movement-pull-back-reveal-poster.webp'],
+      ['/assets/examples/movement-locked-off-static.mp4', '/assets/examples/movement-locked-off-static-poster.webp'],
+    ]) {
+      assert.ok(html.includes(`<source src="${video}" type="video/mp4">`), `Missing video source ${video}`);
+      assert.ok(html.includes(`poster="${poster}"`), `Missing poster ${poster}`);
+    }
+
+    const copyTexts = [...html.matchAll(/data-copy-text="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(copyTexts.length, 4);
+    for (const snippet of copyTexts) {
+      assert.equal(/\bno\s+\w+|\bwithout\b|\bdo not\b|\bavoid\b|\b8k\b|\bmasterpiece\b/i.test(snippet), false, snippet);
+    }
+
+    assert.ok(html.includes('Locked-off static'));
+    assert.ok(html.includes('Handheld'));
+    assert.ok(html.includes('Rack focus pull'));
+
+    assert.ok(html.includes('href="/tools/kling/"'));
+    assert.ok(html.includes('href="/tools/flow/"'));
+    assert.ok(html.includes('href="/tools/runway/"'));
+    assert.ok(html.includes('camera_control'));
+    assert.ok(html.includes('flow_techniques'));
+    assert.ok(html.includes('The camera [motion] as the subject [action]'));
+  });
+
   it('renders multi-shot page with Style Bible template, 3-shot sequence, timestamped beats, and dynamic tool capabilities', () => {
     const realSiteData = loadSiteData();
     const html = renderMultiShotPage(realSiteData);
@@ -827,6 +904,7 @@ describe('meta-files, buildSite, and preview server', () => {
     const llmsTxt = renderLlmsTxt(fixtureSiteData);
     assert.ok(llmsTxt.startsWith('# Cinema for AI Creators\n'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/'));
+    assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/movements/'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/tools/kling/'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/techniques/shot-sizes/'));
     assert.ok(llmsTxt.includes('https://cinema.swiftwf.com/llms-full.txt'));
@@ -967,8 +1045,10 @@ describe('meta-files, buildSite, and preview server', () => {
       assert.ok(fs.existsSync(path.join(distDir, 'tools/flow/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'tools/runway/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'emotions/index.html')));
+      assert.ok(fs.existsSync(path.join(distDir, 'movements/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'mistakes/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'multi-shot/index.html')));
+      assert.ok(fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8').includes('https://cinema.swiftwf.com/movements/'));
       assert.ok(fs.existsSync(path.join(distDir, 'glossary/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'skill/index.html')));
       assert.ok(fs.existsSync(path.join(distDir, 'css/tokens.css')));
